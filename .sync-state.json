@@ -136,5 +136,18 @@
     [
       "tall-man-run"
     ]
+  ],
+  "bubbls/ruffle@1520d90d7b2994737acd8f7a633d018f63c22ca7": [
+    "1520d90d7b2994737acd8f7a633d018f63c22ca7",
+    [
+      "",
+      "api.js",
+      "box2d.js",
+      "main.js",
+      "offclient.js",
+      "registersw.js",
+      "style.css",
+      "suppoortcheck.js"
+    ]
   ]
 }
