@@ -31,7 +31,8 @@
     "samtheskeleton/fnf-mods-v2": "/distribution/f5169a08df322501/",
     "ovolve/2048-ai": "/distribution/bf5da5a09891f79e/",
     "paigerodeghero/academicwebsite@897c910c65e6c68b04c44a6b6eba0b99d0f2f2cf": "/distribution/a4c4dc0ad8bedf04/",
-    "udbsite/adofai@f170efcb1b532312817e69f26ce3f84c99940238": "/distribution/b61b3e3b8aeaf339/"
+    "udbsite/adofai@f170efcb1b532312817e69f26ce3f84c99940238": "/distribution/b61b3e3b8aeaf339/",
+    "bubbls/ruffle@a25d711e6294241dd4ad89f5ef65dc6bf34fcb24": "/distribution/589ec74aeecdfd47/"
   },
   "repos": {},
   "identity": {
@@ -42,5 +43,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-29T23:58:27Z"
+  "updated": "2026-12-29T23:58:29Z"
 }
