@@ -349,5 +349,30 @@
       "temple-run-2/img/og-icon.png",
       "waterworks"
     ]
+  ],
+  "bubbls/ugs-file-encryption@f1bb03077f21f17329d380dd6b5630509328c399": [
+    "f1bb03077f21f17329d380dd6b5630509328c399",
+    [
+      "Cooking Mama ",
+      "Cooking Mama 2 - Dinner with Friends "
+    ]
+  ],
+  "bubbls/ugs-file-encryption@4646aee334062e3f502dc8769ebd35f15cb451b3": [
+    "4646aee334062e3f502dc8769ebd35f15cb451b3",
+    [
+      "Kirby - Squeak Squad "
+    ]
+  ],
+  "bubbls/ugs-file-encryption@c39521ba7e7523bc039606d7befe445d2929c916": [
+    "c39521ba7e7523bc039606d7befe445d2929c916",
+    [
+      "Tetris "
+    ]
+  ],
+  "lettucet/s": [
+    "9f6636a688f04b6475bcba0e2fe8fb39bde7b943",
+    [
+      "famidash.nes"
+    ]
   ]
 }
