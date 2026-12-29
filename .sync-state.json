@@ -482,5 +482,13 @@
     [
       "amaze"
     ]
+  ],
+  "gn-math/assets": [
+    "c8f5546090b32139780e32c9f9f0a59cd6d63609",
+    [
+      "angry-birds-cffa09e/birds.js",
+      "angry-birds-cffa09e/birds.json",
+      "yandex-sdk.js"
+    ]
   ]
 }
