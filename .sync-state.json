@@ -490,5 +490,11 @@
       "angry-birds-cffa09e/birds.json",
       "yandex-sdk.js"
     ]
+  ],
+  "web-ports/ac-gamecube": [
+    "02e63512555558da9a4a1db5fc8c7ea7a0baffdc",
+    [
+      ""
+    ]
   ]
 }
