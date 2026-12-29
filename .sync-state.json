@@ -83,5 +83,12 @@
       "h5Sdk.js",
       "img/HB_ic_rotateScreen.png"
     ]
+  ],
+  "illusiontba/react-ruffle@f37551ff7c55cc61002445a0f1e334742f6832e4": [
+    "f37551ff7c55cc61002445a0f1e334742f6832e4",
+    [
+      "public/swf/8BallPool.swf",
+      "public/swf/Bloxors.swf"
+    ]
   ]
 }

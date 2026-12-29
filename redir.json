@@ -4,7 +4,8 @@
   "sources": {
     "n-101-1/1": "/distribution/19b2405aa514d7d5/",
     "bubbls/youtube-playables": "/distribution/9f7a4622e174601f/",
-    "bubblfan/jride@475e65ec2f642cf50bb80f09f4f4188cf8c26faa": "/distribution/569e390737c643e8/"
+    "bubblfan/jride@475e65ec2f642cf50bb80f09f4f4188cf8c26faa": "/distribution/569e390737c643e8/",
+    "illusiontba/react-ruffle@f37551ff7c55cc61002445a0f1e334742f6832e4": "/distribution/eb4cbeed0f765808/"
   },
   "repos": {},
   "identity": {
@@ -15,5 +16,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-29T23:54:06Z"
+  "updated": "2026-12-29T23:54:08Z"
 }
