@@ -36,7 +36,8 @@
     "bubbls/ugs-file-encryption@5b0d188b716d05bd4264c4096ad358d5add6388e": "/distribution/ae807a7d92a47f2d/",
     "asianmemeboi/aaa-fun-world@2f45ea1aca0db7f1963e694bc2034d9ea885585b": "/distribution/f5b34eb98ecaa261/",
     "asianmemeboi/aaa-fun-world@ab575a02be519d81b04e1141d0de42da4eba0997": "/distribution/3ec5c9486132f58e/",
-    "asianmemeboi/aaa-fun-world@6ecabf5eced5e166e4cf7ed9c45510512be15a75": "/distribution/8327a2dace7c88a4/"
+    "asianmemeboi/aaa-fun-world@6ecabf5eced5e166e4cf7ed9c45510512be15a75": "/distribution/8327a2dace7c88a4/",
+    "wnasmile/lamar": "/distribution/51d264e25d6b5b09/"
   },
   "repos": {},
   "identity": {
@@ -47,5 +48,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-29T23:58:36Z"
+  "updated": "2026-12-29T23:58:44Z"
 }
