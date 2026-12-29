@@ -41,7 +41,8 @@
     "genizy/assets@ff73bc4b150bcc3d18fe719bdb50e4338742e4f9": "/distribution/7f76cb0e9c5ffd91/",
     "bubbls/youtube-playables@149c5018a75690eac83f052bfc6601e31ec0459b": "/distribution/4de5886a867b276f/",
     "gn-math/assets": "/distribution/8065f1bbaae28f02/",
-    "web-ports/ac-gamecube": "/distribution/a26269ff62679122/"
+    "web-ports/ac-gamecube": "/distribution/a26269ff62679122/",
+    "web-ports/antonblast": "/distribution/f16510b1c8d16baa/"
   },
   "repos": {},
   "identity": {
@@ -52,5 +53,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-29T23:59:08Z"
+  "updated": "2026-12-29T23:59:14Z"
 }
