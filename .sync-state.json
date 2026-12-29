@@ -554,5 +554,11 @@
       "api.js",
       "sdk.js"
     ]
+  ],
+  "coppersalts/html5b": [
+    "6f90cea082da2b8d7c6be14135e6c802ac989ebe",
+    [
+      ""
+    ]
   ]
 }
