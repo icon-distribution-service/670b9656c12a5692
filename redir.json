@@ -7,7 +7,8 @@
     "bubblfan/jride@475e65ec2f642cf50bb80f09f4f4188cf8c26faa": "/distribution/569e390737c643e8/",
     "illusiontba/react-ruffle@f37551ff7c55cc61002445a0f1e334742f6832e4": "/distribution/eb4cbeed0f765808/",
     "ap-math-class/exams": "/distribution/52887ffc1d0d4d69/",
-    "bubbls/ugs-assets": "/distribution/a0fd3d3dce7cb939/"
+    "bubbls/ugs-assets": "/distribution/a0fd3d3dce7cb939/",
+    "bubbls/youtube-playables@8b29ce29cd86c8fb4f46fa5b63d3a0f4f32c5d4e": "/distribution/a7b7413c25d48698/"
   },
   "repos": {},
   "identity": {
@@ -18,5 +19,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-29T23:54:31Z"
+  "updated": "2026-12-29T23:55:20Z"
 }
