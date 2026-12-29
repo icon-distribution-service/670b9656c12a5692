@@ -199,7 +199,7 @@ def write(p, text):
 def text_files(root='.'):
     for p in git('ls-files', '-z', '--cached', '--others', '--exclude-standard', cwd=root).split('\0'):
         if p.lower().endswith(TEXT) and not p.startswith(('.', 'scripts/', 'tests/')) \
-           and p not in ('redir.json', 'converted.json') and os.path.isfile(os.path.join(root, p)):
+           and p not in ('redir.json', 'converted.json', 'categories.json') and os.path.isfile(os.path.join(root, p)):
             yield os.path.join(root, p)
 
 def read(p):
@@ -418,6 +418,22 @@ def write_converted(redir):
             ready.append({'id': g['id'], 'name': g['name'], 'file': path})
     save('converted.json', ready)
 
+def write_categories():
+    """categories.json: set by hand. New games are added with an empty category; existing entries are never changed."""
+    try:
+        with open('categories.json', encoding='utf-8') as f: entries = json.load(f)
+    except FileNotFoundError: entries = []
+    except (OSError, ValueError) as e:
+        print('::warning::categories.json left alone:', e)
+        return
+    if not isinstance(entries, list):
+        print('::warning::categories.json left alone: not a list')
+        return
+    have = {c.get('id') for c in entries if isinstance(c, dict)}
+    new = [{'id': g['id'], 'name': g['name'], 'category': ''} for g in load('zones.json', [])
+           if g.get('id') not in have and '[!]' not in g.get('name', '')]
+    if new: save('categories.json', entries + new)
+
 def main(org=None, opener=clone):
     org = org or (Org() if os.environ.get('GH_TOKEN') else None)
     redir = load('redir.json', {})
@@ -504,6 +520,7 @@ def main(org=None, opener=clone):
         if used: commit(f'Sync {key}')
     rewrite(ok, {k: want[k] for k in ok if k in state}, dirs)
     write_converted(redir)
+    write_categories()
     commit('Update index')
     left = len(set(want) - set(state))
     print(f'{left} of {len(want)} sources still to sync')
