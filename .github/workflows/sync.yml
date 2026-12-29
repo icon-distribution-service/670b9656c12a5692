@@ -76,6 +76,24 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 scripts/sync.py
 
+      - name: Purge old names from jsDelivr
+        if: ${{ !cancelled() }}
+        timeout-minutes: 25
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GDATA_TOKEN }}
+          PYTHONUNBUFFERED: '1'
+        run: python3 scripts/purge.py
+
+      - name: Tell singularity to sync
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.SINGULARITY_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::Add the SINGULARITY_TOKEN secret to notify singularity"; exit 0; fi
+          gh workflow run sync-owner.yml --repo lotsacookie/singularity --ref main
+
       - name: Start the next run if sources are left
         if: steps.sync.outputs.more == 'true'
         env:

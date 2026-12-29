@@ -418,6 +418,12 @@ def write_converted(redir):
             ready.append({'id': g['id'], 'name': g['name'], 'file': path})
     save('converted.json', ready)
 
+def catch_up():
+    """Take in hand edits pushed while this run was working, before adding categories."""
+    if not PUSH: return
+    if subprocess.run(['git', 'pull', '-q', '--rebase', '--autostash', 'origin', 'main']).returncode:
+        subprocess.run(['git', 'rebase', '--abort'], capture_output=True)
+
 def write_categories():
     """categories.json: set by hand. New games are added with an empty category; existing entries are never changed."""
     try:
@@ -520,8 +526,10 @@ def main(org=None, opener=clone):
         if used: commit(f'Sync {key}')
     rewrite(ok, {k: want[k] for k in ok if k in state}, dirs)
     write_converted(redir)
-    write_categories()
     commit('Update index')
+    catch_up()
+    write_categories()
+    commit('Add new categories')
     left = len(set(want) - set(state))
     print(f'{left} of {len(want)} sources still to sync')
     if left and (copied or set(state) - before) and os.environ.get('GITHUB_OUTPUT'):
