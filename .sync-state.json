@@ -399,5 +399,12 @@
       "TemplateData/UnityProgress.js",
       "TemplateData/style.css"
     ]
+  ],
+  "udbsite/adofai@f170efcb1b532312817e69f26ce3f84c99940238": [
+    "f170efcb1b532312817e69f26ce3f84c99940238",
+    [
+      "Build/UnityLoader.js",
+      "Build/adofaiii4.json"
+    ]
   ]
 }
