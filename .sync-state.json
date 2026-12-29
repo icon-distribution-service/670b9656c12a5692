@@ -97,5 +97,38 @@
       "swf/10Bullets.swf",
       "swf/sm63game.swf"
     ]
+  ],
+  "bubbls/ugs-assets": [
+    "9cf433220236bb0471ab3a68ec8fe3e0a2799e36",
+    [
+      "10minutestilldawn",
+      "FNAW-main",
+      "FootballBros.js",
+      "aviamaster",
+      "baldis-basics",
+      "blumgi-rocket",
+      "clashofvikings",
+      "cookieclicker",
+      "escaperoad2city",
+      "final earth 2",
+      "flight sim",
+      "game-inside-game",
+      "merge.js",
+      "moto2",
+      "please-dont-touch",
+      "plinko",
+      "ragdoll-hit",
+      "recoil",
+      "rio-rex",
+      "rolling-sky",
+      "roof snipe 2",
+      "scrap-metal",
+      "scratch-inc",
+      "spelunky",
+      "stickman-destruction",
+      "stickman-fighto",
+      "ut-last-breath",
+      "worst-time-sim"
+    ]
   ]
 }
