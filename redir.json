@@ -45,7 +45,8 @@
     "web-ports/antonblast": "/distribution/f16510b1c8d16baa/",
     "bubbls/youtube-playables@8c0add17e99e4cbe9eaf6bb9e7487c3ad08c915a": "/distribution/6495a706d3eab763/",
     "bubbls/ugs-file-encryption@754a57837e92bb4552e8247c6a401bd4ce8e4ee7": "/distribution/a44b71aa50a82629/",
-    "akevbo/lumassets@39dcf72cfd3d38396758105fcd0a41ac651a0bc1": "/distribution/5f86589bfbfa1093/"
+    "akevbo/lumassets@39dcf72cfd3d38396758105fcd0a41ac651a0bc1": "/distribution/5f86589bfbfa1093/",
+    "bubblfan/biologyexams": "/distribution/2dcfe2aa5ced4f70/"
   },
   "repos": {},
   "identity": {
@@ -56,5 +57,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-29T23:59:26Z"
+  "updated": "2026-12-29T23:59:34Z"
 }
