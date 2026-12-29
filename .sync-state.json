@@ -288,5 +288,25 @@
       "games/stickmanboost",
       "games/stickmanclimb"
     ]
+  ],
+  "genizy/brainrot": [
+    "62d9ad5dc24b75038d4effe4f7e2cb889eb7b886",
+    [
+      "build-a-plane",
+      "city-defense",
+      "cool-cars-run-3d",
+      "crush-cars-3d",
+      "destiny-run-3d",
+      "diamond-seeker",
+      "make-a-superboat",
+      "mega-car-jumps",
+      "robot-invasion",
+      "telekinesis-attack",
+      "telekinesis-car",
+      "telekinesis-drive",
+      "triple-match-3d",
+      "tug-of-war-with-cars",
+      "weapon-craft-run"
+    ]
   ]
 }
