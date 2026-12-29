@@ -34,7 +34,8 @@
     "udbsite/adofai@f170efcb1b532312817e69f26ce3f84c99940238": "/distribution/b61b3e3b8aeaf339/",
     "bubbls/ruffle@a25d711e6294241dd4ad89f5ef65dc6bf34fcb24": "/distribution/589ec74aeecdfd47/",
     "bubbls/ugs-file-encryption@5b0d188b716d05bd4264c4096ad358d5add6388e": "/distribution/ae807a7d92a47f2d/",
-    "asianmemeboi/aaa-fun-world@2f45ea1aca0db7f1963e694bc2034d9ea885585b": "/distribution/f5b34eb98ecaa261/"
+    "asianmemeboi/aaa-fun-world@2f45ea1aca0db7f1963e694bc2034d9ea885585b": "/distribution/f5b34eb98ecaa261/",
+    "asianmemeboi/aaa-fun-world@ab575a02be519d81b04e1141d0de42da4eba0997": "/distribution/3ec5c9486132f58e/"
   },
   "repos": {},
   "identity": {
@@ -45,5 +46,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-29T23:58:31Z"
+  "updated": "2026-12-29T23:58:34Z"
 }
