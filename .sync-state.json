@@ -172,5 +172,47 @@
       "fullapi.js",
       "gameapi.js"
     ]
+  ],
+  "freebuisness/assets": [
+    "e0615b8153f2c7884eb7b429934cf5e3c4f1837c",
+    [
+      "113",
+      "121",
+      "122",
+      "124",
+      "129",
+      "186",
+      "198",
+      "198/Build/WEB1.2.1.data.unityweb",
+      "198/Build/WEB1.2.1.wasm.code.unityweb",
+      "198/Build/WEB1.2.1.wasm.framework.unityweb",
+      "199",
+      "200",
+      "260",
+      "294",
+      "296",
+      "296/Play.js",
+      "296/Play.wasm",
+      "306",
+      "309",
+      "310",
+      "311",
+      "315",
+      "317",
+      "330",
+      "346",
+      "347",
+      "351",
+      "352",
+      "434",
+      "434/assets/project.json",
+      "441",
+      "442/infinimoes.js",
+      "447",
+      "702",
+      "merge.js",
+      "misc/5asterisk30.swf",
+      "yandex-sdk.js"
+    ]
   ]
 }
