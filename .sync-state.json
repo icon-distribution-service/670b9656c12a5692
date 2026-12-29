@@ -257,5 +257,11 @@
       "version/time-s3/ts3.jpg&quot;",
       "version/time-s3/ts3.loader.js"
     ]
+  ],
+  "lee2sman/everyday@d45d601d2c4d60adf809a0b677c00b7d12aba7e9": [
+    "d45d601d2c4d60adf809a0b677c00b7d12aba7e9",
+    [
+      "96/TemplateData/UnityProgress.js"
+    ]
   ]
 }
