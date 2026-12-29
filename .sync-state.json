@@ -374,5 +374,23 @@
     [
       "famidash.nes"
     ]
+  ],
+  "bubbls/ugs-file-encryption@35728ab339fe19751152ee79e06fe3b419bd8b59": [
+    "35728ab339fe19751152ee79e06fe3b419bd8b59",
+    [
+      "Tetris "
+    ]
+  ],
+  "samtheskeleton/fnf-mods-v2": [
+    "66fa4d72a20e17b7bee679d705869ab087033f15",
+    [
+      "Vs. Seek"
+    ]
+  ],
+  "ovolve/2048-ai": [
+    "226be513371ce2493843b2485c280e2389ef7dad",
+    [
+      ""
+    ]
   ]
 }
