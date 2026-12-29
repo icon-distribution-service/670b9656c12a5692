@@ -315,5 +315,20 @@
       "storage/emulatorjs/data",
       "storage/emulatorjs/data/loader.js"
     ]
+  ],
+  "bubbls/ugs-file-encryption@cf2db6e9366385521ac2ce4e87b8d364aac61a37": [
+    "cf2db6e9366385521ac2ce4e87b8d364aac61a37",
+    [
+      "Pokemon - Red Version "
+    ]
+  ],
+  "a456pur/seraph@ae2fcc6d6a9cd051654fcc0519080db1f79cf2a7": [
+    "ae2fcc6d6a9cd051654fcc0519080db1f79cf2a7",
+    [
+      "games/bitlife/Build/BitLife.json",
+      "games/bitlife/Build/UnityLoader.js",
+      "games/bitlife/TemplateData/UnityProgress.js",
+      "storage/js/cloak.js"
+    ]
   ]
 }
