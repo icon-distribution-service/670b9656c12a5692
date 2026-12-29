@@ -5,8 +5,10 @@
   "repos": {},
   "identity": {
     "owner": "icon-distribution-service",
-    "repo": "ca732eb8895f5e3a",
+    "repo": "e7dfc581a0ce7845",
     "previous_owners": [],
-    "previous_repos": []
+    "previous_repos": [
+      "ca732eb8895f5e3a"
+    ]
   }
 }
