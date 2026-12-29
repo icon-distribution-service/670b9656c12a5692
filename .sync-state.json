@@ -263,5 +263,12 @@
     [
       "96/TemplateData/UnityProgress.js"
     ]
+  ],
+  "lordsofdank/getawayshootout@9e99964c43638346680fce45d3b296408da61181": [
+    "9e99964c43638346680fce45d3b296408da61181",
+    [
+      "Build/GetawayShootoutTwoPlayerGamesOrg.json",
+      "Build/UnityLoader.js"
+    ]
   ]
 }
