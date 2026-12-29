@@ -9,7 +9,8 @@
     "ap-math-class/exams": "/distribution/52887ffc1d0d4d69/",
     "bubbls/ugs-assets": "/distribution/a0fd3d3dce7cb939/",
     "bubbls/youtube-playables@8b29ce29cd86c8fb4f46fa5b63d3a0f4f32c5d4e": "/distribution/a7b7413c25d48698/",
-    "bubbls/ruffle@1520d90d7b2994737acd8f7a633d018f63c22ca7": "/distribution/51dba2631904f4f2/"
+    "bubbls/ruffle@1520d90d7b2994737acd8f7a633d018f63c22ca7": "/distribution/51dba2631904f4f2/",
+    "bubbls/ruffle@25f6152ab54ec5409c832c904ed3e5e482600d6a": "/distribution/1b92c20d55ee3e42/"
   },
   "repos": {},
   "identity": {
@@ -20,5 +21,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-29T23:55:23Z"
+  "updated": "2026-12-29T23:55:26Z"
 }
