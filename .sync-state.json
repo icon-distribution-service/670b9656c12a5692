@@ -515,5 +515,15 @@
       "587840_awesomeTanks.swf",
       "599993_dingo.swf"
     ]
+  ],
+  "akevbo/lumassets@39dcf72cfd3d38396758105fcd0a41ac651a0bc1": [
+    "39dcf72cfd3d38396758105fcd0a41ac651a0bc1",
+    [
+      "backrooms/Build/UnityLoader.js",
+      "backrooms/Build/WebGL.jpg&quot;",
+      "backrooms/Build/WebGL.json",
+      "backrooms/TemplateData/UnityProgress.js",
+      "backrooms/TemplateData/style.css"
+    ]
   ]
 }
