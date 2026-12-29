@@ -83,4 +83,4 @@ jobs:
           GAMES: ${{ inputs.games }}
           MAX_MB: ${{ inputs.max_mb || '50' }}
           LIMIT: ${{ inputs.limit || '0' }}
-        run: gh workflow run sync.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f continuation=true -f games="$GAMES" -f max_mb="$MAX_MB" -f limit="$LIMIT"
+        run: gh workflow run sync.yml --repo "$GITHUB_REPOSITORY_OWNER/${{ steps.sync.outputs.repo }}" --ref "$GITHUB_REF_NAME" -f continuation=true -f games="$GAMES" -f max_mb="$MAX_MB" -f limit="$LIMIT"

@@ -149,6 +149,17 @@ def restore(gone, redir, state, dirs):
         commit('Send links from deleted storage repos back upstream', d)
     save('redir.json', redir); save('.sync-state.json', state); commit('Forget deleted storage repos')
 
+def rename_self(org, redir):
+    """Give this repo a new random name too; redir.json remembers the old ones for link updates."""
+    global REPO
+    me, old, new = redir['identity'], REPO, secrets.token_hex(8)
+    try: org.rename(old, new)
+    except urllib.error.URLError as e: print(f'could not rename {old}: {e}'); return
+    me['previous_repos'].append(old); me['repo'] = REPO = new
+    url = git('remote', 'get-url', 'origin').strip()
+    git('remote', 'set-url', 'origin', re.sub(rf'/{re.escape(old)}(\.git)?$', f'/{new}.git', url, flags=re.I))
+    save('redir.json', redir); commit('Rename this repo')
+
 def clone(name):
     d = tempfile.mkdtemp(prefix='store-')
     git('clone', '-q', '--depth', '1', '--filter=blob:none', '--no-checkout', f'{GIT_BASE}/{ORG}/{name}.git', d)
@@ -418,7 +429,10 @@ def main(org=None, opener=clone):
     gone = []
     if org:
         gone = rotate(org, redir, os.environ.get('CONTINUE') != 'true')
+        if os.environ.get('CONTINUE') != 'true': rename_self(org, redir)
         size['.'] = (org.by_name(REPO) or {}).get('size', 0) * 1024
+    if os.environ.get('GITHUB_OUTPUT'):          # the restart step needs the current name
+        with open(os.environ['GITHUB_OUTPUT'], 'a') as f: f.write(f'repo={REPO}\n')
     where = {rid: opener(r['name']) for rid, r in repos.items()}
     for rid, d in where.items(): size[d] = repos[rid]['bytes']
     dirs = ['.', *where.values()]

@@ -40,9 +40,9 @@ class SyncTest(unittest.TestCase):
 
 class FakeOrg:
     def __init__(self, up):
-        self.up, self.repos, self.next = up, {}, 7
+        self.up, self.repos, self.next, self.main = up, {}, 7, 'ca732eb8895f5e3a'
     def by_name(self, n):
-        if n.lower() == 'ca732eb8895f5e3a': return {'size': 10**8}     # main repo is already full
+        if n == self.main: return {'size': 10**8}     # main repo is already full
         return next(({'id': i, 'name': v, 'size': 0} for i, v in self.repos.items() if v == n), None)
     def by_id(self, i):
         return {'id': int(i), 'name': self.repos[int(i)], 'size': 0} if int(i) in self.repos else None
@@ -52,6 +52,7 @@ class FakeOrg:
         self.repos[i] = name
         return {'id': i}
     def rename(self, old, new):
+        if old == self.main: self.main = new; return
         i = next(i for i, v in self.repos.items() if v == old)
         self.repos[i] = new
         (self.up / f'{old}.git').rename(self.up / f'{new}.git')
@@ -88,10 +89,12 @@ class RotateTest(unittest.TestCase):
             self.assertNotIn(second, (site / 'p.html').read_text())
         finally: os.chdir(old)
         self.assertNotEqual(first, second)
+        self.assertNotEqual(org.main, 'ca732eb8895f5e3a')
         self.assertEqual(len(second), 16)
         self.assertIn(f'/{second}@main/distribution/', renamed)
         redir = json.loads((site / 'redir.json').read_text())
         self.assertEqual(list(redir['repos']), ['8'])
+        self.assertEqual(redir['identity']['repo'], org.main)
         self.assertEqual(redir['repos']['8']['sources'], ['some/src'])
 
 class SolidTest(unittest.TestCase):
@@ -99,6 +102,7 @@ class SolidTest(unittest.TestCase):
         sys.path.insert(0, str(pathlib.Path(SCRIPT).parent))
         import sync
         self.sync, self.old = sync, os.getcwd()
+        sync.ORG, sync.REPO = 'icon-distribution-service', 'ca732eb8895f5e3a'
         self.t = pathlib.Path(tempfile.mkdtemp())
         os.environ.update(GIT_CONFIG_COUNT='2', GIT_CONFIG_KEY_0='user.name', GIT_CONFIG_VALUE_0='t',
                           GIT_CONFIG_KEY_1='user.email', GIT_CONFIG_VALUE_1='t@t')
