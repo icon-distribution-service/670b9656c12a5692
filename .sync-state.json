@@ -470,5 +470,11 @@
       "wordle/js/main.js",
       "wordle/manifest.json"
     ]
+  ],
+  "genizy/assets@ff73bc4b150bcc3d18fe719bdb50e4338742e4f9": [
+    "ff73bc4b150bcc3d18fe719bdb50e4338742e4f9",
+    [
+      "ages-of-conflict"
+    ]
   ]
 }
