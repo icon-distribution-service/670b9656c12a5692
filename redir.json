@@ -2,7 +2,8 @@
   "html": "/html/",
   "covers": "/covers/",
   "sources": {
-    "n-101-1/1": "/distribution/19b2405aa514d7d5/"
+    "n-101-1/1": "/distribution/19b2405aa514d7d5/",
+    "bubbls/youtube-playables": "/distribution/9f7a4622e174601f/"
   },
   "repos": {},
   "identity": {
@@ -13,5 +14,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-29T23:52:49Z"
+  "updated": "2026-12-29T23:53:23Z"
 }
