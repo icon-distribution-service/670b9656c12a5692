@@ -38,7 +38,8 @@
     "asianmemeboi/aaa-fun-world@ab575a02be519d81b04e1141d0de42da4eba0997": "/distribution/3ec5c9486132f58e/",
     "asianmemeboi/aaa-fun-world@6ecabf5eced5e166e4cf7ed9c45510512be15a75": "/distribution/8327a2dace7c88a4/",
     "wnasmile/lamar": "/distribution/51d264e25d6b5b09/",
-    "genizy/assets@ff73bc4b150bcc3d18fe719bdb50e4338742e4f9": "/distribution/7f76cb0e9c5ffd91/"
+    "genizy/assets@ff73bc4b150bcc3d18fe719bdb50e4338742e4f9": "/distribution/7f76cb0e9c5ffd91/",
+    "bubbls/youtube-playables@149c5018a75690eac83f052bfc6601e31ec0459b": "/distribution/4de5886a867b276f/"
   },
   "repos": {},
   "identity": {
@@ -49,5 +50,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-29T23:58:58Z"
+  "updated": "2026-12-29T23:59:03Z"
 }
