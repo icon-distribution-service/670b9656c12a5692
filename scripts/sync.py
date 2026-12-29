@@ -188,7 +188,7 @@ def write(p, text):
 def text_files(root='.'):
     for p in git('ls-files', '-z', '--cached', '--others', '--exclude-standard', cwd=root).split('\0'):
         if p.lower().endswith(TEXT) and not p.startswith(('.', 'scripts/', 'tests/')) \
-           and p != 'redir.json' and os.path.isfile(os.path.join(root, p)):
+           and p not in ('redir.json', 'converted.json') and os.path.isfile(os.path.join(root, p)):
             yield os.path.join(root, p)
 
 def read(p):
@@ -395,6 +395,18 @@ def reset(redir):
         shutil.rmtree(folder, ignore_errors=True)
     return {'name': REPO, 'previous': redir['identity']['previous_repos'], 'sources': keys}
 
+def write_converted(redir):
+    """converted.json: games ready to play, i.e. their page has no third-party source left."""
+    folder, ready = redir.get('html', '/html/').strip('/'), []
+    for g in load('zones.json', []):
+        url = g.get('url', '')
+        if '{HTML_URL}/' not in url: continue
+        path = f"{folder}/{url.split('{HTML_URL}/', 1)[1].split('?')[0]}"
+        text = read(path)
+        if text is not None and not any(parse(m) for m in urls_in(text)):
+            ready.append({'id': g['id'], 'name': g['name'], 'file': path})
+    save('converted.json', ready)
+
 def main(org=None, opener=clone):
     org = org or (Org() if os.environ.get('GH_TOKEN') else None)
     redir = load('redir.json', {})
@@ -477,6 +489,7 @@ def main(org=None, opener=clone):
         save('redir.json', redir); save('.sync-state.json', state)
         if used: commit(f'Sync {key}')
     rewrite(ok, {k: want[k] for k in ok if k in state}, dirs)
+    write_converted(redir)
     commit('Update index')
     left = len(set(want) - set(state))
     print(f'{left} of {len(want)} sources still to sync')

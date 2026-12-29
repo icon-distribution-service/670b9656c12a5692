@@ -161,5 +161,14 @@ class ResetTest(SolidTest):
         self.assertTrue(pathlib.Path('keep.js').exists())
         self.assertEqual(redir['sources'], {})
 
+class ConvertedTest(SolidTest):
+    def test_lists_only_games_without_outside_sources(self):
+        zones = [{'id': i, 'name': n, 'url': '{HTML_URL}/' + n} for i, n in enumerate(['a.html', 'b.html', 'gone.html'])]
+        repo(self.t, {'zones.json': json.dumps(zones), 'html/a.html': 'local',
+                      'html/b.html': 'https://cdn.jsdelivr.net/gh/o/x@main/g.js'})
+        os.chdir(self.t)
+        self.sync.write_converted({'html': '/html/'})
+        self.assertEqual([g['id'] for g in json.loads(pathlib.Path('converted.json').read_text())], [0])
+
 if __name__ == '__main__':
     unittest.main()
