@@ -126,7 +126,8 @@
     "kgurchiek/n-gon-controller": "/distribution/eabadae62ed3227a/",
     "3xiondev/n-gon-upgraded": "/distribution/82b7e6fa8a461ffb/",
     "coaldeficit/c-gon": "/distribution/135324298f7f0376/",
-    "kgurchiek/n-gon-portal-gun": "/distribution/612e618f28847e60/"
+    "kgurchiek/n-gon-portal-gun": "/distribution/612e618f28847e60/",
+    "martinmmcyt/osu@65e500d1cb100306acbfeffb310c84294da933c4": "/distribution/7b5c002be1c28525/"
   },
   "repos": {},
   "identity": {
@@ -137,5 +138,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:06:54Z"
+  "updated": "2026-12-30T00:06:57Z"
 }
