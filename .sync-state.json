@@ -1287,5 +1287,11 @@
     [
       "retro bowl/html5game/RetroBowl.js"
     ]
+  ],
+  "kripken/emscripten-site": [
+    "615fd11062532b8902befd9c3a31d9d2ee69c9cd",
+    [
+      "docs/api_reference/preamble.js.html"
+    ]
   ]
 }
