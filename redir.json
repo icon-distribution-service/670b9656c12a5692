@@ -298,7 +298,8 @@
     "web-ports/miside": "/distribution/98e8a15ed5d278ef/",
     "web-ports/roam0120@22de8d3b5659723c4c6986439ab13349e79320c3": "/distribution/3924894c440419ee/",
     "shayderrr/port": "/distribution/be26a3ac2675dae6/",
-    "web-ports/srb2": "/distribution/e17f28d9e4063512/"
+    "web-ports/srb2": "/distribution/e17f28d9e4063512/",
+    "bubblfan/survivor": "/distribution/dc20f10a8f0a3bbf/"
   },
   "repos": {
     "1517363700": {
@@ -441,7 +442,7 @@
       "previous": [
         "b5fc602740a06b99"
       ],
-      "bytes": 4221484592,
+      "bytes": 4407919397,
       "sources": [
         "genizy/quake3",
         "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3",
@@ -465,7 +466,8 @@
         "web-ports/miside",
         "web-ports/roam0120@22de8d3b5659723c4c6986439ab13349e79320c3",
         "shayderrr/port",
-        "web-ports/srb2"
+        "web-ports/srb2",
+        "bubblfan/survivor"
       ]
     }
   },
@@ -480,5 +482,5 @@
       "93a178327a1a27a2"
     ]
   },
-  "updated": "2026-12-30T05:33:12Z"
+  "updated": "2026-12-30T05:33:40Z"
 }
