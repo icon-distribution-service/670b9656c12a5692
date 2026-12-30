@@ -1,0 +1,44 @@
+name: Split large files
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/split.py
+      - .github/workflows/split.yml
+  workflow_run:
+    workflows: [Sync asset repos]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: asset-sync
+
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          token: ${{ secrets.GDATA_TOKEN }}
+          sparse-checkout: |
+            /html/
+            /scripts/
+            /parts.json
+            /redir.json
+          sparse-checkout-cone-mode: false
+
+      - name: Split files over 20 MB and update pages
+        env:
+          GH_TOKEN: ${{ secrets.GDATA_TOKEN }}
+          PYTHONUNBUFFERED: '1'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 -B scripts/split.py
