@@ -83,7 +83,8 @@
     "binbashbanana/gstore": "/distribution/519fb57916bdcde8/",
     "web-ports/dumb-ways-to-die": "/distribution/768a751722cc2c4d/",
     "bubbls/ugs-assets@9defddfd6a5653144cd8c423f6fb83d532dc9967": "/distribution/69b0e71f5b826924/",
-    "bubbls/escape-road@45b2d69c626dc365753f6922d2c48c4075683ef5": "/distribution/1e550acfdff1989b/"
+    "bubbls/escape-road@45b2d69c626dc365753f6922d2c48c4075683ef5": "/distribution/1e550acfdff1989b/",
+    "stinkalistic/flash-games": "/distribution/869c94d4737aecc7/"
   },
   "repos": {},
   "identity": {
@@ -94,5 +95,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:03:02Z"
+  "updated": "2026-12-30T00:03:07Z"
 }
