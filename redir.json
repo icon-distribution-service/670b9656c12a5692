@@ -254,10 +254,11 @@
   },
   "identity": {
     "owner": "icon-distribution-service",
-    "repo": "e7dfc581a0ce7845",
+    "repo": "670b9656c12a5692",
     "previous_owners": [],
     "previous_repos": [
-      "ca732eb8895f5e3a"
+      "ca732eb8895f5e3a",
+      "e7dfc581a0ce7845"
     ]
   },
   "updated": "2026-12-30T00:12:12Z"
