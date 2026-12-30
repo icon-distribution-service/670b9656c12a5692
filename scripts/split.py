@@ -207,7 +207,7 @@ def fit_pages(state, folder='html'):
             continue
         with open(path, encoding='utf-8', errors='surrogateescape', newline='') as f:
             old = f.read()
-        new = fit(old, manifest)
+        new = fit(old, state)
         if new != old:
             with open(path, 'w', encoding='utf-8', errors='surrogateescape', newline='') as f:
                 f.write(new)
