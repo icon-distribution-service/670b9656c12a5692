@@ -132,6 +132,12 @@
    "cdbd166a2cbfa6815e7e8cc362a9c59780e130a4",
    "1517609894"
   ],
+  "distribution/085b0769e7910c8b/brawl-3d/Build/brawl.wasm.part3": [
+   2,
+   20866662,
+   "c5f67a6cba436182e60baa71e668cdddc53dfa9a",
+   "1517609894"
+  ],
   "distribution/11b4f1ab90d85c32/boom-slingers-reboom/Build/2cbda98ae67d1b28f920398806093415.wasm.part1": [
    2,
    20866662,
@@ -474,6 +480,18 @@
    "13e2362f0c1c1efdd5f8da3c15aa87ade1e854de",
    "1517609894"
   ],
+  "distribution/1ddcf93f849bef61/build-a-big-army/Build/Build.data": [
+   2,
+   29007080,
+   "ba835365a84cd561444ef86e2ac9d9f63f0cb7dd",
+   "1517609894"
+  ],
+  "distribution/1ddcf93f849bef61/build-a-big-army/Build/Build.wasm": [
+   5,
+   84243174,
+   "19cf8de6fcd33c943d2312c6c6f5c3dd912ae45e",
+   "1517609894"
+  ],
   "distribution/1ddcf93f849bef61/build-a-plane/Build/Plane Evolution.data.unityweb": [
    2,
    21053568,
@@ -588,17 +606,59 @@
    "099fb70cf6c057b21d9e6f7a74b445bccf9dd2bc",
    "1517458011"
   ],
+  "distribution/1ddcf93f849bef61/makeover-run/Build/MakeOverRun.wasm": [
+   3,
+   38860369,
+   "f0bf11f6d05152d46b3f6f84c20e9436039d6f00",
+   "1517609894"
+  ],
   "distribution/1ddcf93f849bef61/mega-car-jumps/Build/MegaRamp_YG_Release.data.unityweb": [
    2,
    22327640,
    "7d6cf7a697c661a903e759fb0f1085349476723e",
    "1517458011"
   ],
+  "distribution/1ddcf93f849bef61/monster-box-3d/Build/Builds.data": [
+   3,
+   48481942,
+   "f25880bd7026f8f9c89dee7810e29a9af064eb36",
+   "1517609894"
+  ],
+  "distribution/1ddcf93f849bef61/monster-box-3d/Build/Builds.wasm": [
+   3,
+   39913445,
+   "f82688b6276c2d9c72adbf36fb7ffce909615005",
+   "1517609894"
+  ],
   "distribution/1ddcf93f849bef61/robot-invasion/Build/a0629dd4cc583f2b77969153e8880d94.wasm": [
    2,
    28519212,
    "4c73d4f7d5a87e933422256b01ca7e0ea236ef27",
    "1517458011"
+  ],
+  "distribution/1ddcf93f849bef61/seat-jam-3d/Build/8daa97d329e03a43bfdd7b83f551f98e.data": [
+   2,
+   24201707,
+   "166a1f91e075833249de42484023c8023dfe7571",
+   "1517609894"
+  ],
+  "distribution/1ddcf93f849bef61/seat-jam-3d/Build/cfe03f7c1ba8acd898bd61ffafda1b58.wasm": [
+   3,
+   45058330,
+   "675e16115aee86aa5121e86dfac2d90de4c9c5b4",
+   "1517609894"
+  ],
+  "distribution/1ddcf93f849bef61/shooting-master/Build/Build.data": [
+   2,
+   33617142,
+   "475e3ba5adadb99f165772f9306331f586887272",
+   "1517609894"
+  ],
+  "distribution/1ddcf93f849bef61/shooting-master/Build/Build.wasm": [
+   3,
+   55938185,
+   "6c049c09e0ba2090cca5a2782b44a87af0637eda",
+   "1517609894"
   ],
   "distribution/1ddcf93f849bef61/telekinesis-attack/Build/TelekinesisQuest.data.unityweb": [
    2,
@@ -1919,7 +1979,7 @@
    ]
   },
   "1517609894": {
-   "bytes": 2109492937,
+   "bytes": 2529680973,
    "name": "3b81fe1a5329118d",
    "previous": [
     "f43a87f8b37b691b"
