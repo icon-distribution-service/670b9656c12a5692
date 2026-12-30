@@ -995,5 +995,12 @@
     [
       "madness-project-nexus.swf"
     ]
+  ],
+  "stinkalistic/ugs": [
+    "bc13cc7651ca3e238d734ba1e37964c3b8607071",
+    [
+      "MISC/wolfenstein",
+      "SWFs/463241_MeatBoyEasier.swf"
+    ]
   ]
 }
