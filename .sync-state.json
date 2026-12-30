@@ -2248,5 +2248,11 @@
       "solar-smash/StreamingAssets/AssetBundles/WebGL/planets",
       "solar-smash/StreamingAssets/AssetBundles/WebGL/planets2"
     ]
+  ],
+  "web-ports/daddygame": [
+    "494236f0a6db3434242d7ea632b7cd83f19e3a63",
+    [
+      ""
+    ]
   ]
 }

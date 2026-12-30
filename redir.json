@@ -280,7 +280,8 @@
     "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3": "/distribution/3dae1513daa5ddb6/",
     "shayderrr/idk": "/distribution/7924a21cb2b5a193/",
     "slqntdevss/shiftatmidnightport@9d5cffa1e1b7ca2e35e1fb6154c77eb87c4f0a4a": "/distribution/4e9e399c1dd28bba/",
-    "bubbls/youtube-playables@c5eefc5c13316b94c58e63cb5270b99a13c88fea": "/distribution/9ea9d7f44b22f85c/"
+    "bubbls/youtube-playables@c5eefc5c13316b94c58e63cb5270b99a13c88fea": "/distribution/9ea9d7f44b22f85c/",
+    "web-ports/daddygame": "/distribution/73ada015d0eb499c/"
   },
   "repos": {
     "1517363700": {
@@ -420,13 +421,14 @@
     "1517592093": {
       "name": "b5fc602740a06b99",
       "previous": [],
-      "bytes": 596794514,
+      "bytes": 723448307,
       "sources": [
         "genizy/quake3",
         "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3",
         "shayderrr/idk",
         "slqntdevss/shiftatmidnightport@9d5cffa1e1b7ca2e35e1fb6154c77eb87c4f0a4a",
-        "bubbls/youtube-playables@c5eefc5c13316b94c58e63cb5270b99a13c88fea"
+        "bubbls/youtube-playables@c5eefc5c13316b94c58e63cb5270b99a13c88fea",
+        "web-ports/daddygame"
       ]
     }
   },
@@ -440,5 +442,5 @@
       "670b9656c12a5692"
     ]
   },
-  "updated": "2026-12-30T04:51:32Z"
+  "updated": "2026-12-30T04:51:56Z"
 }
