@@ -193,7 +193,8 @@
     "ranny31ranny/5471": "/distribution/9fe7a88e787cd2db/",
     "genizy/cc3d-mobile": "/distribution/a1d9621225d2059d/",
     "bubblfan/quake3": "/distribution/dee4e61af8d62fb9/",
-    "bubbls/ugs-assets@eb32298b67aacb3c73695ddfd68cb04803b3235e": "/distribution/cc6627ac89da82f2/"
+    "bubbls/ugs-assets@eb32298b67aacb3c73695ddfd68cb04803b3235e": "/distribution/cc6627ac89da82f2/",
+    "awaiblecomponent/575": "/distribution/33a99630f1cb7ca8/"
   },
   "repos": {
     "1517363700": {
@@ -266,5 +267,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:39:22Z"
+  "updated": "2026-12-30T00:39:29Z"
 }
