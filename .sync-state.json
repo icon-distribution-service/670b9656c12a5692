@@ -1626,5 +1626,11 @@
     [
       "bad-parenting"
     ]
+  ],
+  "web-ports/clover-pit": [
+    "2ea4c7c5e25f56caacbec13c8540bc70cc81ff66",
+    [
+      ""
+    ]
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "Build/CloverPit.data.part1": "6d309df784e6295b1cac441722e345152d966536",
+  "Build/CloverPit.data.part2": "9ca199a3db0b97d6e479006e2e7a821979ce0349",
+  "Build/CloverPit.data.part3": "7e6f2351d97f589c7d92070e8bedd2b8aa3b1bb0",
+  "Build/CloverPit.framework.js": "e5ed5cfcf5f1fc887b28a0911ce3ddfc2cf6d77a",
+  "Build/CloverPit.loader.js": "b5ad940e32ed3994f4ecdb7db1af36face662ca3",
+  "Build/CloverPit.wasm.part1": "851bf5683d63067b920a9a2215f8404d3cc89113",
+  "Build/CloverPit.wasm.part2": "8b4ee44d160ed7608ee043703eaf2a5b592cf08c",
+  "Build/CloverPit.wasm.part3": "c55c9cc94e92ebc48b8d178ee2a28f51cb211b0d",
+  "TemplateData/favicon.ico": "07db393850608b8752b24045c47c03b19bb35610",
+  "TemplateData/icons/unity-logo-dark.png": "0229335b208c37e4f719ec6ee26ef66fe4d8cd4f",
+  "TemplateData/icons/unity-logo-light.png": "35220416205249f19f6b8620a20ee8f0e9c6c028",
+  "TemplateData/progress-bar-empty-dark.png": "d01612f729991d6b606e9148c70014b2d5aa5a00",
+  "TemplateData/progress-bar-empty-light.png": "593a32907e093f9d802865cfbb1ea46a2946bc56",
+  "TemplateData/progress-bar-full-dark.png": "c432c8666d955307ec7c690ef3624e50093513fe",
+  "TemplateData/progress-bar-full-light.png": "e683131ab7c4fb84dd3c70b8b0869adf11da0536",
+  "TemplateData/style.css": "0ead8d5e3761c76dee2be6a692caa90ad198ee0c",
+  "TemplateData/unity-logo-dark.png": "2c3323841b378f8f84e7bf977e1292a982fe563b",
+  "TemplateData/unity-logo-light.png": "9f0ab84b9d5f75c2c2de21c18d382c8d7adff393",
+  "TemplateData/webmemd-icon.png": "ba3aae983f1cd4be91b29d1e42e3daa7b5029f03",
+  "index.html": "a2bb76a06dc55be5f9991fed2b616e089957ee20"
+}
