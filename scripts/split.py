@@ -37,7 +37,7 @@ def api(repo, path, body=None, method=None, raw=False):
     headers = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'User-Agent': 'split',
                'Accept': 'application/vnd.github.raw+json' if raw else 'application/vnd.github+json'}
     data = None if body is None else json.dumps(body).encode()
-    request = urllib.request.Request(f'https://api.github.com/repos/{repo}/{path}', data, headers, method=method)
+    request = urllib.request.Request(f'https://api.github.com/repos/{repo}/{path}'.rstrip('/'), data, headers, method=method)
     for attempt in range(8):
         try:
             with urllib.request.urlopen(request, timeout=300) as response:
