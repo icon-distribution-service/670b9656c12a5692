@@ -1886,5 +1886,16 @@
     [
       ""
     ]
+  ],
+  "genizy/cg-rip": [
+    "151f9126d2ccb6b81dc0f93155e305900d423d5c",
+    [
+      "boom-slingers-reboom",
+      "dalgona-candy-honeycomb-cookie",
+      "layers-roll",
+      "lazy-jumper",
+      "man-runner-2048",
+      "shovel-3d"
+    ]
   ]
 }
