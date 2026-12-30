@@ -1,0 +1,23 @@
+{
+  "Build/UnityLoader.js": "ea3d7816c7455b802aa072b803881ed43e00ecfb",
+  "Build/power-hover.asm.code.unityweb.part1": "f444fbb1024d1198767254609cad34fc0a7a0a57",
+  "Build/power-hover.asm.code.unityweb.part2": "c0534620f42556db390fc9e7dae11246a537b397",
+  "Build/power-hover.asm.framework.unityweb": "b725544347409573c61d9710fcd6a5f05d55c08d",
+  "Build/power-hover.asm.memory.unityweb": "b65a3d6c6a3037b79ebf561c84972f9fcdddc4c7",
+  "Build/power-hover.data.unityweb.part1": "892251c1001c6c3ea095ce9e1a2cff2190608e23",
+  "Build/power-hover.data.unityweb.part2": "a0d9733b8c69756e7b5b505abd66ce421b3f13c3",
+  "Build/power-hover.data.unityweb.part3": "ec9daad99e38e8f60b64b8f3c3301579d8af6342",
+  "Build/power-hover.json": "89133b2733759f29b7239aa15f6fd3d35efbad70",
+  "TemplateData/UnityProgress.js": "1ed4372addbb098d3184e95c569cfaba209016c2",
+  "TemplateData/favicon.ico": "dd6bf7e9cec4d87389fad00e34cd385321d748e1",
+  "TemplateData/fullscreen.png": "22cfc35fdb3c4986288d1f66366504ea81247a68",
+  "TemplateData/progressEmpty.Dark.png": "eff47305a245c043af40c2dc4354b9a29691acd9",
+  "TemplateData/progressEmpty.Light.png": "b428ec4cd00b0049dac1621949565190e5b6de72",
+  "TemplateData/progressFull.Dark.png": "3e5c8a0bd68cfcfb93e2530e71a40610fddcda8c",
+  "TemplateData/progressFull.Light.png": "0064427ceed881c7fc798002113f1eed863f8d8e",
+  "TemplateData/progressLogo.Dark.png": "c15fb23d284d5c0434e69b8c69844e17a2e73421",
+  "TemplateData/progressLogo.Light.png": "cdd4f742d6eb7a3a89816e297848b8e99c5dbf5b",
+  "TemplateData/style.css": "d4078cdf9097f377b2e36bac3c4af87259bd6289",
+  "TemplateData/webgl-logo.png": "8af9ba61d8b8f28d19839c70de91f50716f3eb75",
+  "index.html": "1619f5d06db6c14ca6bdb6ce18380056f633c3e3"
+}

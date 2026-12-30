@@ -1989,5 +1989,11 @@
     [
       ""
     ]
+  ],
+  "web-ports/power-hover": [
+    "c67e34e316cac468a24cfcdf543dc9878a9e23ff",
+    [
+      ""
+    ]
   ]
 }
