@@ -1995,5 +1995,11 @@
     [
       ""
     ]
+  ],
+  "clever-portal/useless": [
+    "1af9de080eb8e49569ef55682ee452f6b7ab1078",
+    [
+      "rocket-goal"
+    ]
   ]
 }
