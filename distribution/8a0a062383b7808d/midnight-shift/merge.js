@@ -85,7 +85,7 @@
         loadingDiv.style.transition = 'opacity 0.5s';
         setTimeout(() => {
           if (loadingDiv) {
-            (document.documentElement.removeAttribute("data-sg-busy"), (document.documentElement.removeAttribute("data-sg-busy"), loadingDiv.remove()));
+            (document.documentElement.removeAttribute("data-sg-busy"), (document.documentElement.removeAttribute("data-sg-busy"), (document.documentElement.removeAttribute("data-sg-busy"), loadingDiv.remove())));
           }
         }, 500);
       }, 1000);
