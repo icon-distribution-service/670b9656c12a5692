@@ -63,7 +63,8 @@
     "67-factory/web-ports": "/distribution/da44d44ed1469eb1/",
     "bubbls/youtube-playables@213d19aad1db5acdebe8e07a80ae4998f3146e33": "/distribution/39fbfaf57da09131/",
     "jackilyna/lightspark@a0ef15891c7ae753c5d5117af8c919d9af994b1c": "/distribution/cbaf81bca055640d/",
-    "starrepo444/classroomplayv2@c28ef0cfdccbbfc61a42d9954f14af3115c7398a": "/distribution/55db532b0c7fe4e3/"
+    "starrepo444/classroomplayv2@c28ef0cfdccbbfc61a42d9954f14af3115c7398a": "/distribution/55db532b0c7fe4e3/",
+    "waycrosspublicmedia/whatver": "/distribution/b21d821c26c4495c/"
   },
   "repos": {},
   "identity": {
@@ -74,5 +75,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:01:20Z"
+  "updated": "2026-12-30T00:01:38Z"
 }

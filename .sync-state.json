@@ -659,5 +659,28 @@
       "games/flash/swf/cannon-basketball-2.swf",
       "games/flash/swf/cubefield.swf"
     ]
+  ],
+  "waycrosspublicmedia/whatver": [
+    "f7553d10209f816c80ea9b8fb4e2342fc9750777",
+    [
+      "catconnection",
+      "catgunner",
+      "chiipuz",
+      "groongroon",
+      "jumpjousts",
+      "jumpjousts2",
+      "krabbykatch",
+      "nextyou",
+      "rigbmx/rigbmx-en-290817",
+      "rigbmx2",
+      "spongebob-landho",
+      "spongebob-landho/jsembed.js",
+      "spongebob-run",
+      "spongebob-sizzle",
+      "spongebob-stacker",
+      "spongebob-tasty",
+      "spongebob-thekahrahtaysquid",
+      "spongebob-weresquirrel"
+    ]
   ]
 }
