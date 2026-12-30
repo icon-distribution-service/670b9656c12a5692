@@ -268,7 +268,8 @@
     "selenite-cc/selenite-old@9c743188888af0986c8c7b293dbac8f9e421a4ee": "/distribution/9e1eec25e52ae4f2/",
     "somerandomfella/portsandrips": "/distribution/05be16576c975bf2/",
     "classroomusers/notlook": "/distribution/74878431ba3b1c8b/",
-    "bubbls/cheesechomp@7adf6b379977b88fe2becd36070c546d462f1eec": "/distribution/26d7f4540321742e/"
+    "bubbls/cheesechomp@7adf6b379977b88fe2becd36070c546d462f1eec": "/distribution/26d7f4540321742e/",
+    "paracks342/endroll": "/distribution/bb7bd23b027c90f4/"
   },
   "repos": {
     "1517363700": {
@@ -277,7 +278,7 @@
         "4e651bab12530271",
         "1e4f466f5e3265eb"
       ],
-      "bytes": 4607467458,
+      "bytes": 4745874348,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -395,7 +396,8 @@
         "selenite-cc/selenite-old@9c743188888af0986c8c7b293dbac8f9e421a4ee",
         "somerandomfella/portsandrips",
         "classroomusers/notlook",
-        "bubbls/cheesechomp@7adf6b379977b88fe2becd36070c546d462f1eec"
+        "bubbls/cheesechomp@7adf6b379977b88fe2becd36070c546d462f1eec",
+        "paracks342/endroll"
       ]
     }
   },
@@ -409,5 +411,5 @@
       "670b9656c12a5692"
     ]
   },
-  "updated": "2026-12-30T04:47:17Z"
+  "updated": "2026-12-30T04:47:44Z"
 }
