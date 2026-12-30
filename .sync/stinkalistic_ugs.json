@@ -3,5 +3,19 @@
   "MISC/wolfenstein/index.html": "99c3d2806a2ecb5b69a0bc10dc98c968f570a6b7",
   "MISC/wolfenstein/index.js": "25b076a859633a6ddd5ba81ae68bc1d622651a0d",
   "MISC/wolfenstein/index.wasm": "2393a946d0b40d8ea4aa54554a46314078c9f158",
-  "SWFs/463241_MeatBoyEasier.swf": "3b6d562e27ba1fcaaa36de8b6765240158d9cb22"
+  "SWFs/463241_MeatBoyEasier.swf": "3b6d562e27ba1fcaaa36de8b6765240158d9cb22",
+  "ROMs/DOS/blood.html": "9a115920f6b477ca7b12f3539ac058378b6d9fef",
+  "ROMs/DOS/commandandconquer.html": "49d908676ab11ed90998b2dcf0a38fa69abdc543",
+  "ROMs/DOS/doom2.html": "547707de94cdd384cfaabd5f710208f9b74ce83b",
+  "ROMs/DOS/doom2d.html": "f60228ae5900401ced67e5d8400e46364de21cd4",
+  "ROMs/DOS/hacx.html": "1b50048e176b9179a697a8c5623b4a2f475abf69",
+  "ROMs/DOS/heretic.html": "fce51b865c3962802707a85b91dc9f9937030ca9",
+  "ROMs/DOS/js/browserfs.min.js": "17d22bea5835ff94c8b54e2ffe8dea15f550884f",
+  "ROMs/DOS/js/dosbox-sync.js": "d772e3c5adc2ccac719df500ca25273d46f9f22a",
+  "ROMs/DOS/js/dosbox-sync.mem": "6612545b8aee044ba7a4bf847931d8753198f7b2",
+  "ROMs/DOS/js/dosbox-x.js": "aa07b4d7dd35e7cf01dd8546e31c2bee233d8706",
+  "ROMs/DOS/js/es6-promise.js": "ee1ba96c0042ec7c35077e6e91a779a9c08ab8d9",
+  "ROMs/DOS/js/font.zip": "65dd914b68b024e7f08b7084101fbb30c790c472",
+  "ROMs/DOS/js/loader.js": "e163cd8eb605fb061d36054d2b696e3cd7341666",
+  "ROMs/DOS/softs/blood.zip": "2bcea7f8f3c55aafa5c1f8e823419cb5544a5fd8"
 }
