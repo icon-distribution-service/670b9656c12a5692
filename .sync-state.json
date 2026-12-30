@@ -864,5 +864,12 @@
       "hex",
       "whitty"
     ]
+  ],
+  "bubbls/ugs-assets@5d03e63d760d24f4d1a0d3d7757cfae820b58814": [
+    "5d03e63d760d24f4d1a0d3d7757cfae820b58814",
+    [
+      "fruit ninja",
+      "fruit ninja/vendors.bundle.js"
+    ]
   ]
 }
