@@ -285,7 +285,8 @@
     "thirstygithub/castlecrashers@ea13505deba6eee1af52532ca4945ab15bf9d00c": "/distribution/2c90aa4cfaaee07f/",
     "web-ports/duck-8": "/distribution/e5b7c07e1b20beb4/",
     "web-ports/fish": "/distribution/193148798839febc/",
-    "web-ports/fnae@c9c8b513a27155bf37c4ab3dee74e99b12b895ba": "/distribution/b2bc765cf7722d88/"
+    "web-ports/fnae@c9c8b513a27155bf37c4ab3dee74e99b12b895ba": "/distribution/b2bc765cf7722d88/",
+    "blazerida/fnaf": "/distribution/0592cf5f19cada82/"
   },
   "repos": {
     "1517363700": {
@@ -428,7 +429,7 @@
       "previous": [
         "b5fc602740a06b99"
       ],
-      "bytes": 1422413350,
+      "bytes": 1966024042,
       "sources": [
         "genizy/quake3",
         "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3",
@@ -439,7 +440,8 @@
         "thirstygithub/castlecrashers@ea13505deba6eee1af52532ca4945ab15bf9d00c",
         "web-ports/duck-8",
         "web-ports/fish",
-        "web-ports/fnae@c9c8b513a27155bf37c4ab3dee74e99b12b895ba"
+        "web-ports/fnae@c9c8b513a27155bf37c4ab3dee74e99b12b895ba",
+        "blazerida/fnaf"
       ]
     }
   },
@@ -454,5 +456,5 @@
       "93a178327a1a27a2"
     ]
   },
-  "updated": "2026-12-30T05:26:40Z"
+  "updated": "2026-12-30T05:27:13Z"
 }
