@@ -413,6 +413,32 @@ def strip_ads(dirs):
         print('stripped ads from', clean_files(text_files(root)), 'pages')
         commit('Strip ads and trackers', root)
 
+RUFFLE_TAG = re.compile(r'<(?:object|embed)\b[^>]*?\sheight\s*=\s*["\']?100%', re.I)
+RUFFLE_FIT = ('<style>html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#000}'
+              'object,embed,ruffle-object,ruffle-embed{position:fixed;inset:0;width:100%!important;height:100%!important}</style>\n')
+
+def fit_ruffle(text):
+    if 'ruffle' not in text.lower() or 'createPlayer' in text or 'ruffle-embed{position:fixed' in text \
+       or not RUFFLE_TAG.search(text): return text
+    for pattern, after in ((r'</head\s*>', False), (r'<body\b', False), (r'<!doctype[^>]*>', True)):
+        m = re.search(pattern, text, re.I)
+        if m:
+            i = m.end() if after else m.start()
+            return text[:i] + RUFFLE_FIT + text[i:]
+    return RUFFLE_FIT + text
+
+def fix_ruffle(dirs):
+    for root in dirs:
+        count = 0
+        for p in text_files(root):
+            if not p.lower().endswith(('.html', '.htm', '.html-a')): continue
+            old = read(p)
+            if old is None: continue
+            new = fit_ruffle(old)
+            if new != old: write(p, new); count += 1
+        print('fitted', count, 'Ruffle pages')
+        commit('Fit Ruffle players to the window', root)
+
 def write_converted(redir):
     """converted.json: games ready to play, i.e. their page has no third-party source left."""
     folder, ready = redir.get('html', '/html/').strip('/'), []
@@ -533,6 +559,7 @@ def main(org=None, opener=clone):
         if used: commit(f'Sync {key}')
     strip_ads(dirs)
     rewrite(ok, {k: want[k] for k in ok if k in state}, dirs)
+    fix_ruffle(dirs)
     write_converted(redir)
     commit('Update index')
     catch_up()
