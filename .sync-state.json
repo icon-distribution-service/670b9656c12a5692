@@ -1775,5 +1775,12 @@
     [
       ""
     ]
+  ],
+  "highlightjs/cdn-release@11.9.0": [
+    "791ba94e3f137171495b7f22aaa27766fdf3e7f1",
+    [
+      "build/highlight.min.js",
+      "build/styles/dark.min.css"
+    ]
   ]
 }
