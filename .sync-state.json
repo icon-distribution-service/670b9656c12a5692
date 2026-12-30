@@ -694,5 +694,11 @@
     [
       "celeste.js"
     ]
+  ],
+  "w3c/gamepad": [
+    "ee8c1dd960618d4f2c18e53d8e0854bc45fa2817",
+    [
+      ""
+    ]
   ]
 }

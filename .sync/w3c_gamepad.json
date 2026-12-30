@@ -1,0 +1,18 @@
+{
+  ".github/PULL_REQUEST_TEMPLATE.md": "3e11299ef5b669eca7b0605a5ab54be81460dbab",
+  ".github/workflows/auto-publish.yml": "0a08b193bf2564db08382f4d41c76d849096845e",
+  ".github/workflows/tidy.yml": "87dec94550edf68649f558475ec20452343179ca",
+  ".pr-preview.json": "12cc3362404cdd3edf34b4ec80876fd3303d9302",
+  "CODE_OF_CONDUCT.md": "04f41dc43f684583c3cdf7f260680b3e5e2472e7",
+  "CONTRIBUTING.md": "134f2a75c518ed39170ae4e3ed888a3e5e1b1c4c",
+  "ECHIDNA": "37b09c764c97d5d772c8be776d7fe7bbcb995874",
+  "LICENSE.md": "0dd3be7f1093fba97b0a0e2e344f876684b896f2",
+  "README.md": "0a2fa145907c37bb2a95193cb8b2c6c6d2bdd4b0",
+  "gamepad.html": "c175b0304be72b3c30860bad6007449307f7dd2a",
+  "index.html": "c85dba486ceddc8437af22b3422d7b5f9ffc7f68",
+  "publish/gamepad.html": "c175b0304be72b3c30860bad6007449307f7dd2a",
+  "publish/index.html": "bd5181a5d9347fbe064b98d76bc62536c5b7287a",
+  "standard_gamepad.svg": "c2b505f7f8d23f1b7611ded8a99c2b0280028319",
+  "tidyconfig.txt": "a70af540e9f0b64f25033e43bd06e19da8601585",
+  "w3c.json": "27b75f6b4e69015e38e2a38e4bb127b1e052d53a"
+}

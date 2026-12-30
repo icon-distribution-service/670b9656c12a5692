@@ -66,7 +66,8 @@
     "starrepo444/classroomplayv2@c28ef0cfdccbbfc61a42d9954f14af3115c7398a": "/distribution/55db532b0c7fe4e3/",
     "waycrosspublicmedia/whatver": "/distribution/b21d821c26c4495c/",
     "new25said/new25said.github.io@0d8f7bc91a54202f225dc78152649433108637ef": "/distribution/c7ac7d611b62bd04/",
-    "bubbls/ugs-assets@6abd0105b36398d6479b3c064d3520d52ff0c96e": "/distribution/fba08b2e86a4c509/"
+    "bubbls/ugs-assets@6abd0105b36398d6479b3c064d3520d52ff0c96e": "/distribution/fba08b2e86a4c509/",
+    "w3c/gamepad": "/distribution/193775462f5b4321/"
   },
   "repos": {},
   "identity": {
@@ -77,5 +78,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:02:03Z"
+  "updated": "2026-12-30T00:02:05Z"
 }
