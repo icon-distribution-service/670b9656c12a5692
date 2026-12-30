@@ -201,7 +201,8 @@
     "angrybirds-s4uk/angrybirdschrome-source-html5": "/distribution/7a16d6604e6f28bc/",
     "bubbls/ports": "/distribution/8a0a062383b7808d/",
     "taskmaster773/google-class@98d73056bfa9d476eb9fb3df8eaf418fba6d6f01": "/distribution/a08e4f293718b52c/",
-    "web-ports/clover-pit": "/distribution/cadf9f6f4f1e9818/"
+    "web-ports/clover-pit": "/distribution/cadf9f6f4f1e9818/",
+    "clever-portal/endacopia": "/distribution/98668ee1ff1057d7/"
   },
   "repos": {
     "1517363700": {
@@ -274,5 +275,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:42:56Z"
+  "updated": "2026-12-30T00:43:09Z"
 }
