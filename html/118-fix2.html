@@ -5,7 +5,7 @@
 <html lang="en-us">
 
 <head>
-  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/b5fc602740a06b99@main/distribution/9ea9d7f44b22f85c/solar-smash/">
+  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/9ea9d7f44b22f85c/solar-smash/">
 
   <link rel="stylesheet" href="TemplateData/style.css" nonce="we8ZPMAc10sjbMeA8f_pRw">
   <script nonce="we8ZPMAc10sjbMeA8f_pRw">
@@ -479,10 +479,10 @@ const originalFetch = window.fetch;
 
 window.fetch = function(input, options) {
     if (typeof input === 'string' && input.endsWith("AssetBundles/WebGL/planets")) {
-        input = 'https://raw.githubusercontent.com/icon-distribution-service/b5fc602740a06b99/main/distribution/9ea9d7f44b22f85c/solar-smash/StreamingAssets/AssetBundles/WebGL/planets';
+        input = 'https://raw.githubusercontent.com/icon-distribution-service/3900637c406a14a5/main/distribution/9ea9d7f44b22f85c/solar-smash/StreamingAssets/AssetBundles/WebGL/planets';
         return originalFetch(input, options);
     } else if (typeof input === 'string' && input.endsWith("AssetBundles/WebGL/planets2")) {
-        input = 'https://raw.githubusercontent.com/icon-distribution-service/b5fc602740a06b99/main/distribution/9ea9d7f44b22f85c/solar-smash/StreamingAssets/AssetBundles/WebGL/planets2';
+        input = 'https://raw.githubusercontent.com/icon-distribution-service/3900637c406a14a5/main/distribution/9ea9d7f44b22f85c/solar-smash/StreamingAssets/AssetBundles/WebGL/planets2';
         return originalFetch(input, options);
     }
 

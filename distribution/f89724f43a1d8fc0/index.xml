@@ -7,15 +7,15 @@
         <meta charset="utf-8" />
         <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
         <title> Jetpack Joyride </title>
-        <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/icon-distribution-service/93a178327a1a27a2@main/distribution/f89724f43a1d8fc0/css/styles.css">
+        <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/icon-distribution-service/e706fc7db06c61e8@main/distribution/f89724f43a1d8fc0/css/styles.css">
         <meta name="viewport" content="user-scalable=no"/>
-        <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/icon-distribution-service/93a178327a1a27a2@main/distribution/f89724f43a1d8fc0/h5Sdk.js"></script>
-        <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/icon-distribution-service/93a178327a1a27a2@main/distribution/f89724f43a1d8fc0/engine/phaser-3.24.1.min.js"></script>
-        <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/icon-distribution-service/93a178327a1a27a2@main/distribution/f89724f43a1d8fc0/game3.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/icon-distribution-service/e706fc7db06c61e8@main/distribution/f89724f43a1d8fc0/h5Sdk.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/icon-distribution-service/e706fc7db06c61e8@main/distribution/f89724f43a1d8fc0/engine/phaser-3.24.1.min.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/icon-distribution-service/e706fc7db06c61e8@main/distribution/f89724f43a1d8fc0/game3.js"></script>
     </head>
      <body>
         <div class="fontLoader" style="font-family: jetpackia;">-</div>
-        <img id="rotate_image" src="https://cdn.jsdelivr.net/gh/icon-distribution-service/93a178327a1a27a2@main/distribution/f89724f43a1d8fc0/img/HB_ic_rotateScreen.png" alt="rotate_screen" class="center">
+        <img id="rotate_image" src="https://cdn.jsdelivr.net/gh/icon-distribution-service/e706fc7db06c61e8@main/distribution/f89724f43a1d8fc0/img/HB_ic_rotateScreen.png" alt="rotate_screen" class="center">
         <div id="content">
             <div id="phaser-canvas"></div>
         </div>        

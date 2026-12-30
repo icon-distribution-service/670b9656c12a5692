@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-us"><head>
 
-  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/93a178327a1a27a2@main/distribution/a0fd3d3dce7cb939/they-are-coming/">
+  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/e706fc7db06c61e8@main/distribution/a0fd3d3dce7cb939/they-are-coming/">
 <link rel="stylesheet" href="style.css">
 
 <style>
@@ -77,7 +77,7 @@
         return URL.createObjectURL(blob);
     }
 
-Promise.all([fetch("https://cdn.jsdelivr.net/gh/icon-distribution-service/93a178327a1a27a2@main/distribution/fb9c11a7ae4d09e7/game-recovery/they-are-coming.wasm").then(r=>r.blob()).then(blob=>URL.createObjectURL(blob)),fetch(config.dataUrl).then(r=>r.blob()).then(blob=>URL.createObjectURL(blob))]).then(([blobUrl,dataUrl]) => {
+Promise.all([fetch("https://cdn.jsdelivr.net/gh/icon-distribution-service/e706fc7db06c61e8@main/distribution/fb9c11a7ae4d09e7/game-recovery/they-are-coming.wasm").then(r=>r.blob()).then(blob=>URL.createObjectURL(blob)),fetch(config.dataUrl).then(r=>r.blob()).then(blob=>URL.createObjectURL(blob))]).then(([blobUrl,dataUrl]) => {
  config.dataUrl=dataUrl;
     config.codeUrl = blobUrl;
 
