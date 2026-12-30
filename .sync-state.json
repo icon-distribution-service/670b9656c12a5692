@@ -1856,5 +1856,11 @@
       "gobble",
       "poki-sdk.js"
     ]
+  ],
+  "landgreen/n-gon": [
+    "ac77cc891c6570056e45581edae266c38bf706b4",
+    [
+      ""
+    ]
   ]
 }
