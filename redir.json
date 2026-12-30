@@ -287,7 +287,8 @@
     "web-ports/fish": "/distribution/193148798839febc/",
     "web-ports/fnae@c9c8b513a27155bf37c4ab3dee74e99b12b895ba": "/distribution/b2bc765cf7722d88/",
     "blazerida/fnaf": "/distribution/0592cf5f19cada82/",
-    "waycrosspublicmedia/maths": "/distribution/248f17bef4afb3e5/"
+    "waycrosspublicmedia/maths": "/distribution/248f17bef4afb3e5/",
+    "genizymath/fnfm": "/distribution/3a9a055eeadb754a/"
   },
   "repos": {
     "1517363700": {
@@ -430,7 +431,7 @@
       "previous": [
         "b5fc602740a06b99"
       ],
-      "bytes": 2156878008,
+      "bytes": 2473578047,
       "sources": [
         "genizy/quake3",
         "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3",
@@ -443,7 +444,8 @@
         "web-ports/fish",
         "web-ports/fnae@c9c8b513a27155bf37c4ab3dee74e99b12b895ba",
         "blazerida/fnaf",
-        "waycrosspublicmedia/maths"
+        "waycrosspublicmedia/maths",
+        "genizymath/fnfm"
       ]
     }
   },
@@ -458,5 +460,5 @@
       "93a178327a1a27a2"
     ]
   },
-  "updated": "2026-12-30T05:28:27Z"
+  "updated": "2026-12-30T05:28:55Z"
 }
