@@ -231,7 +231,8 @@
     "landgreen/n-gon": "/distribution/a55869bdd2d64180/",
     "therealivyx/j-gon": "/distribution/42c25e04929c8a01/",
     "ashortername/awfulgarbagebadngonmod": "/distribution/22f9448c979d0d3a/",
-    "bubbls/youtube-playables@2f0773ff3b65b7b35d6d1918dd99b9cb41ab1ad6": "/distribution/47351a32260eb991/"
+    "bubbls/youtube-playables@2f0773ff3b65b7b35d6d1918dd99b9cb41ab1ad6": "/distribution/47351a32260eb991/",
+    "genizy/mcpeweb": "/distribution/e22c536c58031cb2/"
   },
   "repos": {
     "1517363700": {
@@ -239,7 +240,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 1928466073,
+      "bytes": 1966174906,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -320,7 +321,8 @@
         "landgreen/n-gon",
         "therealivyx/j-gon",
         "ashortername/awfulgarbagebadngonmod",
-        "bubbls/youtube-playables@2f0773ff3b65b7b35d6d1918dd99b9cb41ab1ad6"
+        "bubbls/youtube-playables@2f0773ff3b65b7b35d6d1918dd99b9cb41ab1ad6",
+        "genizy/mcpeweb"
       ]
     }
   },
@@ -333,5 +335,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:46:49Z"
+  "updated": "2026-12-30T00:46:57Z"
 }
