@@ -145,13 +145,14 @@
     "bubbls/ugs-file-encryption@d2b60944e20a5c48dec16d3944902433a54bf16e": "/distribution/e7538f9a92e77496/",
     "nashlegend/plants.vs.zombies": "/distribution/650b924351858a94/",
     "web-ports/pvz": "/distribution/25f79218f168156d/",
-    "bubblfan/polytrack@feb7f045e85fdf07e0d7f7e6d0f08984b9fe20d6": "/distribution/fee3ece7979ed9fb/"
+    "bubblfan/polytrack@feb7f045e85fdf07e0d7f7e6d0f08984b9fe20d6": "/distribution/fee3ece7979ed9fb/",
+    "happygamer1450/ruffle-embedded": "/distribution/c55f97464f09c4fe/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 109138706,
+      "bytes": 111052540,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -160,7 +161,8 @@
         "bubbls/ugs-file-encryption@d2b60944e20a5c48dec16d3944902433a54bf16e",
         "nashlegend/plants.vs.zombies",
         "web-ports/pvz",
-        "bubblfan/polytrack@feb7f045e85fdf07e0d7f7e6d0f08984b9fe20d6"
+        "bubblfan/polytrack@feb7f045e85fdf07e0d7f7e6d0f08984b9fe20d6",
+        "happygamer1450/ruffle-embedded"
       ]
     }
   },
@@ -172,5 +174,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:08:19Z"
+  "updated": "2026-12-30T00:08:22Z"
 }

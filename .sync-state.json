@@ -1249,5 +1249,11 @@
     [
       ""
     ]
+  ],
+  "happygamer1450/ruffle-embedded": [
+    "ea237294db6e483fdc208f8887738bf4290a6f6f",
+    [
+      "swf/raftwars.swf"
+    ]
   ]
 }
