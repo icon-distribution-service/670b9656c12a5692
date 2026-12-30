@@ -156,13 +156,14 @@
     "squidward5/zays-portfolio": "/distribution/46a1c383afe2078c/",
     "lekug/lekug.github.io": "/distribution/3a6b2c4aaee51e5a/",
     "genizy/sandstone-gn": "/distribution/fba4e202b3132a4b/",
-    "gn-math/assets@51462750d29b68ac1e33887c1bf13d9c478d5ead": "/distribution/7459a28b46d6fdd2/"
+    "gn-math/assets@51462750d29b68ac1e33887c1bf13d9c478d5ead": "/distribution/7459a28b46d6fdd2/",
+    "vrkids2009/snowrider3d@6b7c2b9167b592528b221428414e63f06c4640b9": "/distribution/7d77e9e1c4a9ab5a/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 234839626,
+      "bytes": 235005299,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -182,7 +183,8 @@
         "squidward5/zays-portfolio",
         "lekug/lekug.github.io",
         "genizy/sandstone-gn",
-        "gn-math/assets@51462750d29b68ac1e33887c1bf13d9c478d5ead"
+        "gn-math/assets@51462750d29b68ac1e33887c1bf13d9c478d5ead",
+        "vrkids2009/snowrider3d@6b7c2b9167b592528b221428414e63f06c4640b9"
       ]
     }
   },
@@ -194,5 +196,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:09:05Z"
+  "updated": "2026-12-30T00:09:11Z"
 }
