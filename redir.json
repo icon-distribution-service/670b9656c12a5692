@@ -72,7 +72,8 @@
     "bubbls/ugs-assets@a39ea4b5ce534bf7b1c21000a2a0929fef178a1e": "/distribution/94dbc55e2c3416c7/",
     "bubbls/clusterarchive": "/distribution/f6fa74c05b8a88e9/",
     "greengru2/code-editor": "/distribution/00b7f07e27158877/",
-    "bubbls/youtube-playables@7c0b0f0a4803764b608f96649e0970d56c2b860a": "/distribution/3e2e200e165356df/"
+    "bubbls/youtube-playables@7c0b0f0a4803764b608f96649e0970d56c2b860a": "/distribution/3e2e200e165356df/",
+    "bubbls/ugs-assets@df3f505bea1fcfbe3f7e0e64c384e9ec15b47ee1": "/distribution/b65f8df819bfd28f/"
   },
   "repos": {},
   "identity": {
@@ -83,5 +84,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:02:18Z"
+  "updated": "2026-12-30T00:02:21Z"
 }
