@@ -92,7 +92,7 @@
       setTimeout(() => {
         loadingDiv.style.opacity = "0";
         loadingDiv.style.transition = "opacity 0.5s";
-        setTimeout(() => (document.documentElement.removeAttribute("data-sg-busy"), loadingDiv.remove()), 500);
+        setTimeout(() => (document.documentElement.removeAttribute("data-sg-busy"), (document.documentElement.removeAttribute("data-sg-busy"), loadingDiv.remove())), 500);
       }, 1000);
     }
   }
