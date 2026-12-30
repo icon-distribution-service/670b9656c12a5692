@@ -70,7 +70,8 @@
     "w3c/gamepad": "/distribution/193775462f5b4321/",
     "bubbls/ugs-assets@73c3ee879d029ed516e299c98849af5bc14871ff": "/distribution/36410982a2e50ccc/",
     "bubbls/ugs-assets@a39ea4b5ce534bf7b1c21000a2a0929fef178a1e": "/distribution/94dbc55e2c3416c7/",
-    "bubbls/clusterarchive": "/distribution/f6fa74c05b8a88e9/"
+    "bubbls/clusterarchive": "/distribution/f6fa74c05b8a88e9/",
+    "greengru2/code-editor": "/distribution/00b7f07e27158877/"
   },
   "repos": {},
   "identity": {
@@ -81,5 +82,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:02:11Z"
+  "updated": "2026-12-30T00:02:16Z"
 }
