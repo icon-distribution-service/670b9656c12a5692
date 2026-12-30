@@ -1482,5 +1482,12 @@
       "examples/unity/TemplateData/UnityProgress.js",
       "examples/unity/TemplateData/style.css"
     ]
+  ],
+  "ven0myt/tube-jumpers-ven0m@d7e473d1bbb19c421a23516ef2202bda21e8c3f0": [
+    "d7e473d1bbb19c421a23516ef2202bda21e8c3f0",
+    [
+      "js/UnityLoader.js",
+      "tube-jumpers.json"
+    ]
   ]
 }
