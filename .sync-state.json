@@ -633,5 +633,12 @@
       "man-runner-2048",
       "shovel-3d"
     ]
+  ],
+  "67-factory/web-ports": [
+    "7c982a2d5582ef5bad2fb98451cfabdb3898ec9d",
+    [
+      "breaklock",
+      "idkwhatthisis"
+    ]
   ]
 }
