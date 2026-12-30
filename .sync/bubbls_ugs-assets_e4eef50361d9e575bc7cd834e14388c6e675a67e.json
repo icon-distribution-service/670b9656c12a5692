@@ -1,0 +1,19 @@
+{
+  "steal brainrot/Build/3221b7e6a9b67cc7b580921c573d51e9.wasm.br.part1": "2b20c2cb7e78ed00add528bee88b0a98cbf603ab",
+  "steal brainrot/Build/3221b7e6a9b67cc7b580921c573d51e9.wasm.br.part2": "bc0226ad2e536cde4744f1569599514ee53dc3ca",
+  "steal brainrot/Build/3221b7e6a9b67cc7b580921c573d51e9.wasm.br.part3": "1d70313f7ad234d81e0f9adb734c3594d64fa5f8",
+  "steal brainrot/Build/676bfe6657634703fb7ae5077bd42d93.data.br.part1": "071971f2d3b676c0493aed53a3a1dc9440485ad6",
+  "steal brainrot/Build/676bfe6657634703fb7ae5077bd42d93.data.br.part2": "9cbcc66bc22cda8e989047668c12ffb9678da1db",
+  "steal brainrot/Build/StealBrainrot.loader.js": "94e5d5b84ba1c4f875b48e4455c516c85ae55a54",
+  "steal brainrot/Build/fae6a4c5f2715dd8595d836c4b5f9caa.js": "62221be6c9c2c3884d3e7f2a3c9d16c73e9affa0",
+  "steal brainrot/Images/logo.png": "c69451b978f2ae50558f168c6b0d5a8aa2fd3499",
+  "steal brainrot/StreamingAssets/aa/WebGL/models_character_default_skin_assets_all_86177613656cb091fbf9bcfcda574180.bundle": "24b4d3d3106446a964a112c1048dba013c49cd53",
+  "steal brainrot/StreamingAssets/aa/WebGL/music_assets_all_b79a975ec6484c9eb2f71a72cb18b2b0.bundle": "04fe0d01d3686d664cacca72723f1fe4a4333e78",
+  "steal brainrot/StreamingAssets/aa/WebGL/sprites_characters_skins_assets_all_19cbcc211849e706f21bf6da90cb01ba.bundle": "ebac412f05014d24c540825bbedfc4485975f154",
+  "steal brainrot/StreamingAssets/aa/WebGL/sprites_units_icons_assets_all_58738337ead07ecba01ad4ee900b2e9c.bundle": "5ac45464e8ef10c7fb836e45fe332afdc7a465bb",
+  "steal brainrot/StreamingAssets/aa/catalog.json": "d3006dec159b12e7997eeac8fb810b31ff431033",
+  "steal brainrot/StreamingAssets/aa/settings.json": "21349fe0826167fd1c58515cff0b41d0824f507d",
+  "steal brainrot/indexx.html": "0341d898816e2194a76334ecf5b443679a3cd751",
+  "steal brainrot/sdk.js": "1b470286de9bb30b13c53fcae18187eb55f134ee",
+  "steal brainrot/style.css": "d85e7f0b647d3793c6692d0c593674bd408de9ce"
+}
