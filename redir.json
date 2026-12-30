@@ -89,7 +89,8 @@
     "bubbls/fnf-mods": "/distribution/3cb99aed16369f92/",
     "waycrosspublicmedia/fnf-mods@6b6680f79ab8c4e8349a920c2a240c5e7ee689ea": "/distribution/8c6291fcde30aecb/",
     "waycrosspublicmedia/fnf": "/distribution/23fa59517b910a50/",
-    "waycrosspublicmedia/fnf@00d21c48bb912e5b6b3373ca21c793c135aae5d8": "/distribution/87296ff01fee6306/"
+    "waycrosspublicmedia/fnf@00d21c48bb912e5b6b3373ca21c793c135aae5d8": "/distribution/87296ff01fee6306/",
+    "waycrosspublicmedia/waycrosspublicmedia.github.io": "/distribution/3bbd65cc3381750c/"
   },
   "repos": {},
   "identity": {
@@ -100,5 +101,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:03:58Z"
+  "updated": "2026-12-30T00:04:04Z"
 }
