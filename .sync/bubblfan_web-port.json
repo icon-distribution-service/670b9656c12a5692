@@ -1,0 +1,16 @@
+{
+  "sonic.exe/audio-worklet.js": "1a0d2e3dd451a8b0468fb09eab6ba67804d6b35a",
+  "sonic.exe/fnames": "9fd44f27267e1d6df566dcd99a18589e71f266c0",
+  "sonic.exe/game.unx.part1": "59c89b7977711cb8b7f6965fac13d7c1862d34a7",
+  "sonic.exe/game.unx.part2": "3b29fbb3efdf970ac7615ca46687e2350442a4fa",
+  "sonic.exe/index.html": "0b4565bd9923c9a836e9aff4e3a832819482c67b",
+  "sonic.exe/index.js": "48635952c94b0d3afa7fd1dd96c37247738d2701",
+  "sonic.exe/runner-sw.js": "28af0a5ca0bf1815e59ae6fc9b9401a68aa8ebac",
+  "sonic.exe/runner.data": "58894abba762ed008a4fc28a876bdf4c93cadce0",
+  "sonic.exe/runner.js": "a443e73b2894773d020e9543ef537e53ef16ba66",
+  "sonic.exe/runner.json": "a9169889c4d60f56f640392b74ca237f1a0a5904",
+  "sonic.exe/runner.svg": "7f0b13ce61946ed01045d60e460b984bb7c26031",
+  "sonic.exe/runner.wasm": "339c710a39f00e82af52266a6cb1e5f94123b415",
+  "sonic.exe/runnerLocal.svg": "277e637b038c406c0eb3e31fc1f7d6b659bdcad9",
+  "sonic.exe/sw.js": "db4eb283fc0ec4c9992808473371577838dd53b4"
+}
