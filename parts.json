@@ -2376,6 +2376,12 @@
    "a11b5f87a1424638a3f04e8a36f9daf939b70e24",
    "1517693650"
   ],
+  "distribution/e49c9d641561f27b/games/idle-lumber-inc-main/idle-lumber-inc-main/Build/Web_IdleLumber.data.unityweb": [
+   3,
+   47766014,
+   "ba07eef4d3f8786404aa37d85237b01da5b98a35",
+   "1517693650"
+  ],
   "distribution/e588d3e81ef09c34/game.unx.part1": [
    2,
    20866662,
@@ -2662,7 +2668,7 @@
    ]
   },
   "1517693650": {
-   "bytes": 454063761,
+   "bytes": 501829775,
    "name": "a54b5845e3cccc31",
    "previous": [
     "301cc67af6fe8f23"
