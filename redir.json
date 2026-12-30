@@ -216,7 +216,8 @@
     "shayderrr/portsv4@5a492db2b4d7a2b409989961977f882530416920": "/distribution/2b191c30a7b4fcdf/",
     "genizy/ovo-3-dimension@ce4e2eb95b5cbefe2d88debb4cf75968eb5e9fd0": "/distribution/d2e28e851aba7ee3/",
     "genizy/ovo-3-dimension@57de4414a327e659268fab5803a5744d818b1fe9": "/distribution/c7c69e0f950ff164/",
-    "genizy/ovo-3-dimension@b248da6b77eeaefa1c6cb6e6a7334de1419470d2": "/distribution/ffc308b2309e1984/"
+    "genizy/ovo-3-dimension@b248da6b77eeaefa1c6cb6e6a7334de1419470d2": "/distribution/ffc308b2309e1984/",
+    "bubbls/ugs-assets@ac5cdfc0042aca584e72619375b4aca948a9243c": "/distribution/be5fb5b37671fe28/"
   },
   "repos": {
     "1517363700": {
@@ -224,7 +225,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 1622242378,
+      "bytes": 1622248904,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -290,7 +291,8 @@
         "shayderrr/portsv4@5a492db2b4d7a2b409989961977f882530416920",
         "genizy/ovo-3-dimension@ce4e2eb95b5cbefe2d88debb4cf75968eb5e9fd0",
         "genizy/ovo-3-dimension@57de4414a327e659268fab5803a5744d818b1fe9",
-        "genizy/ovo-3-dimension@b248da6b77eeaefa1c6cb6e6a7334de1419470d2"
+        "genizy/ovo-3-dimension@b248da6b77eeaefa1c6cb6e6a7334de1419470d2",
+        "bubbls/ugs-assets@ac5cdfc0042aca584e72619375b4aca948a9243c"
       ]
     }
   },
@@ -303,5 +305,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:45:23Z"
+  "updated": "2026-12-30T00:45:27Z"
 }

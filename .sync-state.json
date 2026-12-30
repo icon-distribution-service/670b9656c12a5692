@@ -1734,5 +1734,11 @@
     [
       "c2runtime.js"
     ]
+  ],
+  "bubbls/ugs-assets@ac5cdfc0042aca584e72619375b4aca948a9243c": [
+    "ac5cdfc0042aca584e72619375b4aca948a9243c",
+    [
+      "merge.js"
+    ]
   ]
 }
