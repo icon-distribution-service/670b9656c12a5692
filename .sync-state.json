@@ -871,5 +871,11 @@
       "fruit ninja",
       "fruit ninja/vendors.bundle.js"
     ]
+  ],
+  "galaxyking16/d": [
+    "b0e9cc519abfedadc214dd46fe7cdf21c8ba93b3",
+    [
+      "gs"
+    ]
   ]
 }
