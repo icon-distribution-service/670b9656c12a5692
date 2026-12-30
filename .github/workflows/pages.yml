@@ -33,6 +33,9 @@ jobs:
             /pages/
           sparse-checkout-cone-mode: false
 
+      - name: Install Pillow
+        run: pip install -q pillow
+
       - name: Fetch titles and art
         env:
           GH_TOKEN: ${{ secrets.GDATA_TOKEN }}

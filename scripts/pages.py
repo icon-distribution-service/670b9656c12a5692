@@ -1,4 +1,5 @@
 import hashlib
+import io
 import json
 import os
 import re
@@ -9,6 +10,8 @@ import time
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+
+from PIL import Image
 
 import sync
 from sync import git, load, save
@@ -156,7 +159,13 @@ def tv():
 
 
 def art_name(url):
-    return hashlib.sha1(url.encode()).hexdigest()[:16] + '.jpg'
+    return hashlib.sha1(url.encode()).hexdigest()[:16] + '.webp'
+
+
+def shrink(data):
+    out = io.BytesIO()
+    Image.open(io.BytesIO(data)).convert('RGB').save(out, 'WEBP', quality=72, method=4)
+    return out.getvalue()
 
 
 def download(folder, urls):
@@ -175,7 +184,7 @@ def download(folder, urls):
             data = fetch(url, tries=3)
             if len(data) > 64:
                 with open(path, 'wb') as f:
-                    f.write(data)
+                    f.write(shrink(data))
         except Exception as e:
             print(f'art {url}: {e}')
 
