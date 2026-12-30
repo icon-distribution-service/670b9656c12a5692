@@ -609,5 +609,11 @@
       "MaD2.swf",
       "bloons-tower-defense-1.swf"
     ]
+  ],
+  "vjspranav/flashgames@c4afbfe9dd12f23ef93e19d7f3d298105448f349": [
+    "c4afbfe9dd12f23ef93e19d7f3d298105448f349",
+    [
+      "games/Bloons_Tower_Defense_2.swf"
+    ]
   ]
 }

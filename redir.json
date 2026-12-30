@@ -56,7 +56,8 @@
     "bubbls/ruffle@716475a57912e1ed4ac40db3a155b5e862be48ad": "/distribution/d23a3cd652dc84fa/",
     "synic-dx/blackjack": "/distribution/06d9d10c6169e85a/",
     "bubblfan/bl": "/distribution/0fb5a4095eaf2078/",
-    "bubbls/ugs-file-encryption": "/distribution/e353928835104167/"
+    "bubbls/ugs-file-encryption": "/distribution/e353928835104167/",
+    "vjspranav/flashgames@c4afbfe9dd12f23ef93e19d7f3d298105448f349": "/distribution/1c070cc45cab8c7d/"
   },
   "repos": {},
   "identity": {
@@ -67,5 +68,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:00:17Z"
+  "updated": "2026-12-30T00:00:20Z"
 }
