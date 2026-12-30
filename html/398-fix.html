@@ -58,7 +58,7 @@
             dataUrl: buildUrl + "/MakeOverRun.data",
             frameworkUrl: buildUrl + "/MakeOverRun.framework.js",
             codeUrl: buildUrl + "/MakeOverRun.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "MakeOverRun",
             productName: "MakeOverRun",
             productVersion: "1.0"

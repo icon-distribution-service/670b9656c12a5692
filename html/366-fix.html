@@ -65,7 +65,7 @@
     dataUrl: buildUrl + "/WebBuildGD_231.data.unityweb",
     frameworkUrl: buildUrl + "/WebBuildGD_231.framework.js.unityweb",
   codeUrl: buildUrl + "/WebBuildGD_231.wasm.unityweb",
-  streamingAssetsUrl: "StreamingAssets",
+  streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
           companyName: "Bonanza",
   productName: "Merge Harvest",
   productVersion: "231",

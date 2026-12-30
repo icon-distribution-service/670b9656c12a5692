@@ -41,7 +41,7 @@
         frameworkUrl: "Build/frame.js",
         codeUrl: "Build/c0f8b2f06ae4c7c89b1e883b3d07ca8f.wasm.wasm",
 
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "Company",
         productName: "Game",
         productVersion: "1.0"

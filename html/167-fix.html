@@ -189,7 +189,7 @@
       dataUrl: buildUrl + "/blb.data.unityweb",
       frameworkUrl: buildUrl + "/blb.framework.js.unityweb",
       codeUrl: buildUrl + "/blb.wasm.unityweb",
-      streamingAssetsUrl: "",
+      streamingAssetsUrl: new URL("", document.baseURI).href,
     };
     const container = document.querySelector("#unity-container");
     const canvas = document.querySelector("#unity-canvas");

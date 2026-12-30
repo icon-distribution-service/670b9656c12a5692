@@ -27,7 +27,7 @@
           dataUrl:"Build.data",
           frameworkUrl:"Build.framework.js",
           codeUrl:"Build.wasm",
-          streamingAssetsUrl: "StreamingAssets",
+          streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
           companyName: "DefaultCompany",
           productName: "SpiderDoll",
           productVersion: "1.0",

@@ -66,7 +66,7 @@
         dataUrl: buildUrl + "/Builds.data.unityweb",
         frameworkUrl: buildUrl + "/Builds.framework.js.unityweb",
         codeUrl: buildUrl + "/Builds.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "Butcher's Games",
         productName: "Office Scuffle",
         productVersion: "14",

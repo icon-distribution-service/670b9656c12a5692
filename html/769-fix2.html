@@ -112,7 +112,7 @@
       dataUrl: buildUrl + "/sd.data.js",
       frameworkUrl: buildUrl + "/sd.js",
       codeUrl: buildUrl + "/sd.wasm.js",
-      streamingAssetsUrl: "StreamingAssets",
+      streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
     };
 
     const container = document.querySelector("#unity-container");

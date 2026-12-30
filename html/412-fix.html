@@ -58,7 +58,7 @@
             dataUrl: buildUrl + "/Tripple Match 3D.data.unityweb",
             frameworkUrl: buildUrl + "/Tripple Match 3D.framework.js.unityweb",
             codeUrl: buildUrl + "/Tripple Match 3D.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "Butcher's Games",
             productName: "Tripple Match 3D",
             productVersion: "1.1"

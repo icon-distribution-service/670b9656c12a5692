@@ -58,7 +58,7 @@
             dataUrl: buildUrl + "/Plane Evolution.data.unityweb",
             frameworkUrl: buildUrl + "/Plane Evolution.framework.js.unityweb",
             codeUrl: buildUrl + "/Plane Evolution.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "DefaultCompany",
             productName: "Plane Evolution",
             productVersion: "1.0.0"

@@ -81,7 +81,7 @@ async function assetUrl(asset){
  const url=URL.createObjectURL(new Blob(parts,{type:asset.type}));objectUrls.push(url);return url;
 }
 async function start(){
- const config={companyName:'CamzzzWebPorts',productName:'The One Fish - Solo Web Port',productVersion:'1.0',streamingAssetsUrl:'StreamingAssets',devicePixelRatio:1,autoSyncPersistentDataPath:true};
+ const config={companyName:'CamzzzWebPorts',productName:'The One Fish - Solo Web Port',productVersion:'1.0',streamingAssetsUrl:new URL('StreamingAssets', document.baseURI).href,devicePixelRatio:1,autoSyncPersistentDataPath:true};
  for(const key of ['dataUrl','frameworkUrl','codeUrl'])config[key]=await assetUrl(manifest[key]);
  config.showBanner=(message,type)=>console[type==='error'?'error':'warn'](message);
  const loader=document.createElement('script');loader.src=manifest.loaderUrl;

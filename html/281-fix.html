@@ -31,7 +31,7 @@
         dataUrl: buildUrl + "/Shooting.data.unityweb",
         frameworkUrl: buildUrl + "/Shooting.framework.js.unityweb",
         codeUrl: buildUrl + "/Shooting.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "Mentolatux",
         productName: "Pixel Gun Survival",
         productVersion: "3",

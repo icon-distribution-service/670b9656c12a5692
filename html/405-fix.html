@@ -57,7 +57,7 @@
             dataUrl: buildUrl + "/Build.data",
             frameworkUrl: buildUrl + "/Build.framework.js",
             codeUrl: buildUrl + "/Build.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "KINETIC CRIME",
             productName: "Weapon Upgrade",
             productVersion: "0.6"

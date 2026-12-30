@@ -92,7 +92,7 @@ if (!window.ytgame) {
       dataUrl: buildUrl + "/WebGL.data",
       frameworkUrl: buildUrl + "/WebGL.framework.js",
         codeUrl: buildUrl + "/WebGL.wasm",
-      streamingAssetsUrl: "StreamingAssets",
+      streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
       companyName: "Gamincat, Inc",
       productName: "RoomSort",
       productVersion: "0.30.0",

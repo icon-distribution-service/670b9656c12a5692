@@ -187,7 +187,7 @@
             dataUrl: buildUrl + "/Builds.data.unityweb",
             frameworkUrl: buildUrl + "/Builds.framework.js.unityweb",
             codeUrl: buildUrl + "/Builds.wasm.unityweb",
-            streamingAssetsUrl: "/StreamingAssets",
+            streamingAssetsUrl: new URL("/StreamingAssets", document.baseURI).href,
         };
         const container = document.querySelector("#unity-container");
         const canvas = document.querySelector("#unity-canvas");

@@ -2,6 +2,15 @@
 <html lang="en-us">
 
 <head>
+<script id="split-parts">(function(m,owner){
+var realFetch=window.fetch,open=XMLHttpRequest.prototype.open,send=XMLHttpRequest.prototype.send;
+function find(u){try{var a=new URL(u,document.baseURI),p=decodeURIComponent(a.pathname);for(var k in m)if(p.endsWith("/"+k))return{url:a,key:k,count:m[k][0],size:m[k][1],repo:m[k][2]}}catch(e){}}
+function type(f){return f.url.pathname.endsWith(".wasm")?"application/wasm":"application/octet-stream"}
+function join(f){var list=[];for(var i=1;i<=f.count;i++){var a="https://cdn.jsdelivr.net/gh/"+owner+"/"+f.repo+"@main/"+f.key.split("/").map(encodeURIComponent).join("/")+".part"+i;list.push(realFetch(a).then(function(r){if(!r.ok)throw new Error("missing part "+r.url);return r.blob()}))}return Promise.all(list).then(function(b){return new Blob(b,{type:type(f)})})}
+window.fetch=function(input,init){var request=typeof Request!=="undefined"&&input instanceof Request,f=find(request?input.url:String(input));if(!f)return realFetch.apply(this,arguments);var method=((init&&init.method)||(request&&input.method)||"GET").toUpperCase();function wrap(body){var r=new Response(body,{status:200,headers:{"Content-Type":type(f),"Content-Length":String(f.size)}});Object.defineProperty(r,"url",{value:f.url.href});return r}return method==="HEAD"?Promise.resolve(wrap(null)):join(f).then(wrap)};
+XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
+XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
+})({"distribution/fa66bfa60714b736/Build/253cc6f68dece82b7c6005da0838880d.wasm.br.part1":[2,20866662,"0849961b6b5a2c00"],"distribution/fa66bfa60714b736/Build/253cc6f68dece82b7c6005da0838880d.wasm.br.part2":[2,20866662,"0849961b6b5a2c00"],"distribution/fa66bfa60714b736/Build/6d41885525432ff3b29106e00c136a2e.data.br.part1":[2,20866662,"0849961b6b5a2c00"],"distribution/fa66bfa60714b736/Build/6d41885525432ff3b29106e00c136a2e.data.br.part2":[2,20866662,"0849961b6b5a2c00"]},"icon-distribution-service");</script>
     <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/d3d91d961669deed@main/distribution/fa66bfa60714b736/">
   <style>
     html,
@@ -120,7 +129,7 @@
         dataUrl: dataUrl,
         frameworkUrl: "Build/97bcf5a3640d35b4615548522a7c02fa.framework.js",
         codeUrl: wasmUrl,
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "madkidgames.com",
         productName: "Traffic Racer",
         productVersion: "1.0",

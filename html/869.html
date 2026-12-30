@@ -236,7 +236,7 @@ var loadingText = document.querySelector("#loading-text");
         dataUrl: dataUrl,
         frameworkUrl: "Build/INTOTHEPIT.framework.js",
         codeUrl: wasmUrl,
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "Mega Cat Studios",
         productName: "Five Nights at Freddy's Into the Pit",
         productVersion: "Release 1.0.11.7",

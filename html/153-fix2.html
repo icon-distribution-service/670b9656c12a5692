@@ -71,7 +71,7 @@ if (!window.ytgame) {
         dataUrl: buildUrl + "/flappydunk_unity6_V1.0.1.data.zip",
         frameworkUrl: buildUrl + "/flappydunk_unity6_V1.0.1.framework.js",
         codeUrl: buildUrl + "/flappydunk_unity6_V1.0.1.wasm.zip",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "Voodoo",
         productName: "Flappy Dunk",
         productVersion: "1.0.1",

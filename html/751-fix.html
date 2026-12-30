@@ -72,7 +72,7 @@
         dataUrl: buildUrl + "/diddy.data",
         frameworkUrl: buildUrl + "/diddy.framework.js",
         codeUrl: buildUrl + "/diddy.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "monkey",
         productName: "Baldiisland",
         productVersion: "1.4.3",

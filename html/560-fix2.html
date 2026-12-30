@@ -120,7 +120,7 @@ setInterval(() => {
                 dataUrl: dataUrl,
                 frameworkUrl: "Build/DELTAWEBGL.framework.js.unityweb",
                 codeUrl: wasmUrl,
-                streamingAssetsUrl: "StreamingAssets",
+                streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
                 companyName: "RynoGG",
                 productName: "DELTATRAVELER",
                 productVersion: "3.0.12.0111",

@@ -149,7 +149,7 @@ if (!window.ytgame) {
                                     dataUrl: 'Build/c4d63660cd6fd58679f7c7badaeaf4d5.data.unityweb',
                                     frameworkUrl: 'Build/ac0c6c160b3d69d259301775985df46e.js.unityweb',
                                     codeUrl: 'Build/9807f30ef1883a044ef76bb92a00d1ca.wasm.unityweb',
-                                    streamingAssetsUrl: 'StreamingAssets',
+                                    streamingAssetsUrl: new URL('StreamingAssets', document.baseURI).href,
                                     companyName: 'OrangeB',
                                     productName: 'Tall.io',
                                     productVersion: '1.7',

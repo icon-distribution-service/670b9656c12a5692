@@ -32,7 +32,7 @@
             dataUrl: buildUrl + "/955af774f1feb76cb5d3f819126017a4.data.unityweb",
             frameworkUrl: buildUrl + "/63967f7446edb2ba7d730e3411beab8f.js.unityweb",
             codeUrl: buildUrl + "/efac867636496bf38cbfcbd8c6e552a7.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "Butcher’s Games",
             productName: "Weapon Upgrade Rush",
             productVersion: "1.0",

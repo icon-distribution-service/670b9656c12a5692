@@ -56,7 +56,7 @@
             dataUrl: buildUrl + "/War The Knights Battle Arena Swords 3D.data.unityweb",
             frameworkUrl: buildUrl + "/War The Knights Battle Arena Swords 3D.framework.js.unityweb",
             codeUrl: buildUrl + "/War The Knights Battle Arena Swords 3D.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "BANZAI",
             productName: "War The Knights Battle Arena Swords 3D",
             productVersion: "2.0"

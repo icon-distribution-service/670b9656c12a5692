@@ -58,7 +58,7 @@
             dataUrl: buildUrl + "/GunClone_YG.data",
             frameworkUrl: buildUrl + "/GunClone_YG.framework.js",
             codeUrl: buildUrl + "/GunClone_YG.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "Butcher's Games",
             productName: "Gun Clone",
             productVersion: "0.1"

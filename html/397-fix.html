@@ -58,7 +58,7 @@
             dataUrl: buildUrl + "/9224a54f70bb3b24293b76b9b4d45de6.data.unityweb",
             frameworkUrl: buildUrl + "/e941bf0a998d3351e7ad6b4d899aeb3a.js.unityweb",
             codeUrl: buildUrl + "/bf493b00e7eab3c078c1a963105b83f4.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "DefaultCompany",
             productName: "Boat Evolution URP",
             productVersion: "0.1.0"

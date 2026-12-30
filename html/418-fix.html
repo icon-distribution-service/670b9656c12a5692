@@ -58,7 +58,7 @@
             dataUrl: buildUrl + "/afda16dcee704b20c4bd88a311b59210.data",
             frameworkUrl: buildUrl + "/80edfacbaae9896c712d5cf176b26cda.js",
             codeUrl: buildUrl + "/6341ddee3fb195ffd320d257e3d92c6a.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "ButchersGames",
             productName: "Weapon-Craft-Run",
             productVersion: "0.1"

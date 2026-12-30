@@ -27,7 +27,7 @@
         dataUrl: "WebGL2Players v1.1.data.unityweb",
         frameworkUrl: "WebGL2Players v1.1.framework.js.unityweb",
         codeUrl: "WebGL2Players v1.1.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "DefaultCompany",
         productName: "Slope 2 Player",
         productVersion: "1",

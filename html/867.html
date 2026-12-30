@@ -31,7 +31,7 @@
         dataUrl: buildUrl + "/WebGLValidation.data",
         frameworkUrl: buildUrl + "/WebGLValidation.framework.js",
         codeUrl: buildUrl + "/WebGLValidation.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "Boneloaf",
         productName: "Gang Beasts",
         productVersion: "1.0",

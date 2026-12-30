@@ -86,7 +86,7 @@
             dataUrl: dataUrl,
             frameworkUrl: `${buildUrl}/CheeseChompers3dWebUpdate.framework.js.unityweb`,
             codeUrl: wasmUrl,
-            streamingAssetsUrl: "StreamingAssets",
+            streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "DefaultCompany",
             productName: "CheeseChompers 3D",
             productVersion: "0.1",

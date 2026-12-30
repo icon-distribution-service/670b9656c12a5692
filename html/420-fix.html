@@ -32,7 +32,7 @@
             dataUrl: buildUrl + "/85446075271dafa0cde0a2ad7af9811c.data",
             frameworkUrl: buildUrl + "/efd72036021191efef0de0b3bc786aa5.js",
             codeUrl: buildUrl + "/102ccab92b6d4fb4bd159012275b1494.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "butchers-games",
             productName: "wheel-scale",
             productVersion: "0.0.1",

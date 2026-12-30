@@ -58,7 +58,7 @@
             dataUrl: buildUrl + "/CarSurvival3D.data.unityweb",
             frameworkUrl: buildUrl + "/CarSurvival3D.framework.js.unityweb",
             codeUrl: buildUrl + "/CarSurvival3D.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "CoolGames",
             productName: "Car Survival 3D",
             productVersion: "22"

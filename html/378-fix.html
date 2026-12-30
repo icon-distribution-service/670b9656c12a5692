@@ -58,7 +58,7 @@
             dataUrl: buildUrl + "/5aa7c229e9057bcb9347d42bcd12a891.data.unityweb",
             frameworkUrl: buildUrl + "/dc23378ecca25259518439c29c11ead1.js.unityweb",
             codeUrl: buildUrl + "/16cb652043a654e1a894e2ee93022d1a.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "Cool Games",
             productName: "CamoSniper",
             productVersion: "0.1"

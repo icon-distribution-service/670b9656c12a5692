@@ -54,7 +54,7 @@
             dataUrl: buildUrl + "/12.data",
             frameworkUrl: buildUrl + "/12.framework.js",
             codeUrl: buildUrl + "/12.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "DefaultCompany",
             productName: "Twisted-Rope-Proj",
             productVersion: "0.1"

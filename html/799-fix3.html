@@ -6,6 +6,15 @@
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
+<script id="split-parts">(function(m,owner){
+var realFetch=window.fetch,open=XMLHttpRequest.prototype.open,send=XMLHttpRequest.prototype.send;
+function find(u){try{var a=new URL(u,document.baseURI),p=decodeURIComponent(a.pathname);for(var k in m)if(p.endsWith("/"+k))return{url:a,key:k,count:m[k][0],size:m[k][1],repo:m[k][2]}}catch(e){}}
+function type(f){return f.url.pathname.endsWith(".wasm")?"application/wasm":"application/octet-stream"}
+function join(f){var list=[];for(var i=1;i<=f.count;i++){var a="https://cdn.jsdelivr.net/gh/"+owner+"/"+f.repo+"@main/"+f.key.split("/").map(encodeURIComponent).join("/")+".part"+i;list.push(realFetch(a).then(function(r){if(!r.ok)throw new Error("missing part "+r.url);return r.blob()}))}return Promise.all(list).then(function(b){return new Blob(b,{type:type(f)})})}
+window.fetch=function(input,init){var request=typeof Request!=="undefined"&&input instanceof Request,f=find(request?input.url:String(input));if(!f)return realFetch.apply(this,arguments);var method=((init&&init.method)||(request&&input.method)||"GET").toUpperCase();function wrap(body){var r=new Response(body,{status:200,headers:{"Content-Type":type(f),"Content-Length":String(f.size)}});Object.defineProperty(r,"url",{value:f.url.href});return r}return method==="HEAD"?Promise.resolve(wrap(null)):join(f).then(wrap)};
+XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
+XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
+})({"distribution/3cad4da666d0a6c2/hungry-lamu-2/Build/WebGL.data.gz.part1":[2,20866662,"2c7001c99c4c46ec"],"distribution/3cad4da666d0a6c2/hungry-lamu-2/Build/WebGL.data.gz.part2":[2,20866662,"2c7001c99c4c46ec"],"distribution/3cad4da666d0a6c2/hungry-lamu-2/Build/WebGL.data.gz.part3":[2,20866662,"2c7001c99c4c46ec"],"distribution/3cad4da666d0a6c2/hungry-lamu-2/Build/WebGL.data.gz.part4":[2,20866662,"2c7001c99c4c46ec"],"distribution/3cad4da666d0a6c2/hungry-lamu-2/Build/WebGL.wasm.gz.part1":[2,20866662,"2c7001c99c4c46ec"]},"icon-distribution-service");</script>
     <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/d3d91d961669deed@main/distribution/3cad4da666d0a6c2/hungry-lamu-2/">
     <style>
       html, body {
@@ -121,7 +130,7 @@
         dataUrl: dataUrl,
         frameworkUrl: "Build/WebGL.framework.js.gz",
         codeUrl: wasmUrl,
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "kulu",
         productName: "Hungry Lamu 2",
         productVersion: "0.1",

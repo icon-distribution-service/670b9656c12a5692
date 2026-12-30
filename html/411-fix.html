@@ -32,7 +32,7 @@
         dataUrl: buildUrl + "/ProRace.data.unityweb",
         frameworkUrl: buildUrl + "/ProRace.framework.js.unityweb",
         codeUrl: buildUrl + "/ProRace.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "Cool Games",
         productName: "Force Race",
         productVersion: "32",

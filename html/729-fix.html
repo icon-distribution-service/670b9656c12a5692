@@ -31,7 +31,7 @@
       dataUrl: buildUrl + "/webv0_2d.data",
       frameworkUrl: buildUrl + "/webv0_2d.framework.js",
       codeUrl: buildUrl + "/webv0_2d.wasm",
-      streamingAssetsUrl: "StreamingAssets",
+      streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
       companyName: "Sam Hogan",
       productName: "Game Inside a Game",
       productVersion: "0.2",

@@ -32,7 +32,7 @@
             dataUrl: buildUrl + "/1abafcf05ad2215dd66b29f8a8761fd2.data",
             frameworkUrl: buildUrl + "/3ae7cad0ae900fa9017871529437b663.js",
             codeUrl: buildUrl + "/f6e9cf9edfe1f35c18c3dbc8a4f3fcd9.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "Butcher’s Games",
             productName: "Runner Template",
             productVersion: "0.01",

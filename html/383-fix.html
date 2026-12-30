@@ -58,7 +58,7 @@
             dataUrl: buildUrl + "/SmashCar_YG.data.unityweb",
             frameworkUrl: buildUrl + "/SmashCar_YG.framework.js.unityweb",
             codeUrl: buildUrl + "/SmashCar_YG.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "Butcher's Games",
             productName: "Smash Car",
             productVersion: "0.1"

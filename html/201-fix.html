@@ -26,7 +26,7 @@
         dataUrl: buildUrl + "/ts3.data",
         frameworkUrl: buildUrl + "/ts3.framework.js",
         codeUrl: buildUrl + "/ts3.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "GoGoMan",
         productName: "Time Shooter SWAT",
         productVersion: "0.03",

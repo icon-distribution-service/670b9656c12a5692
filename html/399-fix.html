@@ -58,7 +58,7 @@
             dataUrl: buildUrl + "/MegaRamp_YG_Release.data.unityweb",
             frameworkUrl: buildUrl + "/MegaRamp_YG_Release.framework.js.unityweb",
             codeUrl: buildUrl + "/MegaRamp_YG_Release.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "Butcher's Games",
             productName: "Mega Ramp",
             productVersion: "0.1"

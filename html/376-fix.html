@@ -54,7 +54,7 @@
             dataUrl: buildUrl + "/Build.data",
             frameworkUrl: buildUrl + "/Build.framework.js",
             codeUrl: buildUrl + "/Build.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "KINETICCRIME",
             productName: "Build a Big Army!",
             productVersion: "0.5"

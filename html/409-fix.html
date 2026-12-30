@@ -32,7 +32,7 @@
             dataUrl: buildUrl + "/TelekinesisQuest.data.unityweb",
             frameworkUrl: buildUrl + "/TelekinesisQuest.framework.js.unityweb",
             codeUrl: buildUrl + "/TelekinesisQuest.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
             companyName: "Coolgames",
             productName: "Telekinesis Quest",
             productVersion: "39",
