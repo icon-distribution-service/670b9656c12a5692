@@ -172,5 +172,17 @@
   "bart-blast/index.png": "982e735004cfc077175178ac868cc216efb360f8",
   "bart-blast/index.service.worker.js": "9c5f8903522224be54e6f41cd484c37123f135f4",
   "bart-blast/index.wasm.part1": "aaa8c77b29352e5fdad310e6be1bf8b2f8a13f9e",
-  "bart-blast/index.wasm.part2": "c960fc188dc09610cc39691a7fc463c9fdc7974a"
+  "bart-blast/index.wasm.part2": "c960fc188dc09610cc39691a7fc463c9fdc7974a",
+  "brawl-3d/Build/brawl.data.part1": "1bfd07809add0d0905ca82141da7c2f4e4ce1ff3",
+  "brawl-3d/Build/brawl.data.part2": "530b7223071508ae0a0a37ed04b5aac8d984a5a8",
+  "brawl-3d/Build/brawl.framework.js": "3a678b60b089a30e71abb902eb70b262763f2055",
+  "brawl-3d/Build/brawl.loader.js": "7918dd9fb64d3854c203ed62a85fe753280e8ecc",
+  "brawl-3d/Build/brawl.wasm.part1": "e9dafc283e9fe823efc8e57395585748005a6c98",
+  "brawl-3d/Build/brawl.wasm.part2": "cdbd166a2cbfa6815e7e8cc362a9c59780e130a4",
+  "brawl-3d/Build/brawl.wasm.part3": "c5f67a6cba436182e60baa71e668cdddc53dfa9a",
+  "brawl-3d/Build/brawl.wasm.part4": "b9765df56332f2bcd4583dc4e0cc8a7a24e77bf5",
+  "brawl-3d/Images/logo.png": "ba41b63702640b6258d889ebf893d5537469552a",
+  "brawl-3d/index.html": "6229a25b4934b077baef0f1052e79a6eecca9790",
+  "brawl-3d/sdk.js": "9b25cee5566c577cec7c17005fd259af1e6365f3",
+  "brawl-3d/style.css": "38fa5aec781aa1bb5ec2c43e9ec7c5337f757722"
 }
