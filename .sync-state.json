@@ -1078,7 +1078,10 @@
   "stinkalistic/ugs": [
     "bc13cc7651ca3e238d734ba1e37964c3b8607071",
     [
+      "MISC/brotato",
+      "MISC/endoparasitic2",
       "MISC/wolfenstein",
+      "ROMs/DOS",
       "SWFs/463241_MeatBoyEasier.swf"
     ]
   ],
