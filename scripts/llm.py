@@ -1,3 +1,4 @@
+import gzip
 import io
 import json
 import os
@@ -56,25 +57,32 @@ def llm_repo(org, redir):
     return rid, name
 
 
-def get(url, path):
-    if not os.path.exists(path):
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        fetch(url, path)
+def pack(d, rel, load_bytes):
+    path = os.path.join(d, rel)
+    if not os.path.exists(path + '.gz'):
+        if not os.path.exists(path):
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            load_bytes(path)
+        with open(path, 'rb') as f:
+            data = f.read()
+        small = gzip.compress(data, 9, mtime=0)
+        if len(small) < len(data) * 0.95:
+            with open(path + '.gz', 'wb') as f:
+                f.write(small)
+            os.remove(path)
+    gz = os.path.exists(path + '.gz')
+    rel, path = (rel + '.gz', path + '.gz') if gz else (rel, path)
     size = os.path.getsize(path)
     if size > MAX_FILE:
-        raise SystemExit(f'{url} is too large for GitHub')
-    return size
+        raise SystemExit(f'{rel} is too large for GitHub')
+    return {'path': rel, 'bytes': size, 'gz': gz}
 
 
-def runtime(d):
-    path = os.path.join(d, 'runtime', f'web-llm-{WEBLLM}.bin')
-    if not os.path.exists(path):
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with tarfile.open(fileobj=io.BytesIO(fetch(RUNTIME)), mode='r:gz') as tar:
-            data = tar.extractfile('package/lib/index.js').read()
-        with open(path, 'wb') as f:
-            f.write(data)
-    return {'path': f'runtime/web-llm-{WEBLLM}.bin', 'bytes': os.path.getsize(path)}
+def unpack_runtime(path):
+    with tarfile.open(fileobj=io.BytesIO(fetch(RUNTIME)), mode='r:gz') as tar:
+        data = tar.extractfile('package/lib/index.js').read()
+    with open(path, 'wb') as f:
+        f.write(data)
 
 
 def model(d, mid, lib, features):
@@ -84,12 +92,10 @@ def model(d, mid, lib, features):
         raise SystemExit(f'{mid} is missing its manifest files')
     files = []
     for name in names:
-        rel = f'models/{mid}/{name}'
-        size = get(f'https://huggingface.co/mlc-ai/{mid}/resolve/main/{name}', os.path.join(d, rel))
-        files.append({'path': rel, 'name': name, 'bytes': size})
-    rel = f'lib/{lib}'
+        url = f'https://huggingface.co/mlc-ai/{mid}/resolve/main/{name}'
+        files.append({'name': name, **pack(d, f'models/{mid}/{name}', lambda path: fetch(url, path))})
     return {'id': mid, 'features': features, 'files': files,
-            'lib': {'path': rel, 'bytes': get(LIBS + lib, os.path.join(d, rel))}}
+            'lib': {'name': lib, **pack(d, f'lib/{lib}', lambda path: fetch(LIBS + lib, path))}}
 
 
 def main():
@@ -98,7 +104,7 @@ def main():
     sync.identify(redir)
     rid, name = llm_repo(org, redir)
     d = clone(name)
-    manifest = {'runtime': runtime(d), 'models': {}}
+    manifest = {'runtime': pack(d, f'runtime/web-llm-{WEBLLM}.bin', unpack_runtime), 'models': {}}
     sync.commit('Add runtime', d)
     for tier, spec in MODELS.items():
         manifest['models'][tier] = model(d, *spec)

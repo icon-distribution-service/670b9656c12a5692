@@ -25,9 +25,11 @@ function parts(model) {
     from: f.path,
     to: modelBase(model) + f.name,
     bytes: f.bytes,
+    gz: f.gz,
     cache: f.name === 'mlc-chat-config.json' ? 'webllm/config' : 'webllm/model'
   }));
-  return [...files, { from: model.lib.path, to: virtual(model.lib.path), bytes: model.lib.bytes, cache: 'webllm/wasm' }];
+  const lib = { from: model.lib.path, to: virtual(`lib/${model.lib.name}`), bytes: model.lib.bytes, gz: model.lib.gz, cache: 'webllm/wasm' };
+  return [...files, lib];
 }
 
 async function seed(repo, list, onProgress, signal) {
@@ -42,7 +44,7 @@ async function seed(repo, list, onProgress, signal) {
           try {
             const res = await fetch(raw(repo, part.from), { signal });
             if (!res.ok) throw new Error(`HTTP ${res.status} ${part.from}`);
-            await cache.put(part.to, res);
+            await cache.put(part.to, part.gz ? new Response(res.body.pipeThrough(new DecompressionStream('gzip'))) : res);
             break;
           } catch (error) {
             if (attempt === 3 || signal?.aborted) throw error;
@@ -73,7 +75,7 @@ export async function createLLM({ games = GAMES, upgrade = true, onStatus = () =
 
   const runtimeKey = virtual(manifest.runtime.path);
   await seed(repo, [
-    { from: manifest.runtime.path, to: runtimeKey, bytes: manifest.runtime.bytes, cache: 'sg-llm' },
+    { from: manifest.runtime.path, to: runtimeKey, bytes: manifest.runtime.bytes, gz: manifest.runtime.gz, cache: 'sg-llm' },
     ...parts(first)
   ], p => onStatus({ stage: 'download', progress: p }), stop.signal);
 
@@ -91,7 +93,7 @@ self.onmessage = message => handler.onmessage(message);`
     model_list: Object.values(manifest.models).map(m => ({
       model: modelBase(m),
       model_id: m.id,
-      model_lib: virtual(m.lib.path),
+      model_lib: virtual(`lib/${m.lib.name}`),
       required_features: m.features,
       overrides: { context_window_size: 2048 }
     }))
