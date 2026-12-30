@@ -46,12 +46,12 @@
     var container = document.getElementById("gameContainer");
     var loadingBar = document.getElementById("loadingBar");
 
-    var buildUrl = "Build";
+    var buildUrl = new URL("Build", document.baseURI).href;
     var config = {
       dataUrl:         buildUrl + "/escape-road-city-2-v25022604.data.unityweb",
       frameworkUrl:    buildUrl + "/escape-road-city-2-v25022604.framework.js.unityweb",
       codeUrl:         buildUrl + "/escape-road-city-2-v25022604.wasm.unityweb",
-      streamingAssetsUrl: "StreamingAssets",
+      streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
       companyName: "azgames.io",
       productName: "Tung Sahur Horror",
       productVersion: "25051505",
