@@ -104,7 +104,8 @@
     "ubghyper/gamelist.github.io@f01e8e1b0ede74921b73d22fd19fd162d52d37d9": "/distribution/768a9254f366e801/",
     "bubbls/ugs-assets@5374d57e9cee53129e2a4b730a63b8a6322e81de": "/distribution/f4b4826163bc78df/",
     "3dcrazycattle/jride2": "/distribution/f89724f43a1d8fc0/",
-    "tty67hlt6jf6/j": "/distribution/238e3c919c9eab91/"
+    "tty67hlt6jf6/j": "/distribution/238e3c919c9eab91/",
+    "web-ports/jumbo-mario@3c8edc6da0583e9c87d39a6f01969da5c7478ef1": "/distribution/afa9bdcf5b261702/"
   },
   "repos": {},
   "identity": {
@@ -115,5 +116,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:05:03Z"
+  "updated": "2026-12-30T00:05:06Z"
 }

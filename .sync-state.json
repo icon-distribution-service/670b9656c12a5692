@@ -954,5 +954,11 @@
       "style/favicon.ico",
       "style/style.css"
     ]
+  ],
+  "web-ports/jumbo-mario@3c8edc6da0583e9c87d39a6f01969da5c7478ef1": [
+    "3c8edc6da0583e9c87d39a6f01969da5c7478ef1",
+    [
+      ""
+    ]
   ]
 }
