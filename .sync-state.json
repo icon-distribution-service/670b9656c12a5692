@@ -1359,5 +1359,11 @@
       "main.js",
       "mains.js"
     ]
+  ],
+  "bubbls/youtube-playables@deb1b2add97f0d2eccb9d8c6a2fc540e54cd4a9e": [
+    "deb1b2add97f0d2eccb9d8c6a2fc540e54cd4a9e",
+    [
+      "stacky-dash"
+    ]
   ]
 }

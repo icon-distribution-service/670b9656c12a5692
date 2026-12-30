@@ -161,13 +161,14 @@
     "ugbontop/ugs-soniccd": "/distribution/30e207150641758b/",
     "waycrosspublicmedia/assets": "/distribution/c31fa24e15d375be/",
     "bubblfan/web-port": "/distribution/a0256f8717a5fcae/",
-    "my-files-schoolum/spi": "/distribution/2663da0af1ec2888/"
+    "my-files-schoolum/spi": "/distribution/2663da0af1ec2888/",
+    "bubbls/youtube-playables@deb1b2add97f0d2eccb9d8c6a2fc540e54cd4a9e": "/distribution/db6611ce55cb6600/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 288540702,
+      "bytes": 300512861,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -192,7 +193,8 @@
         "ugbontop/ugs-soniccd",
         "waycrosspublicmedia/assets",
         "bubblfan/web-port",
-        "my-files-schoolum/spi"
+        "my-files-schoolum/spi",
+        "bubbls/youtube-playables@deb1b2add97f0d2eccb9d8c6a2fc540e54cd4a9e"
       ]
     }
   },
@@ -204,5 +206,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:09:30Z"
+  "updated": "2026-12-30T00:09:33Z"
 }
