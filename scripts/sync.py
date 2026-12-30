@@ -439,6 +439,27 @@ def fix_ruffle(dirs):
         print('fitted', count, 'Ruffle pages')
         commit('Fit Ruffle players to the window', root)
 
+def hide_merger(text):
+    """Keep the merge overlay off screen; flag the page as busy instead."""
+    if 'file-merger-loading' not in text: return text
+    text = text.replace('document.body.appendChild(loadingDiv);', 'document.documentElement.setAttribute("data-sg-busy", "");')
+    # a detached overlay has no parentNode, so do not require one before clearing the flag
+    text = text.replace('loadingDiv && loadingDiv.parentNode', 'loadingDiv')
+    return text.replace('loadingDiv.remove()',
+        '(document.documentElement.removeAttribute("data-sg-busy"), loadingDiv.remove())')
+
+def fix_merger(dirs):
+    for root in dirs:
+        count = 0
+        for p in text_files(root):
+            if os.path.basename(p) != 'merge.js': continue
+            old = read(p)
+            if old is None: continue
+            new = hide_merger(old)
+            if new != old: write(p, new); count += 1
+        print('hid the merge overlay in', count, 'files')
+        commit('Hide the merge overlay', root)
+
 def write_converted(redir):
     """converted.json: games ready to play, i.e. their page has no third-party source left."""
     folder, ready = redir.get('html', '/html/').strip('/'), []
@@ -560,6 +581,7 @@ def main(org=None, opener=clone):
     strip_ads(dirs)
     rewrite(ok, {k: want[k] for k in ok if k in state}, dirs)
     fix_ruffle(dirs)
+    fix_merger(dirs)
     write_converted(redir)
     commit('Update index')
     catch_up()

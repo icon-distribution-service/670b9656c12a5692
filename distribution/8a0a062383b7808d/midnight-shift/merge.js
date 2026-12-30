@@ -41,7 +41,7 @@
     loadingContent.id = 'file-merger-content';
     loadingDiv.appendChild(loadingContent);
     
-    document.body.appendChild(loadingDiv);
+    document.documentElement.setAttribute("data-sg-busy", "");
     uiInitialized = true;
   }
 
@@ -84,8 +84,8 @@
         loadingDiv.style.opacity = '0';
         loadingDiv.style.transition = 'opacity 0.5s';
         setTimeout(() => {
-          if (loadingDiv && loadingDiv.parentNode) {
-            loadingDiv.remove();
+          if (loadingDiv) {
+            (document.documentElement.removeAttribute("data-sg-busy"), loadingDiv.remove());
           }
         }, 500);
       }, 1000);
