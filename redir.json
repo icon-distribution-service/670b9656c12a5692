@@ -290,7 +290,8 @@
     "waycrosspublicmedia/maths": "/distribution/248f17bef4afb3e5/",
     "genizymath/fnfm": "/distribution/3a9a055eeadb754a/",
     "web-ports/gorilla-tag": "/distribution/7d5e3ed90408d499/",
-    "wasm-rip/helltaker-web": "/distribution/0e054b9cba2aff6c/"
+    "wasm-rip/helltaker-web": "/distribution/0e054b9cba2aff6c/",
+    "slqntdevss/kindergarten3port": "/distribution/dc137423149d78cb/"
   },
   "repos": {
     "1517363700": {
@@ -433,7 +434,7 @@
       "previous": [
         "b5fc602740a06b99"
       ],
-      "bytes": 2833783853,
+      "bytes": 2993226261,
       "sources": [
         "genizy/quake3",
         "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3",
@@ -449,7 +450,8 @@
         "waycrosspublicmedia/maths",
         "genizymath/fnfm",
         "web-ports/gorilla-tag",
-        "wasm-rip/helltaker-web"
+        "wasm-rip/helltaker-web",
+        "slqntdevss/kindergarten3port"
       ]
     }
   },
@@ -464,5 +466,5 @@
       "93a178327a1a27a2"
     ]
   },
-  "updated": "2026-12-30T05:29:54Z"
+  "updated": "2026-12-30T05:30:20Z"
 }
