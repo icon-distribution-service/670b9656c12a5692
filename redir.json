@@ -251,7 +251,8 @@
     "web-ports/pet-the-cat": "/distribution/8fd3f384b4d008d9/",
     "web-ports/power-hover": "/distribution/08260541efd405be/",
     "clever-portal/useless": "/distribution/3cad4da666d0a6c2/",
-    "web-ports/slendytubbies": "/distribution/ff72be8a093168b4/"
+    "web-ports/slendytubbies": "/distribution/ff72be8a093168b4/",
+    "web-ports/slime-ranchers@f0c5856ac43cf0cfbab4c58139282fc75f9b1861": "/distribution/a697db50abbb65b3/"
   },
   "repos": {
     "1517363700": {
@@ -259,7 +260,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 3023733455,
+      "bytes": 3089574134,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -360,7 +361,8 @@
         "web-ports/pet-the-cat",
         "web-ports/power-hover",
         "clever-portal/useless",
-        "web-ports/slendytubbies"
+        "web-ports/slendytubbies",
+        "web-ports/slime-ranchers@f0c5856ac43cf0cfbab4c58139282fc75f9b1861"
       ]
     }
   },
@@ -373,5 +375,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:50:06Z"
+  "updated": "2026-12-30T00:50:17Z"
 }

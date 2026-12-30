@@ -1,0 +1,20 @@
+{
+  "Build/UnityLoader.js": "d318c4466557ffcdcedfa9c6ae371d3ca048d5a9",
+  "Build/slimeBUILDS.data.unityweb.part1": "cba0543a08ca214b4c69615635f137aa53260d28",
+  "Build/slimeBUILDS.data.unityweb.part2": "0d57d516610282b85d8a43606bc4d708cbc94e65",
+  "Build/slimeBUILDS.data.unityweb.part3": "eafce365b7ffcadee82078fd2b5ed3fb5a24054a",
+  "Build/slimeBUILDS.framework.unityweb": "8208d9b44fa5ec94f3907924579e376676b7df13",
+  "Build/slimeBUILDS.wasm.code.unityweb": "7fc4512f019b8e64b177b715a439f18f4c18ce60",
+  "TemplateData/UnityProgress.js": "a260b9bbfd372bd4b035a1244d12b0a00c07f7af",
+  "TemplateData/favicon.ico": "91ae293f8617ece2a42f25a072004eea19195435",
+  "TemplateData/loading_bg.png": "ab04d52b6ee790ea44189fc5016b619bdb46c6e7",
+  "TemplateData/progressEmpty.Dark.png": "eff47305a245c043af40c2dc4354b9a29691acd9",
+  "TemplateData/progressFull.Dark.png": "3e5c8a0bd68cfcfb93e2530e71a40610fddcda8c",
+  "TemplateData/progressLogo.Dark.png": "ec9697cab54a2bb1b5323db98bc297ebbe0ad774",
+  "TemplateData/responsive.js": "d603a45bd567b4463cd981b6973e553ecf2d31dc",
+  "TemplateData/style.css": "d251c6e4ef695b552e58ad5ae3f3f0e5a1992dc7",
+  "index.html": "d5d2961f8f68c32e2228f13d9d1d3f7ec4e9650f",
+  "mobile-controls.js": "ee9d6f56c0f7bf80c47fba45289719a90a326257",
+  "updates/slime.txt": "82e753bd8103f6b93389f9d8744e4c2487cce948",
+  "updates/version.txt": "68151b2e100d81a8e6521a3c29d354e582323ad7"
+}
