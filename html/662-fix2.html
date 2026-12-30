@@ -11,7 +11,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/87ae7d3c4f28f027/going-balls/StreamingAssets/aa/WebGL/levels_assets_all_c0fee66fd4e827f8587343bcdcc13f1f.bundle":[2,21816176,"1a2e85d3441dd494"]},"icon-distribution-service");</script>
-	<base href="https://cdn.jsdelivr.net/gh/bubbls/youtube-playables@main/going-balls/">
+	<base href="https://cdn.jsdelivr.net/gh/bubbls/youtube-playables@main/going-balls/"><script>(function(){var d=Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype,"src");Object.defineProperty(HTMLScriptElement.prototype,"src",{configurable:true,enumerable:true,get:d.get,set:function(v){var u=new URL(String(v),document.baseURI).href.replace(/^https:\/\/raw\.githubusercontent\.com\/([^\/]+)\/([^\/]+)\/(?:refs\/heads\/)?([^\/]+)\//,"https://cdn.jsdelivr.net/gh/$1/$2@$3/");d.set.call(this,u.indexOf("https://cdn.jsdelivr.net/")===0?u:v)}})})();</script>
 
   <link rel="stylesheet" href="TemplateData/style.css" nonce="ioIXgYWNcWyfls5Ky9hrxw">
   <script nonce="ioIXgYWNcWyfls5Ky9hrxw">

@@ -14,7 +14,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/9ea9d7f44b22f85c/solar-smash/StreamingAssets/AssetBundles/WebGL/planets":[2,22216728,"1a2e85d3441dd494"],"distribution/9ea9d7f44b22f85c/solar-smash/StreamingAssets/AssetBundles/WebGL/planets2":[2,24338046,"1a2e85d3441dd494"]},"icon-distribution-service");</script>
-  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/9ea9d7f44b22f85c/solar-smash/">
+  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/9ea9d7f44b22f85c/solar-smash/"><script>(function(){var d=Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype,"src");Object.defineProperty(HTMLScriptElement.prototype,"src",{configurable:true,enumerable:true,get:d.get,set:function(v){var u=new URL(String(v),document.baseURI).href.replace(/^https:\/\/raw\.githubusercontent\.com\/([^\/]+)\/([^\/]+)\/(?:refs\/heads\/)?([^\/]+)\//,"https://cdn.jsdelivr.net/gh/$1/$2@$3/");d.set.call(this,u.indexOf("https://cdn.jsdelivr.net/")===0?u:v)}})})();</script>
 
   <link rel="stylesheet" href="TemplateData/style.css" nonce="we8ZPMAc10sjbMeA8f_pRw">
   <script nonce="we8ZPMAc10sjbMeA8f_pRw">
