@@ -1223,5 +1223,11 @@
       "js/window.js",
       "manifest.json"
     ]
+  ],
+  "bubbls/ugs-file-encryption@d2b60944e20a5c48dec16d3944902433a54bf16e": [
+    "d2b60944e20a5c48dec16d3944902433a54bf16e",
+    [
+      "310349_pico_2006.swf"
+    ]
   ]
 }
