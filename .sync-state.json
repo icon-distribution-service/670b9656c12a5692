@@ -646,5 +646,11 @@
     [
       "bridge-race"
     ]
+  ],
+  "jackilyna/lightspark@a0ef15891c7ae753c5d5117af8c919d9af994b1c": [
+    "a0ef15891c7ae753c5d5117af8c919d9af994b1c",
+    [
+      "resources/cannon-basketball.swf"
+    ]
   ]
 }

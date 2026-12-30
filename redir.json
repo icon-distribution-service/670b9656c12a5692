@@ -61,7 +61,8 @@
     "qiproject/flash-games@8a30ea684498b868a7b1cd188bd860ba2042eb56": "/distribution/5da47c4c5590eeeb/",
     "bubblfan/cg-rip": "/distribution/48bc0c0b91f09bd4/",
     "67-factory/web-ports": "/distribution/da44d44ed1469eb1/",
-    "bubbls/youtube-playables@213d19aad1db5acdebe8e07a80ae4998f3146e33": "/distribution/39fbfaf57da09131/"
+    "bubbls/youtube-playables@213d19aad1db5acdebe8e07a80ae4998f3146e33": "/distribution/39fbfaf57da09131/",
+    "jackilyna/lightspark@a0ef15891c7ae753c5d5117af8c919d9af994b1c": "/distribution/cbaf81bca055640d/"
   },
   "repos": {},
   "identity": {
@@ -72,5 +73,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:01:14Z"
+  "updated": "2026-12-30T00:01:18Z"
 }
