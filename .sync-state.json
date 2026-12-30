@@ -2380,5 +2380,12 @@
     [
       "magic-tiles-3"
     ]
+  ],
+  "web-ports/milk-bag-games": [
+    "b807a5dbb662c604418d9484820522f597c3d810",
+    [
+      "inside",
+      "inside/renpy.wasm"
+    ]
   ]
 }
