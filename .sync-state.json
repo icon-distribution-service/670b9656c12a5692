@@ -2147,5 +2147,11 @@
       "Image.png",
       "TemplateData/style.css"
     ]
+  ],
+  "selenite-cc/selenite-old@9c743188888af0986c8c7b293dbac8f9e421a4ee": [
+    "9c743188888af0986c8c7b293dbac8f9e421a4ee",
+    [
+      "adventure-capitalist"
+    ]
   ]
 }
