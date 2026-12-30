@@ -1,0 +1,21 @@
+{
+  "Build/LaMadriguera.data.part1": "d5324139d88b9717ae326089454fe3a2e79d79cf",
+  "Build/LaMadriguera.data.part2": "86fb0c3be6fe43ff201cef94dacb9d5c42976f72",
+  "Build/LaMadriguera.data.part3": "f6dd7bd4b5ed25f9e22f5a07f93794505b4f8514",
+  "Build/LaMadriguera.data.part4": "0d79c066d3b6544744faa6075b4734a5ef7cf55d",
+  "Build/LaMadriguera.data.part5": "f4addcafa16dda500208c75dbf68ce1b687a3974",
+  "Build/LaMadriguera.framework.js": "46fc0b486f0f905b8e5b6ab8f08d7088a94e020a",
+  "Build/LaMadriguera.loader.js": "77e1ffd0be8e82e6f581b30262a157bcf903fef1",
+  "Build/LaMadriguera.wasm": "2d538d90a1fa21244222194b7f34bb927fe416d7",
+  "TemplateData/favicon.ico": "dd6bf7e9cec4d87389fad00e34cd385321d748e1",
+  "TemplateData/fullscreen-button.png": "e7b6496fc9c99bf761524e2b962b6de8bfca90d7",
+  "TemplateData/progress-bar-empty-dark.png": "d01612f729991d6b606e9148c70014b2d5aa5a00",
+  "TemplateData/progress-bar-empty-light.png": "593a32907e093f9d802865cfbb1ea46a2946bc56",
+  "TemplateData/progress-bar-full-dark.png": "c432c8666d955307ec7c690ef3624e50093513fe",
+  "TemplateData/progress-bar-full-light.png": "e683131ab7c4fb84dd3c70b8b0869adf11da0536",
+  "TemplateData/style.css": "c4a68ee07a2b41ac95b92bd04ed59ead320b1a18",
+  "TemplateData/unity-logo-dark.png": "597665d0c1f04e3e41222718d05827e17253cd11",
+  "TemplateData/unity-logo-light.png": "ad281ab10e41d656484ea07a27b55c09b9ce233c",
+  "TemplateData/webgl-logo.png": "ed9efa2b6bd775d622c525704cbcd7a670ff542b",
+  "index.html": "13eabff88a52d4a2a134670cfb0a68d50967d240"
+}
