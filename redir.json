@@ -252,7 +252,8 @@
     "web-ports/power-hover": "/distribution/08260541efd405be/",
     "clever-portal/useless": "/distribution/3cad4da666d0a6c2/",
     "web-ports/slendytubbies": "/distribution/ff72be8a093168b4/",
-    "web-ports/slime-ranchers@f0c5856ac43cf0cfbab4c58139282fc75f9b1861": "/distribution/a697db50abbb65b3/"
+    "web-ports/slime-ranchers@f0c5856ac43cf0cfbab4c58139282fc75f9b1861": "/distribution/a697db50abbb65b3/",
+    "web-ports/spaceflight-simulator": "/distribution/840962af8ebe1caa/"
   },
   "repos": {
     "1517363700": {
@@ -260,7 +261,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 3089574134,
+      "bytes": 3182167811,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -362,7 +363,8 @@
         "web-ports/power-hover",
         "clever-portal/useless",
         "web-ports/slendytubbies",
-        "web-ports/slime-ranchers@f0c5856ac43cf0cfbab4c58139282fc75f9b1861"
+        "web-ports/slime-ranchers@f0c5856ac43cf0cfbab4c58139282fc75f9b1861",
+        "web-ports/spaceflight-simulator"
       ]
     }
   },
@@ -375,5 +377,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:50:17Z"
+  "updated": "2026-12-30T00:50:28Z"
 }
