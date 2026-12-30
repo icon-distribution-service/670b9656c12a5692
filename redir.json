@@ -103,7 +103,8 @@
     "goobertime/math@12f2387f37be9b093112414ab5e6ab148c154c94": "/distribution/73659120b4f2f967/",
     "ubghyper/gamelist.github.io@f01e8e1b0ede74921b73d22fd19fd162d52d37d9": "/distribution/768a9254f366e801/",
     "bubbls/ugs-assets@5374d57e9cee53129e2a4b730a63b8a6322e81de": "/distribution/f4b4826163bc78df/",
-    "3dcrazycattle/jride2": "/distribution/f89724f43a1d8fc0/"
+    "3dcrazycattle/jride2": "/distribution/f89724f43a1d8fc0/",
+    "tty67hlt6jf6/j": "/distribution/238e3c919c9eab91/"
   },
   "repos": {},
   "identity": {
@@ -114,5 +115,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:04:59Z"
+  "updated": "2026-12-30T00:05:03Z"
 }
