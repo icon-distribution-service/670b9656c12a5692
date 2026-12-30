@@ -247,7 +247,8 @@
     "genizy/google-doodles@75c832980d460ea89077a28d8f7e90cde10a2f8a": "/distribution/34b383856c06fb46/",
     "web-ports/la-madriguera": "/distribution/6e6fa28236815a71/",
     "dominumnetwork/mariovsluigi-web": "/distribution/0d16383691b2506e/",
-    "67-factory/oneshotthing": "/distribution/0596e2e09bd22d35/"
+    "67-factory/oneshotthing": "/distribution/0596e2e09bd22d35/",
+    "web-ports/pet-the-cat": "/distribution/8fd3f384b4d008d9/"
   },
   "repos": {
     "1517363700": {
@@ -255,7 +256,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 2679181899,
+      "bytes": 2780429107,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -352,7 +353,8 @@
         "genizy/google-doodles@75c832980d460ea89077a28d8f7e90cde10a2f8a",
         "web-ports/la-madriguera",
         "dominumnetwork/mariovsluigi-web",
-        "67-factory/oneshotthing"
+        "67-factory/oneshotthing",
+        "web-ports/pet-the-cat"
       ]
     }
   },
@@ -365,5 +367,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:49:13Z"
+  "updated": "2026-12-30T00:49:25Z"
 }
