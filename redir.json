@@ -185,13 +185,14 @@
     "bubbls/youtube-playables@f86d947cd3a8c7271fc251ae687bb8c9ffd2a170": "/distribution/9522ff14ed123628/",
     "mario1d240/undertale-last-breath-remake-bad-time-simulator": "/distribution/27e00bb56565b9e6/",
     "bubblfan/vex": "/distribution/becd5d9bb0615b73/",
-    "bubblfan/vex@1340a1189f16869133a4a42f11554b5d0ccc064b": "/distribution/59814bab8138c36a/"
+    "bubblfan/vex@1340a1189f16869133a4a42f11554b5d0ccc064b": "/distribution/59814bab8138c36a/",
+    "pegege-classroom/swwq": "/distribution/5ed38e23dd7b3da7/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 831277161,
+      "bytes": 856263107,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -240,7 +241,8 @@
         "bubbls/youtube-playables@f86d947cd3a8c7271fc251ae687bb8c9ffd2a170",
         "mario1d240/undertale-last-breath-remake-bad-time-simulator",
         "bubblfan/vex",
-        "bubblfan/vex@1340a1189f16869133a4a42f11554b5d0ccc064b"
+        "bubblfan/vex@1340a1189f16869133a4a42f11554b5d0ccc064b",
+        "pegege-classroom/swwq"
       ]
     }
   },
@@ -252,5 +254,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:11:53Z"
+  "updated": "2026-12-30T00:12:00Z"
 }

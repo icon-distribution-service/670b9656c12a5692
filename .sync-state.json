@@ -1522,5 +1522,12 @@
       "challenges",
       "x3m"
     ]
+  ],
+  "pegege-classroom/swwq": [
+    "9f1ee6c3ddba74535060a43db38194ded2c4d665",
+    [
+      "Build",
+      "style.css"
+    ]
   ]
 }
