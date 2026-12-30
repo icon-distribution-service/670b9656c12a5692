@@ -652,5 +652,12 @@
     [
       "resources/cannon-basketball.swf"
     ]
+  ],
+  "starrepo444/classroomplayv2@c28ef0cfdccbbfc61a42d9954f14af3115c7398a": [
+    "c28ef0cfdccbbfc61a42d9954f14af3115c7398a",
+    [
+      "games/flash/swf/cannon-basketball-2.swf",
+      "games/flash/swf/cubefield.swf"
+    ]
   ]
 }
