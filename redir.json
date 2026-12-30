@@ -269,7 +269,8 @@
     "somerandomfella/portsandrips": "/distribution/05be16576c975bf2/",
     "classroomusers/notlook": "/distribution/74878431ba3b1c8b/",
     "bubbls/cheesechomp@7adf6b379977b88fe2becd36070c546d462f1eec": "/distribution/26d7f4540321742e/",
-    "paracks342/endroll": "/distribution/bb7bd23b027c90f4/"
+    "paracks342/endroll": "/distribution/bb7bd23b027c90f4/",
+    "web-ports/fnac": "/distribution/f91f5f1d319614cd/"
   },
   "repos": {
     "1517363700": {
@@ -278,7 +279,7 @@
         "4e651bab12530271",
         "1e4f466f5e3265eb"
       ],
-      "bytes": 4745874348,
+      "bytes": 4892113778,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -397,7 +398,8 @@
         "somerandomfella/portsandrips",
         "classroomusers/notlook",
         "bubbls/cheesechomp@7adf6b379977b88fe2becd36070c546d462f1eec",
-        "paracks342/endroll"
+        "paracks342/endroll",
+        "web-ports/fnac"
       ]
     }
   },
@@ -411,5 +413,5 @@
       "670b9656c12a5692"
     ]
   },
-  "updated": "2026-12-30T04:47:44Z"
+  "updated": "2026-12-30T04:48:01Z"
 }
