@@ -266,7 +266,8 @@
     "web-dashers/web-dashers.github.io@9f086b9cd3297b9ab9625cf49ccb602a547ecae6": "/distribution/46a833a823a0252a/",
     "usheje883-maker/60-seconds-webport": "/distribution/bf358c6e92c9adf4/",
     "selenite-cc/selenite-old@9c743188888af0986c8c7b293dbac8f9e421a4ee": "/distribution/9e1eec25e52ae4f2/",
-    "somerandomfella/portsandrips": "/distribution/05be16576c975bf2/"
+    "somerandomfella/portsandrips": "/distribution/05be16576c975bf2/",
+    "classroomusers/notlook": "/distribution/74878431ba3b1c8b/"
   },
   "repos": {
     "1517363700": {
@@ -275,7 +276,7 @@
         "4e651bab12530271",
         "1e4f466f5e3265eb"
       ],
-      "bytes": 4482397919,
+      "bytes": 4482405599,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -391,7 +392,8 @@
         "web-dashers/web-dashers.github.io@9f086b9cd3297b9ab9625cf49ccb602a547ecae6",
         "usheje883-maker/60-seconds-webport",
         "selenite-cc/selenite-old@9c743188888af0986c8c7b293dbac8f9e421a4ee",
-        "somerandomfella/portsandrips"
+        "somerandomfella/portsandrips",
+        "classroomusers/notlook"
       ]
     }
   },
@@ -405,5 +407,5 @@
       "670b9656c12a5692"
     ]
   },
-  "updated": "2026-12-30T04:46:29Z"
+  "updated": "2026-12-30T04:47:12Z"
 }

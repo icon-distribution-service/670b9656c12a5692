@@ -2160,5 +2160,11 @@
       "CheeseRollingWeb",
       "blockblast-port/play"
     ]
+  ],
+  "classroomusers/notlook": [
+    "7adf6b379977b88fe2becd36070c546d462f1eec",
+    [
+      "TemplateData/favicon.ico"
+    ]
   ]
 }
