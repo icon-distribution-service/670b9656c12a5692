@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
-    <base href="https://raw.githubusercontent.com/icon-distribution-service/670b9656c12a5692/main/distribution/7f76cb0e9c5ffd91/ages-of-conflict/">
+    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/670b9656c12a5692@main/distribution/7f76cb0e9c5ffd91/ages-of-conflict/">
     <link rel="shortcut icon" href="TemplateData/favicon.ico" />
     <link rel="stylesheet" href="TemplateData/style.css" />
   
+  <script>window.fileMergerConfig = { files: [{ name: 'v1.04.2w.wasm.unityweb', parts: 2 }], basePath: 'Build/' };</script>
+    <script src="https://cdn.jsdelivr.net/gh/icon-distribution-service/670b9656c12a5692@main/distribution/a0fd3d3dce7cb939/merge.js"></script>
 </head>
   <body>
     <div id="unity-container" class="unity-desktop">
@@ -54,13 +56,13 @@
         updateBannerVisibility();
       }
 
-      var buildUrl = "Build";
+      var buildUrl = new URL("Build", document.baseURI).href;
       var loaderUrl = buildUrl + "/v1.04.2w.loader.js";
       var config = {
         dataUrl: buildUrl + "/v1.04.2w.data.unityweb",
         frameworkUrl: buildUrl + "/v1.04.2w.framework.js.unityweb",
         codeUrl: buildUrl + "/v1.04.2w.wasm.unityweb",
-        streamingAssetsUrl: "StreamingAssets",
+        streamingAssetsUrl: new URL("StreamingAssets", document.baseURI).href,
         companyName: "JokuPelle",
         productName: "Ages of Conflict",
         productVersion: "1.04.2",
