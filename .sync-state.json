@@ -921,5 +921,11 @@
       "newgames/houseofhazards/UnityLoader.js",
       "newgames/houseofhazards/build.json"
     ]
+  ],
+  "ubghyper/gamelist.github.io@f01e8e1b0ede74921b73d22fd19fd162d52d37d9": [
+    "f01e8e1b0ede74921b73d22fd19fd162d52d37d9",
+    [
+      "Into-Space-2/intospace2.swf"
+    ]
   ]
 }
