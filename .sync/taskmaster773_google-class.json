@@ -770,5 +770,21 @@
   "brawl-3d/Images/logo.png": "ba41b63702640b6258d889ebf893d5537469552a",
   "brawl-3d/index.html": "6229a25b4934b077baef0f1052e79a6eecca9790",
   "brawl-3d/sdk.js": "9b25cee5566c577cec7c17005fd259af1e6365f3",
-  "brawl-3d/style.css": "38fa5aec781aa1bb5ec2c43e9ec7c5337f757722"
+  "brawl-3d/style.css": "38fa5aec781aa1bb5ec2c43e9ec7c5337f757722",
+  "a-game-black-hole/index.audio.position.worklet.js": "4e512c1e3c99c63cc69b0345b7bb250679e0d313",
+  "a-game-black-hole/index.audio.worklet.js": "3b94cab85cb937fa27056d17648cdbb73e44bdbd",
+  "a-game-black-hole/index.html": "1173265b8b7798568e34bfc678c5836bb243c161",
+  "a-game-black-hole/index.icon.png": "769bf59cadfb037a49a684e4d8162ae3b3097202",
+  "a-game-black-hole/index.js": "6f5615420ac9f8fc95b3d56e3c0d4d979a980932",
+  "a-game-black-hole/index.pck.part1": "09fe7875be707dd216633d0bb3006323abf42c1d",
+  "a-game-black-hole/index.pck.part2": "be27c67e55e977591f7f2797603781fa9604f0d1",
+  "a-game-black-hole/index.pck.part3": "c42a0d07befc8e0e68dc0abad573e5a0b9c7c78e",
+  "a-game-black-hole/index.pck.part4": "1d7414d432e4ccb3685590cd515cd40dffc990d4",
+  "a-game-black-hole/index.pck.part5": "c5cc2bff6417e01c2df47ce664991a567079e09a",
+  "a-game-black-hole/index.pck.part6": "8fa0f6ce37a8dca820ccc3464a16204daa42ba35",
+  "a-game-black-hole/index.pck.part7": "fbd56505fbdc3e883009b41b50079f0040c3b5f3",
+  "a-game-black-hole/index.png": "766b0b66efb1ac8cb53d9cd6b7fa2ef70c6ec559",
+  "a-game-black-hole/index.wasm.part1": "0e0d95478b1269be554e35f5bbfe737e3d959a51",
+  "a-game-black-hole/index.wasm.part2": "a4c32ae71926bb88f696ec60fd4685e310547a38",
+  "a-game-black-hole/main.js": "e1ce012af2d89555bf2ac1e2c19f64b621cb67fc"
 }
