@@ -1728,5 +1728,11 @@
       "jquery-3.4.1.min.js",
       "jquery.gritter.js"
     ]
+  ],
+  "genizy/ovo-3-dimension@b248da6b77eeaefa1c6cb6e6a7334de1419470d2": [
+    "b248da6b77eeaefa1c6cb6e6a7334de1419470d2",
+    [
+      "c2runtime.js"
+    ]
   ]
 }
