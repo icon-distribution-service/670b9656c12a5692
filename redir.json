@@ -191,7 +191,8 @@
     "web-ports/yomi-hustle": "/distribution/1a77b058db030630/",
     "web-ports/20-minutes": "/distribution/733e2804209d76e1/",
     "ranny31ranny/5471": "/distribution/9fe7a88e787cd2db/",
-    "genizy/cc3d-mobile": "/distribution/a1d9621225d2059d/"
+    "genizy/cc3d-mobile": "/distribution/a1d9621225d2059d/",
+    "bubblfan/quake3": "/distribution/dee4e61af8d62fb9/"
   },
   "repos": {
     "1517363700": {
@@ -264,5 +265,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:38:57Z"
+  "updated": "2026-12-30T00:39:12Z"
 }
