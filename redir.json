@@ -197,7 +197,8 @@
     "awaiblecomponent/575": "/distribution/33a99630f1cb7ca8/",
     "bubbls/ugs-file-encryption@0e0689468e03808c3125d32de2b00b5b1575f899": "/distribution/e0c57c8731c3af0f/",
     "7363272/espg@7aa7497bb64f4448ed3159d1fde86c7e82e6312d": "/distribution/3eed6cf7581c1110/",
-    "web-ports/baldi-mods@a9a006b703c35330ec3925de5a1edcc99df123c8": "/distribution/8dd9e8ab91eea399/"
+    "web-ports/baldi-mods@a9a006b703c35330ec3925de5a1edcc99df123c8": "/distribution/8dd9e8ab91eea399/",
+    "angrybirds-s4uk/angrybirdschrome-source-html5": "/distribution/7a16d6604e6f28bc/"
   },
   "repos": {
     "1517363700": {
@@ -270,5 +271,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:39:44Z"
+  "updated": "2026-12-30T00:39:54Z"
 }
