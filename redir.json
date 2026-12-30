@@ -116,7 +116,8 @@
     "bubblfan/mcpeweb": "/distribution/440f8fd26215d93e/",
     "bubbls/youtube-playables@af7a20f1ed51753e07b394f8680eaa5699d1fc2c": "/distribution/eb5bb4832a67f3a7/",
     "bubblfan/brainrot": "/distribution/1ec675f46dd3cfd4/",
-    "bubblfan/google-class@23207b238c7c587d12da3cac4233366120ea47c0": "/distribution/ba891bb8af169c21/"
+    "bubblfan/google-class@23207b238c7c587d12da3cac4233366120ea47c0": "/distribution/ba891bb8af169c21/",
+    "bubblfan/google-class": "/distribution/98bf5866722631f2/"
   },
   "repos": {},
   "identity": {
@@ -127,5 +128,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:06:17Z"
+  "updated": "2026-12-30T00:06:20Z"
 }
