@@ -257,7 +257,8 @@
     "bubblfan/sprunki": "/distribution/61929cbaa8089e30/",
     "bubbls/ugs-assets@b8b1d16cab9dacd3362af133b63e9c782de5cd1d": "/distribution/5962bb066643d10d/",
     "bubbls/ugs-assets@e4eef50361d9e575bc7cd834e14388c6e675a67e": "/distribution/13a1360eea362bb3/",
-    "shayderrr/portsv4@6542ad4a02294cc773642ca7f7a8f75683c45fe7": "/distribution/b4267a5f99ee9ab5/"
+    "shayderrr/portsv4@6542ad4a02294cc773642ca7f7a8f75683c45fe7": "/distribution/b4267a5f99ee9ab5/",
+    "bubbls/ugs-assets@5765230aac4c0072a5b1021eab4a6a4b9df597f9": "/distribution/024d7a0d18e8a4f9/"
   },
   "repos": {
     "1517363700": {
@@ -265,7 +266,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 3486608000,
+      "bytes": 3553346253,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -372,7 +373,8 @@
         "bubblfan/sprunki",
         "bubbls/ugs-assets@b8b1d16cab9dacd3362af133b63e9c782de5cd1d",
         "bubbls/ugs-assets@e4eef50361d9e575bc7cd834e14388c6e675a67e",
-        "shayderrr/portsv4@6542ad4a02294cc773642ca7f7a8f75683c45fe7"
+        "shayderrr/portsv4@6542ad4a02294cc773642ca7f7a8f75683c45fe7",
+        "bubbls/ugs-assets@5765230aac4c0072a5b1021eab4a6a4b9df597f9"
       ]
     }
   },
@@ -385,5 +387,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:51:29Z"
+  "updated": "2026-12-30T00:51:40Z"
 }
