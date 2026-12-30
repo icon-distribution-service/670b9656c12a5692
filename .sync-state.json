@@ -1782,5 +1782,12 @@
       "build/highlight.min.js",
       "build/styles/dark.min.css"
     ]
+  ],
+  "bubblfan/ice-dodo": [
+    "60a66beea9d2a1aacb6ca48384112029cd52cebd",
+    [
+      "",
+      "maps/tut1.js"
+    ]
   ]
 }
