@@ -1,0 +1,13 @@
+{
+  "index.html": "db12a7b1f5e8d1c86319bf97dbaa087dc6688fcf",
+  "main.pak.part1": "ff2bc2ca6fc549a62b8eaab9d7fa0abe0ec48d57",
+  "main.pak.part2": "596f5c57f1baf182412b01b556bd551899eece84",
+  "main.pak.part3": "fe24f39a3bff227ce7117e335a7c0477e6e393cf",
+  "properties/Layout.xml": "d880e1a50199002d6f7eceb4b7fdad74e433dc54",
+  "properties/default.xml": "591fefa902d42604a9dfaeb0f3fa590045cf904d",
+  "properties/partner.xml": "ee680f2a3a0742472f59912dce4de546b199448f",
+  "properties/partner.xml.sig": "5f9ff8d6b9eda2d6a9b8b3ec707caae78c3513be",
+  "properties/partner_logo.jpg": "ee900bb12c858f85f7d8c7f145ad3b6a307360e2",
+  "pvz.js": "9dede6b4507b8fac26dcd07f840d7552133ad798",
+  "pvz.wasm": "00eba50b16c7047c06d4e442388efd3b798a63bd"
+}
