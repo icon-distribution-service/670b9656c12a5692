@@ -289,7 +289,8 @@
     "blazerida/fnaf": "/distribution/0592cf5f19cada82/",
     "waycrosspublicmedia/maths": "/distribution/248f17bef4afb3e5/",
     "genizymath/fnfm": "/distribution/3a9a055eeadb754a/",
-    "web-ports/gorilla-tag": "/distribution/7d5e3ed90408d499/"
+    "web-ports/gorilla-tag": "/distribution/7d5e3ed90408d499/",
+    "wasm-rip/helltaker-web": "/distribution/0e054b9cba2aff6c/"
   },
   "repos": {
     "1517363700": {
@@ -432,7 +433,7 @@
       "previous": [
         "b5fc602740a06b99"
       ],
-      "bytes": 2640774291,
+      "bytes": 2833783853,
       "sources": [
         "genizy/quake3",
         "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3",
@@ -447,7 +448,8 @@
         "blazerida/fnaf",
         "waycrosspublicmedia/maths",
         "genizymath/fnfm",
-        "web-ports/gorilla-tag"
+        "web-ports/gorilla-tag",
+        "wasm-rip/helltaker-web"
       ]
     }
   },
@@ -462,5 +464,5 @@
       "93a178327a1a27a2"
     ]
   },
-  "updated": "2026-12-30T05:29:27Z"
+  "updated": "2026-12-30T05:29:54Z"
 }
