@@ -52,7 +52,8 @@
     "st39/sdk": "/distribution/0e05b0a2ad081cda/",
     "coppersalts/html5b": "/distribution/8f067191ebbd9eb0/",
     "playlettee/5bshi": "/distribution/ae7e800d9106029d/",
-    "bubbls/ruffle@cffc5228787a33d303fc45db671a9dd7de905fd5": "/distribution/2e825073f10affbc/"
+    "bubbls/ruffle@cffc5228787a33d303fc45db671a9dd7de905fd5": "/distribution/2e825073f10affbc/",
+    "bubbls/ruffle@716475a57912e1ed4ac40db3a155b5e862be48ad": "/distribution/d23a3cd652dc84fa/"
   },
   "repos": {},
   "identity": {
@@ -63,5 +64,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:00:05Z"
+  "updated": "2026-12-30T00:00:07Z"
 }
