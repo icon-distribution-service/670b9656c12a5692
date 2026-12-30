@@ -1754,5 +1754,11 @@
       "Build/Granny",
       "TemplateData/favicon.ico"
     ]
+  ],
+  "bubbls/ruffle@895d0224580381ddd003fc2ab72afead3cf134ad": [
+    "895d0224580381ddd003fc2ab72afead3cf134ad",
+    [
+      "john.css"
+    ]
   ]
 }
