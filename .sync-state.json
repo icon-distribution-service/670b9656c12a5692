@@ -1391,5 +1391,11 @@
     [
       "stickman-hook"
     ]
+  ],
+  "faralong/all": [
+    "2a0be0c4c0786006c6db36caf87099b373f5b97b",
+    [
+      "stickkombat"
+    ]
   ]
 }
