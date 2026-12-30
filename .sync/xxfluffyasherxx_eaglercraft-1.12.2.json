@@ -1,0 +1,11 @@
+{
+  "Web/ModAPI.js": "8b8b7e67ec17140fcaaf6b46a5f17e871edea758",
+  "Web/ModGUI.js": "825cf4dcbd661687bbfa727aef44cd1dcea074bc",
+  "Web/ModLoader.js": "62b090b7bd363b74e61917852562551d26a80842",
+  "Web/anvil.js": "ab4cf0ceda9195783ca9398302fcb8933461d444",
+  "Web/assets.epk": "a72051394ea068a993a4dfe13ec0213776a44d92",
+  "Web/classes.js": "f12ddfcc7265647c873ac47f204df9459d7882a1",
+  "Web/classes.js.map": "f94a5f18e53dd9d50ea08ee22d67adc12241a2d6",
+  "Web/favicon.png": "a63124d2fda79533f38964185817db7e2e363664",
+  "Web/index.html": "9d50bdba865a6caf9a4f3b6d929fbf92f77b4dac"
+}
