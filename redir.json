@@ -132,7 +132,8 @@
     "ov464534asa4rb/786132": "/distribution/3dcbde85f94835cb/",
     "bubblfan/ovo-3-dimension@102179bf4242fd237c46c555ba154c2f325d351c": "/distribution/67a738fbfd498fcd/",
     "ubg89/papasburgeria@gh-pages": "/distribution/004a513729f52095/",
-    "helloamhuman/papa-s-cheeseria": "/distribution/2313c440691727e3/"
+    "helloamhuman/papa-s-cheeseria": "/distribution/2313c440691727e3/",
+    "ubg89/papascupcakeria@gh-pages": "/distribution/84a936269641229a/"
   },
   "repos": {},
   "identity": {
@@ -143,5 +144,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:07:19Z"
+  "updated": "2026-12-30T00:07:23Z"
 }
