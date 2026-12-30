@@ -123,7 +123,8 @@
     "web-ports/talking-hippo": "/distribution/ba6cdf9345a8b77d/",
     "waycrosspublicmedia/teardrop": "/distribution/4f658ce69c83eef8/",
     "landgreen/n-gon@020f734a760cee72f1f8c31d9df53b0ba4744a67": "/distribution/2f3c43dda7edf9d7/",
-    "kgurchiek/n-gon-controller": "/distribution/eabadae62ed3227a/"
+    "kgurchiek/n-gon-controller": "/distribution/eabadae62ed3227a/",
+    "3xiondev/n-gon-upgraded": "/distribution/82b7e6fa8a461ffb/"
   },
   "repos": {},
   "identity": {
@@ -134,5 +135,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:06:43Z"
+  "updated": "2026-12-30T00:06:48Z"
 }
