@@ -86,7 +86,8 @@
     "bubbls/escape-road@45b2d69c626dc365753f6922d2c48c4075683ef5": "/distribution/1e550acfdff1989b/",
     "stinkalistic/flash-games": "/distribution/869c94d4737aecc7/",
     "bubbls/ugs-assets@d7f8079f5d979182e04f05b1ade24f2a757253a3": "/distribution/24f67333775dcbf6/",
-    "bubbls/fnf-mods": "/distribution/3cb99aed16369f92/"
+    "bubbls/fnf-mods": "/distribution/3cb99aed16369f92/",
+    "waycrosspublicmedia/fnf-mods@6b6680f79ab8c4e8349a920c2a240c5e7ee689ea": "/distribution/8c6291fcde30aecb/"
   },
   "repos": {},
   "identity": {
@@ -97,5 +98,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:03:23Z"
+  "updated": "2026-12-30T00:03:40Z"
 }
