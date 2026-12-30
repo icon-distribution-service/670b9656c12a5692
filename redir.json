@@ -260,7 +260,8 @@
     "shayderrr/portsv4@6542ad4a02294cc773642ca7f7a8f75683c45fe7": "/distribution/b4267a5f99ee9ab5/",
     "bubbls/ugs-assets@5765230aac4c0072a5b1021eab4a6a4b9df597f9": "/distribution/024d7a0d18e8a4f9/",
     "yksoft1/yksoft1.github.io": "/distribution/4d80d90b490170dc/",
-    "loseless02/traffic-racer": "/distribution/fa66bfa60714b736/"
+    "loseless02/traffic-racer": "/distribution/fa66bfa60714b736/",
+    "web-ports/baldi-mods": "/distribution/4de975992dadd2dd/"
   },
   "repos": {
     "1517363700": {
@@ -268,7 +269,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 3720049776,
+      "bytes": 3781256450,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -378,7 +379,8 @@
         "shayderrr/portsv4@6542ad4a02294cc773642ca7f7a8f75683c45fe7",
         "bubbls/ugs-assets@5765230aac4c0072a5b1021eab4a6a4b9df597f9",
         "yksoft1/yksoft1.github.io",
-        "loseless02/traffic-racer"
+        "loseless02/traffic-racer",
+        "web-ports/baldi-mods"
       ]
     }
   },
@@ -391,5 +393,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:52:03Z"
+  "updated": "2026-12-30T00:52:18Z"
 }
