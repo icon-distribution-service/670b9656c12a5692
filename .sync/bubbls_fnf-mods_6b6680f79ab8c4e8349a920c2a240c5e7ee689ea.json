@@ -500,5 +500,7 @@
   "whitty/manifest/shared.json": "1b3d3e4f296cb9e7d7e2474402cbc10828370f7b",
   "whitty/manifest/songs.json": "ba99c53ffb8e626af7c05d166a6b083b562709ad",
   "whitty/manifest/week1.json": "94b9b293685eb557ecb0ea47e819f7f296e6c02e",
-  "whitty/playNow.png": "1b2d18c0ddb956a3c01f21ea70243dfefc96ce33"
+  "whitty/playNow.png": "1b2d18c0ddb956a3c01f21ea70243dfefc96ce33",
+  "neo/flixel/flixel-ui/img/chrome_light.png": "785f016b8ebf72b03334f3a8bcf9f64f1da26e0d",
+  "neo/flixel/flixel-ui/img/dropdown_mark.png": "48b4583a99103ed1f2a211d0a9708cd8703fe2e1"
 }
