@@ -158,13 +158,14 @@
     "genizy/sandstone-gn": "/distribution/fba4e202b3132a4b/",
     "gn-math/assets@51462750d29b68ac1e33887c1bf13d9c478d5ead": "/distribution/7459a28b46d6fdd2/",
     "vrkids2009/snowrider3d@6b7c2b9167b592528b221428414e63f06c4640b9": "/distribution/7d77e9e1c4a9ab5a/",
-    "ugbontop/ugs-soniccd": "/distribution/30e207150641758b/"
+    "ugbontop/ugs-soniccd": "/distribution/30e207150641758b/",
+    "waycrosspublicmedia/assets": "/distribution/c31fa24e15d375be/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 235599310,
+      "bytes": 249908695,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -186,7 +187,8 @@
         "genizy/sandstone-gn",
         "gn-math/assets@51462750d29b68ac1e33887c1bf13d9c478d5ead",
         "vrkids2009/snowrider3d@6b7c2b9167b592528b221428414e63f06c4640b9",
-        "ugbontop/ugs-soniccd"
+        "ugbontop/ugs-soniccd",
+        "waycrosspublicmedia/assets"
       ]
     }
   },
@@ -198,5 +200,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:09:14Z"
+  "updated": "2026-12-30T00:09:17Z"
 }
