@@ -1644,5 +1644,14 @@
     [
       "port"
     ]
+  ],
+  "shayderrr/newports@501858e7d2d24dad4467463cdad972db0b19cd37": [
+    "501858e7d2d24dad4467463cdad972db0b19cd37",
+    [
+      "fivenightsatshrek/Build",
+      "fivenightsatshrek/TemplateData/favicon.ico",
+      "fivenightsatshrek/TemplateData/style.css",
+      "fivenightsatshrek/logo.png"
+    ]
   ]
 }

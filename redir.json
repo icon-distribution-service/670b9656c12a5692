@@ -203,7 +203,8 @@
     "taskmaster773/google-class@98d73056bfa9d476eb9fb3df8eaf418fba6d6f01": "/distribution/a08e4f293718b52c/",
     "web-ports/clover-pit": "/distribution/cadf9f6f4f1e9818/",
     "clever-portal/endacopia": "/distribution/98668ee1ff1057d7/",
-    "insayneboko/fih-port": "/distribution/f3b05d8b4c965f68/"
+    "insayneboko/fih-port": "/distribution/f3b05d8b4c965f68/",
+    "shayderrr/newports@501858e7d2d24dad4467463cdad972db0b19cd37": "/distribution/2c82ef6353d124a6/"
   },
   "repos": {
     "1517363700": {
@@ -211,7 +212,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 963798063,
+      "bytes": 1032037196,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -264,7 +265,8 @@
         "pegege-classroom/swwq",
         "playlettee/wbwwb",
         "web-ports/yomi-hustle",
-        "insayneboko/fih-port"
+        "insayneboko/fih-port",
+        "shayderrr/newports@501858e7d2d24dad4467463cdad972db0b19cd37"
       ]
     }
   },
@@ -277,5 +279,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:43:23Z"
+  "updated": "2026-12-30T00:43:33Z"
 }
