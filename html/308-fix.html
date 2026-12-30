@@ -111,7 +111,10 @@
             // make a script. do it the hard way for the error.
             var s = document.createElement('script');
             // set it up
-            s.setAttribute('src', "ftewebgl.js");
+            Module.locateFile = function (path) { return new URL(path, document.baseURI).href; };
+            var engineFailed = function () {
+                Module.setStatus("Unable to download engine javascript");
+            };
             s.setAttribute('type', "text/javascript");
             s.setAttribute('charset', "utf-8");
             s.addEventListener('error', function () {
@@ -119,7 +122,14 @@
                 Module.setStatus("Unable to download engine javascript");
             }, false);
             // add to DOM
-            document.head.appendChild(s);
+            // raw.githubusercontent.com sends text/plain, which browsers will not run as a script
+            fetch(new URL("ftewebgl.js", document.baseURI)).then(function (r) {
+                if (!r.ok) throw new Error(r.status);
+                return r.text();
+            }).then(function (code) {
+                s.src = URL.createObjectURL(new Blob([code], { type: "text/javascript" }));
+                document.head.appendChild(s);
+            }).catch(engineFailed);
         }
         //stuff to facilitate our drag+drop filesystem support
         function fixupfilepath(fname, path) { //we just have a filename, try to guess where to put it.
