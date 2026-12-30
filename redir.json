@@ -181,13 +181,14 @@
     "rcmcom/tombofthemask": "/distribution/2c0bd9aaa82fb045/",
     "shadowdevlabs/files": "/distribution/9934d080e929f0ee/",
     "greggman/webgl-helpers@06e3d45373af0f3ce8f58b472b61835d9678d23a": "/distribution/ee75df7d45f986f7/",
-    "ven0myt/tube-jumpers-ven0m@d7e473d1bbb19c421a23516ef2202bda21e8c3f0": "/distribution/3aa5ec985d084191/"
+    "ven0myt/tube-jumpers-ven0m@d7e473d1bbb19c421a23516ef2202bda21e8c3f0": "/distribution/3aa5ec985d084191/",
+    "bubbls/youtube-playables@f86d947cd3a8c7271fc251ae687bb8c9ffd2a170": "/distribution/9522ff14ed123628/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 605741542,
+      "bytes": 627552144,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -232,7 +233,8 @@
         "rcmcom/tombofthemask",
         "shadowdevlabs/files",
         "greggman/webgl-helpers@06e3d45373af0f3ce8f58b472b61835d9678d23a",
-        "ven0myt/tube-jumpers-ven0m@d7e473d1bbb19c421a23516ef2202bda21e8c3f0"
+        "ven0myt/tube-jumpers-ven0m@d7e473d1bbb19c421a23516ef2202bda21e8c3f0",
+        "bubbls/youtube-playables@f86d947cd3a8c7271fc251ae687bb8c9ffd2a170"
       ]
     }
   },
@@ -244,5 +246,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:11:16Z"
+  "updated": "2026-12-30T00:11:19Z"
 }

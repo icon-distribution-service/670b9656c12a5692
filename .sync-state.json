@@ -1489,5 +1489,11 @@
       "js/UnityLoader.js",
       "tube-jumpers.json"
     ]
+  ],
+  "bubbls/youtube-playables@f86d947cd3a8c7271fc251ae687bb8c9ffd2a170": [
+    "f86d947cd3a8c7271fc251ae687bb8c9ffd2a170",
+    [
+      "turbo-stars"
+    ]
   ]
 }
