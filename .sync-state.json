@@ -1427,5 +1427,11 @@
       "jtag.js",
       "offtag.js"
     ]
+  ],
+  "bubbls/youtube-playables@7a07c4e4e329f22db1493829dafaa992c62bc783": [
+    "7a07c4e4e329f22db1493829dafaa992c62bc783",
+    [
+      "tall-man-run"
+    ]
   ]
 }
