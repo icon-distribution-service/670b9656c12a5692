@@ -1839,5 +1839,15 @@
       "libs/babylon.js",
       "libs/jquery-3.3.1.js"
     ]
+  ],
+  "genizy/google-class": [
+    "300ed9885585131efb4e07f26bb835e100e542ff",
+    [
+      "temple-run-2",
+      "temple-run-2/appmanifest.json",
+      "temple-run-2/bundle.js",
+      "temple-run-2/global.css",
+      "temple-run-2/img/og-icon.png"
+    ]
   ]
 }
