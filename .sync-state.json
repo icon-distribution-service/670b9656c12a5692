@@ -1916,5 +1916,11 @@
       "tall-man-run",
       "ytgame.js"
     ]
+  ],
+  "bubbls/youtube-playables@f06fb21ed7f847e7832d767b4cb1d11d961dd461": [
+    "f06fb21ed7f847e7832d767b4cb1d11d961dd461",
+    [
+      "hill-climb-racing-lite"
+    ]
   ]
 }
