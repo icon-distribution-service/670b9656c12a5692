@@ -1269,5 +1269,11 @@
       "rdbal/Build",
       "rdbal/images/background.jpg"
     ]
+  ],
+  "greeniyt/gug": [
+    "20594ffaf574a2bedf15cb694644187369e5e658",
+    [
+      "assets/raebg.png"
+    ]
   ]
 }
