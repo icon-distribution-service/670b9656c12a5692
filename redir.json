@@ -281,7 +281,8 @@
     "shayderrr/idk": "/distribution/7924a21cb2b5a193/",
     "slqntdevss/shiftatmidnightport@9d5cffa1e1b7ca2e35e1fb6154c77eb87c4f0a4a": "/distribution/4e9e399c1dd28bba/",
     "bubbls/youtube-playables@c5eefc5c13316b94c58e63cb5270b99a13c88fea": "/distribution/9ea9d7f44b22f85c/",
-    "web-ports/daddygame": "/distribution/73ada015d0eb499c/"
+    "web-ports/daddygame": "/distribution/73ada015d0eb499c/",
+    "thirstygithub/castlecrashers@ea13505deba6eee1af52532ca4945ab15bf9d00c": "/distribution/2c90aa4cfaaee07f/"
   },
   "repos": {
     "1517363700": {
@@ -424,14 +425,15 @@
       "previous": [
         "b5fc602740a06b99"
       ],
-      "bytes": 723448307,
+      "bytes": 903437033,
       "sources": [
         "genizy/quake3",
         "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3",
         "shayderrr/idk",
         "slqntdevss/shiftatmidnightport@9d5cffa1e1b7ca2e35e1fb6154c77eb87c4f0a4a",
         "bubbls/youtube-playables@c5eefc5c13316b94c58e63cb5270b99a13c88fea",
-        "web-ports/daddygame"
+        "web-ports/daddygame",
+        "thirstygithub/castlecrashers@ea13505deba6eee1af52532ca4945ab15bf9d00c"
       ]
     }
   },
@@ -446,5 +448,5 @@
       "93a178327a1a27a2"
     ]
   },
-  "updated": "2026-12-30T05:06:39Z"
+  "updated": "2026-12-30T05:25:05Z"
 }

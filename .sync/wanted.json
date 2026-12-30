@@ -103,6 +103,11 @@
   "bjm2345/papassushiria": [
     "papassushiria.swf"
   ],
+  "blazerida/fnaf": [
+    "1",
+    "2",
+    "3"
+  ],
   "bobby762535/papas-hot-doggeria": [
     "papashotdoggeria.swf"
   ],
@@ -269,6 +274,9 @@
     "assets",
     "assets/project.json"
   ],
+  "bubblfan/survivor": [
+    ""
+  ],
   "bubblfan/vex": [
     "2/vex2.swf",
     "3-xmas",
@@ -305,9 +313,11 @@
     "fleetway",
     "imposter-bside",
     "rev-mixed",
+    "rewritev22",
     "shucks-v2",
     "smb-game-over",
-    "sunday-rookie"
+    "sunday-rookie",
+    "tabi"
   ],
   "bubbls/fnf-mods@6b6680f79ab8c4e8349a920c2a240c5e7ee689ea": [
     "bside",
@@ -327,6 +337,7 @@
     "arthurs-nightmare",
     "arthurs-nightmare/StreamingAssets",
     "baldi-caseoh",
+    "fpn-FULLY_RECRAFTED-web",
     "jeffrey-epsteins-basics-in-education-and-kidnapping",
     "midnight-shift",
     "minesweeper-plus-2.1",
@@ -407,6 +418,7 @@
     "dimension-incident",
     "drift-hunters",
     "escaperoad2city",
+    "fear-assessment",
     "final earth 2",
     "flight sim",
     "game-inside-game",
@@ -414,6 +426,8 @@
     "get yoked",
     "get yoked/StreamingAssets",
     "gladihoppper",
+    "goblin-goop",
+    "goblin-goop/StreamingAssets",
     "hungry lamu",
     "last-breath-epstein",
     "merge.js",
@@ -424,6 +438,7 @@
     "ragdoll-hit",
     "recoil",
     "rio-rex",
+    "rogue-sergeant",
     "rolling-sky",
     "roof snipe 2",
     "scrap-metal",
@@ -539,7 +554,8 @@
     "Cooking Mama 2 - Dinner with Friends "
   ],
   "bubbls/ugss": [
-    "idkgodzila"
+    "idkgodzila",
+    "people-playground"
   ],
   "bubbls/youtube-playables": [
     "3d-bolt-master",
@@ -599,6 +615,9 @@
   ],
   "bubbls/youtube-playables@149c5018a75690eac83f052bfc6601e31ec0459b": [
     "amaze"
+  ],
+  "bubbls/youtube-playables@1b8d5d149e9498d3ea95aad1037d1411511d41d3": [
+    "magic-tiles-3"
   ],
   "bubbls/youtube-playables@213d19aad1db5acdebe8e07a80ae4998f3146e33": [
     "bridge-race"
@@ -818,11 +837,15 @@
     ""
   ],
   "genizy/cg-rip": [
+    "bit-gun-io",
     "boom-slingers-reboom",
+    "buildnow-gg",
     "cg-fc-24",
     "count-masters-stickman-games",
     "dalgona-candy-honeycomb-cookie",
+    "fortzone-battle-royale",
     "highway-racer",
+    "highway-racer-2",
     "hula-hoop-race",
     "jelly-restaurant",
     "layers-roll",
@@ -832,6 +855,7 @@
     "shovel-3d",
     "sky-riders",
     "space-waves",
+    "steal-brainrot-online",
     "stickman-and-guns",
     "super-star-car",
     "traffic-rider"
@@ -845,6 +869,7 @@
   ],
   "genizy/google-class": [
     "bart-blast",
+    "brawl-3d",
     "temple-run-2",
     "temple-run-2/appmanifest.json",
     "temple-run-2/bundle.js",
@@ -888,7 +913,11 @@
     ""
   ],
   "genizy/web-port": [
+    "baldi-remaster",
+    "bendy",
     "bergentruck",
+    "bloodmoney",
+    "human-expenditure-program",
     "kindergarten/1",
     "kindergarten/2",
     "raft",
@@ -898,13 +927,20 @@
     "the-man-in-the-window",
     "ultrakill",
     "web-fishing",
-    "yandere-simulator"
+    "yandere-simulator",
+    "yume-nikki"
+  ],
+  "genizymath/fnfm": [
+    "henry-stickman",
+    "mario"
   ],
   "giorgirick2-gif/game-webports-onawebsite": [
+    "andys-apple-farm",
     "baldi-remaster",
     "bendy",
     "bergentruck",
     "bloodmoney",
+    "hotline-miami",
     "human-expenditure-program",
     "jelly-drift",
     "karlson",
@@ -929,8 +965,11 @@
     "199",
     "200",
     "255",
+    "256",
     "260",
+    "286",
     "294",
+    "302",
     "306",
     "307",
     "308",
@@ -1070,6 +1109,7 @@
     "kapi",
     "lullaby",
     "miku",
+    "shaggy",
     "soft",
     "tricky"
   ],
@@ -1208,6 +1248,22 @@
     "fivenightsatshrek/TemplateData/style.css",
     "fivenightsatshrek/logo.png"
   ],
+  "shayderrr/port": [
+    "audio-worklet.js",
+    "creep.mp4",
+    "game.unx.part1",
+    "game.unx.part2",
+    "game.unx.part3",
+    "game.unx.part4",
+    "game.unx.part5",
+    "game.unx.part6",
+    "game.unx.part7",
+    "game.unx.part8",
+    "runner.data.part1",
+    "runner.data.part2",
+    "runner.js",
+    "runner.wasm"
+  ],
   "shayderrr/portsv4": [
     ""
   ],
@@ -1219,6 +1275,9 @@
   ],
   "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3": [
     "15819845/Build"
+  ],
+  "slqntdevss/kindergarten3port": [
+    ""
   ],
   "slqntdevss/shiftatmidnightport@9d5cffa1e1b7ca2e35e1fb6154c77eb87c4f0a4a": [
     ""
@@ -1251,6 +1310,7 @@
     "stickslasher/TemplateData/style.css"
   ],
   "stinkalistic/ugs": [
+    "MISC/brotato",
     "MISC/endoparasitic2",
     "MISC/wolfenstein",
     "ROMs/DOS",
@@ -1266,6 +1326,7 @@
   "taskmaster773/google-class": [
     "Pac-Man World ",
     "Pac-Man World 2 ",
+    "a-game-black-hole",
     "bart-blast",
     "brawl-3d",
     "coreball/coreball-1.js",
@@ -1292,6 +1353,9 @@
     "stickman-hook"
   ],
   "therealivyx/j-gon": [
+    ""
+  ],
+  "thirstygithub/castlecrashers@ea13505deba6eee1af52532ca4945ab15bf9d00c": [
     ""
   ],
   "throwaway10340122/papaswingeria": [
@@ -1349,6 +1413,12 @@
   "w3c/gamepad": [
     ""
   ],
+  "wasm-rip/helltaker-web": [
+    "helltakerweb",
+    "helltakerweb/Build",
+    "helltakerweb/TemplateData/favicon.ico",
+    "helltakerweb/TemplateData/style.css"
+  ],
   "waycrosspublicmedia/assets": [
     "sonic2",
     "sonic3"
@@ -1365,6 +1435,7 @@
     "zardy"
   ],
   "waycrosspublicmedia/fnf@00d21c48bb912e5b6b3373ca21c793c135aae5d8": [
+    "hits",
     "yokai"
   ],
   "waycrosspublicmedia/fnfmods": [
@@ -1372,6 +1443,9 @@
   ],
   "waycrosspublicmedia/images@9ef355430f540158e43461a9aba4908bb1a78d8e": [
     "gumballs"
+  ],
+  "waycrosspublicmedia/maths": [
+    "pibby2"
   ],
   "waycrosspublicmedia/maths@19a7910572966b9604b81bf6e9b85cacacc785ab": [
     "garcello"
@@ -1434,15 +1508,27 @@
   "web-ports/doom-3": [
     ""
   ],
+  "web-ports/duck-8": [
+    ""
+  ],
   "web-ports/dumb-ways-to-die": [
     "",
     "data/main.swf"
+  ],
+  "web-ports/fish": [
+    ""
   ],
   "web-ports/flying-gorilla": [
     ""
   ],
   "web-ports/fnac": [
     "1"
+  ],
+  "web-ports/fnae@c9c8b513a27155bf37c4ab3dee74e99b12b895ba": [
+    ""
+  ],
+  "web-ports/gorilla-tag": [
+    ""
   ],
   "web-ports/iron-lung": [
     ""
@@ -1456,6 +1542,13 @@
   "web-ports/lethal-ape": [
     ""
   ],
+  "web-ports/milk-bag-games": [
+    "inside",
+    "inside/renpy.wasm"
+  ],
+  "web-ports/miside": [
+    ""
+  ],
   "web-ports/pet-the-cat": [
     ""
   ],
@@ -1465,6 +1558,9 @@
   "web-ports/pvz": [
     ""
   ],
+  "web-ports/roam0120@22de8d3b5659723c4c6986439ab13349e79320c3": [
+    ""
+  ],
   "web-ports/slendytubbies": [
     "1",
     "2d"
@@ -1472,7 +1568,13 @@
   "web-ports/slime-ranchers@f0c5856ac43cf0cfbab4c58139282fc75f9b1861": [
     ""
   ],
+  "web-ports/soft-and-wet": [
+    ""
+  ],
   "web-ports/spaceflight-simulator": [
+    ""
+  ],
+  "web-ports/srb2": [
     ""
   ],
   "web-ports/talking-hippo": [
