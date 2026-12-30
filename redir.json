@@ -93,7 +93,8 @@
     "waycrosspublicmedia/waycrosspublicmedia.github.io": "/distribution/3bbd65cc3381750c/",
     "bubbls/fnf-mods@6b6680f79ab8c4e8349a920c2a240c5e7ee689ea": "/distribution/bdd587939dd96aff/",
     "bubbls/ugs-assets@5d03e63d760d24f4d1a0d3d7757cfae820b58814": "/distribution/69c70d3981af3a90/",
-    "galaxyking16/d": "/distribution/a9de99db1ff072e1/"
+    "galaxyking16/d": "/distribution/a9de99db1ff072e1/",
+    "bubblfan/fancade": "/distribution/0e80d4183e3711e3/"
   },
   "repos": {},
   "identity": {
@@ -104,5 +105,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:04:24Z"
+  "updated": "2026-12-30T00:04:29Z"
 }
