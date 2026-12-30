@@ -205,7 +205,8 @@
     "clever-portal/endacopia": "/distribution/98668ee1ff1057d7/",
     "insayneboko/fih-port": "/distribution/f3b05d8b4c965f68/",
     "shayderrr/newports@501858e7d2d24dad4467463cdad972db0b19cd37": "/distribution/2c82ef6353d124a6/",
-    "web-ports/flying-gorilla": "/distribution/01bd042151687602/"
+    "web-ports/flying-gorilla": "/distribution/01bd042151687602/",
+    "bubbls/fnf-mods@72c8d4c250ac08d604f1c928274e52373d998fad": "/distribution/02c98d9b98e4c808/"
   },
   "repos": {
     "1517363700": {
@@ -213,7 +214,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 1106798308,
+      "bytes": 1161624984,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -268,7 +269,8 @@
         "web-ports/yomi-hustle",
         "insayneboko/fih-port",
         "shayderrr/newports@501858e7d2d24dad4467463cdad972db0b19cd37",
-        "web-ports/flying-gorilla"
+        "web-ports/flying-gorilla",
+        "bubbls/fnf-mods@72c8d4c250ac08d604f1c928274e52373d998fad"
       ]
     }
   },
@@ -281,5 +283,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:43:43Z"
+  "updated": "2026-12-30T00:43:55Z"
 }
