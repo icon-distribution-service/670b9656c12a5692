@@ -742,5 +742,12 @@
     [
       "games/daily-dadish"
     ]
+  ],
+  "greeniyt/man": [
+    "6bd1ed41d06061c1fbe0fa04d181e2241264de0e",
+    [
+      "3main.min.js",
+      "html5.gamedistribution.com/rvvASMiM/3d11dfed72a04e00ae9a43ab3fd49bd6"
+    ]
   ]
 }

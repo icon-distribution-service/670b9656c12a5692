@@ -74,7 +74,8 @@
     "greengru2/code-editor": "/distribution/00b7f07e27158877/",
     "bubbls/youtube-playables@7c0b0f0a4803764b608f96649e0970d56c2b860a": "/distribution/3e2e200e165356df/",
     "bubbls/ugs-assets@df3f505bea1fcfbe3f7e0e64c384e9ec15b47ee1": "/distribution/b65f8df819bfd28f/",
-    "fork-so-the-site-i-take-wont-be-deleted/bulbasaurchat.github.io@de2858a9fa7b7176cee2788842d4278686969811": "/distribution/e49c9d641561f27b/"
+    "fork-so-the-site-i-take-wont-be-deleted/bulbasaurchat.github.io@de2858a9fa7b7176cee2788842d4278686969811": "/distribution/e49c9d641561f27b/",
+    "greeniyt/man": "/distribution/be9ab0d988377b1b/"
   },
   "repos": {},
   "identity": {
@@ -85,5 +86,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:02:25Z"
+  "updated": "2026-12-30T00:02:29Z"
 }
