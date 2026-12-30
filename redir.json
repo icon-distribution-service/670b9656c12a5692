@@ -233,7 +233,8 @@
     "ashortername/awfulgarbagebadngonmod": "/distribution/22f9448c979d0d3a/",
     "bubbls/youtube-playables@2f0773ff3b65b7b35d6d1918dd99b9cb41ab1ad6": "/distribution/47351a32260eb991/",
     "genizy/mcpeweb": "/distribution/e22c536c58031cb2/",
-    "genizy/cg-rip": "/distribution/11b4f1ab90d85c32/"
+    "genizy/cg-rip": "/distribution/11b4f1ab90d85c32/",
+    "u-cvlassrom-y/google": "/distribution/a6985303bc94e77c/"
   },
   "repos": {
     "1517363700": {
@@ -241,7 +242,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 2222535287,
+      "bytes": 2222886154,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -324,7 +325,8 @@
         "ashortername/awfulgarbagebadngonmod",
         "bubbls/youtube-playables@2f0773ff3b65b7b35d6d1918dd99b9cb41ab1ad6",
         "genizy/mcpeweb",
-        "genizy/cg-rip"
+        "genizy/cg-rip",
+        "u-cvlassrom-y/google"
       ]
     }
   },
@@ -337,5 +339,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:47:15Z"
+  "updated": "2026-12-30T00:47:44Z"
 }

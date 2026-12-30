@@ -1897,5 +1897,11 @@
       "man-runner-2048",
       "shovel-3d"
     ]
+  ],
+  "u-cvlassrom-y/google": [
+    "9fea16ba3e8ad27292fa3acd86d51a7057dcca73",
+    [
+      "ruffle.js"
+    ]
   ]
 }
