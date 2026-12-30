@@ -1718,5 +1718,15 @@
       "jquery.gritter.css",
       "sw.js"
     ]
+  ],
+  "genizy/ovo-3-dimension@57de4414a327e659268fab5803a5744d818b1fe9": [
+    "57de4414a327e659268fab5803a5744d818b1fe9",
+    [
+      "Tween.js",
+      "howler.js",
+      "html2canvas.min.js",
+      "jquery-3.4.1.min.js",
+      "jquery.gritter.js"
+    ]
   ]
 }
