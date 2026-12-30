@@ -54,6 +54,48 @@
    "a0d9733b8c69756e7b5b505abd66ce421b3f13c3",
    "1517458011"
   ],
+  "distribution/085b0769e7910c8b/a-game-black-hole/index.pck.part1": [
+   2,
+   20866662,
+   "09fe7875be707dd216633d0bb3006323abf42c1d",
+   "1517609894"
+  ],
+  "distribution/085b0769e7910c8b/a-game-black-hole/index.pck.part2": [
+   2,
+   20866662,
+   "be27c67e55e977591f7f2797603781fa9604f0d1",
+   "1517609894"
+  ],
+  "distribution/085b0769e7910c8b/a-game-black-hole/index.pck.part3": [
+   2,
+   20866662,
+   "c42a0d07befc8e0e68dc0abad573e5a0b9c7c78e",
+   "1517609894"
+  ],
+  "distribution/085b0769e7910c8b/a-game-black-hole/index.pck.part4": [
+   2,
+   20866662,
+   "1d7414d432e4ccb3685590cd515cd40dffc990d4",
+   "1517609894"
+  ],
+  "distribution/085b0769e7910c8b/a-game-black-hole/index.pck.part5": [
+   2,
+   20866662,
+   "c5cc2bff6417e01c2df47ce664991a567079e09a",
+   "1517609894"
+  ],
+  "distribution/085b0769e7910c8b/a-game-black-hole/index.pck.part6": [
+   2,
+   20866662,
+   "8fa0f6ce37a8dca820ccc3464a16204daa42ba35",
+   "1517609894"
+  ],
+  "distribution/085b0769e7910c8b/a-game-black-hole/index.wasm.part1": [
+   2,
+   20866662,
+   "0e0d95478b1269be554e35f5bbfe737e3d959a51",
+   "1517609894"
+  ],
   "distribution/085b0769e7910c8b/bart-blast/index.pck.part1": [
    2,
    20866662,
@@ -71,6 +113,24 @@
    20866662,
    "aaa8c77b29352e5fdad310e6be1bf8b2f8a13f9e",
    "1517458011"
+  ],
+  "distribution/085b0769e7910c8b/brawl-3d/Build/brawl.data.part1": [
+   2,
+   20866662,
+   "1bfd07809add0d0905ca82141da7c2f4e4ce1ff3",
+   "1517609894"
+  ],
+  "distribution/085b0769e7910c8b/brawl-3d/Build/brawl.wasm.part1": [
+   2,
+   20866662,
+   "e9dafc283e9fe823efc8e57395585748005a6c98",
+   "1517609894"
+  ],
+  "distribution/085b0769e7910c8b/brawl-3d/Build/brawl.wasm.part2": [
+   2,
+   20866662,
+   "cdbd166a2cbfa6815e7e8cc362a9c59780e130a4",
+   "1517609894"
   ],
   "distribution/11b4f1ab90d85c32/boom-slingers-reboom/Build/2cbda98ae67d1b28f920398806093415.wasm.part1": [
    2,
@@ -1859,7 +1919,7 @@
    ]
   },
   "1517609894": {
-   "bytes": 1900826317,
+   "bytes": 2109492937,
    "name": "3b81fe1a5329118d",
    "previous": [
     "f43a87f8b37b691b"
