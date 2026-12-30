@@ -96,5 +96,6 @@
   "games/daily-dadish/favicon.png": "3210da26877cb28910ea90c348a87bd027a29761",
   "games/daily-dadish/index.html": "674d6658d5b9463237949961a81d0825c24bf0cd",
   "games/daily-dadish/lib/default.pak": "5758ed6280bbb5392b6eb55e211cacf8e5023b3b",
-  "games/daily-dadish/pk-sdk.js": "31c91073cff575e883684403a3248e4d84327fa2"
+  "games/daily-dadish/pk-sdk.js": "31c91073cff575e883684403a3248e4d84327fa2",
+  "games/parking-fury-3d-main/parking-fury-3d-main/patch/sdkv3/master-loader.js": "fb31ad44b7ac3b599c6931036c8fe651bb4ee28e"
 }
