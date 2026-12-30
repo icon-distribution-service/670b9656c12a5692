@@ -896,5 +896,11 @@
     [
       ""
     ]
+  ],
+  "mrdoob/stats.js": [
+    "71e88f65280fd5c6e91d1f84f0f633d372ed7eae",
+    [
+      "build/stats.min.js"
+    ]
   ]
 }

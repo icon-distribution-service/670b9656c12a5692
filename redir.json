@@ -96,7 +96,8 @@
     "galaxyking16/d": "/distribution/a9de99db1ff072e1/",
     "bubblfan/fancade": "/distribution/0e80d4183e3711e3/",
     "bubblfan/google-doodles@40ec0a87ee9f32365afcf40edc257ae8afacde26": "/distribution/30639dee61c55407/",
-    "bubbls/gunspin": "/distribution/e3c3e417f2da8274/"
+    "bubbls/gunspin": "/distribution/e3c3e417f2da8274/",
+    "mrdoob/stats.js": "/distribution/9596c494d05a1dbd/"
   },
   "repos": {},
   "identity": {
@@ -107,5 +108,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:04:34Z"
+  "updated": "2026-12-30T00:04:38Z"
 }
