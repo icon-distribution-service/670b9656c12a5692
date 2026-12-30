@@ -30,6 +30,66 @@
    "8f90c3865e9dec6e3ddb410f7a7e8353d71eb17c",
    "1517458011"
   ],
+  "distribution/0592cf5f19cada82/1/resources.zip.part1": [
+   2,
+   20893373,
+   "202e2e8c9053c051de828cd222559af38bce970f",
+   "1517609894"
+  ],
+  "distribution/0592cf5f19cada82/1/resources.zip.part2": [
+   2,
+   20893373,
+   "671ec68e382b009449bdb5c830aff34f0cfcfd4a",
+   "1517609894"
+  ],
+  "distribution/0592cf5f19cada82/1/resources.zip.part3": [
+   2,
+   20893373,
+   "56ca5065e2ca5c87b935c9296aa56c4af4453d59",
+   "1517609894"
+  ],
+  "distribution/0592cf5f19cada82/1/resources.zip.part4": [
+   2,
+   20893373,
+   "e06afef6fe3e48e510df8d3265d77f7d8713c4fa",
+   "1517609894"
+  ],
+  "distribution/0592cf5f19cada82/1/resources.zip.part5": [
+   2,
+   20893373,
+   "fa8abd5687da4d160179ad3d2a914ceb5c44f8ec",
+   "1517609894"
+  ],
+  "distribution/0592cf5f19cada82/1/resources.zip.part6": [
+   2,
+   20893373,
+   "e93e00a60ccb50aca03afced86b58dda1bee9260",
+   "1517609894"
+  ],
+  "distribution/0592cf5f19cada82/1/resources.zip.part7": [
+   2,
+   20893373,
+   "0266f0a89b1586f704808830463e2f9f69853b50",
+   "1517609894"
+  ],
+  "distribution/0592cf5f19cada82/1/resources.zip.part8": [
+   2,
+   20893371,
+   "008210c4db59ad7bd98fc21e13a8dc95831b2e7b",
+   "1517609894"
+  ],
+  "distribution/0592cf5f19cada82/2/resources.zip.part1": [
+   2,
+   20195613,
+   "46783685fe6a61d81798dd1c3bf30dae0d72ebf3",
+   "1517609894"
+  ],
+  "distribution/0592cf5f19cada82/2/resources.zip.part2": [
+   2,
+   20195613,
+   "cb9c74a8b13c1e6466bb9decb5646ad9572876cc",
+   "1517609894"
+  ],
   "distribution/0596e2e09bd22d35/games/default/RPG_RT.exe": [
    2,
    25319936,
@@ -1979,7 +2039,7 @@
    ]
   },
   "1517609894": {
-   "bytes": 2529680973,
+   "bytes": 3076660278,
    "name": "3b81fe1a5329118d",
    "previous": [
     "f43a87f8b37b691b"
