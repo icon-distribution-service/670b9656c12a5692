@@ -7,6 +7,7 @@ once its target really exists here, so a failed source keeps working upstream.
 import json, os, re, secrets, shutil, subprocess, tempfile, time
 from urllib.parse import unquote
 import urllib.request, urllib.error
+from clean import clean_files
 
 OWNER, REPO = 'icon-distribution-service', 'ca732eb8895f5e3a'
 GIT_BASE = os.environ.get('GIT_BASE', 'https://github.com')
@@ -406,6 +407,12 @@ def reset(redir):
         shutil.rmtree(folder, ignore_errors=True)
     return {'name': REPO, 'previous': redir['identity']['previous_repos'], 'sources': keys}
 
+def strip_ads(dirs):
+    """Runs every time, so pages copied from upstream never keep their ads."""
+    for root in dirs:
+        print('stripped ads from', clean_files(text_files(root)), 'pages')
+        commit('Strip ads and trackers', root)
+
 def write_converted(redir):
     """converted.json: games ready to play, i.e. their page has no third-party source left."""
     folder, ready = redir.get('html', '/html/').strip('/'), []
@@ -524,6 +531,7 @@ def main(org=None, opener=clone):
             if d != '.': commit(f'Sync {key}', d)        # content first, then the index
         save('redir.json', redir); save('.sync-state.json', state)
         if used: commit(f'Sync {key}')
+    strip_ads(dirs)
     rewrite(ok, {k: want[k] for k in ok if k in state}, dirs)
     write_converted(redir)
     commit('Update index')
