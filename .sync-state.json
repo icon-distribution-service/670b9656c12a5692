@@ -1413,5 +1413,11 @@
       "projects/superhot/webgl.jsgz",
       "projects/superhot/webgl.memgz"
     ]
+  ],
+  "bubbls/youtube-playables@d81a7682885569a11f3258c4d1ca63d57328f7a4": [
+    "d81a7682885569a11f3258c4d1ca63d57328f7a4",
+    [
+      "supreme-duelist"
+    ]
   ]
 }

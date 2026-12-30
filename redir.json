@@ -169,13 +169,14 @@
     "taskmaster773/google-class@cd06df26d3c4d9f73c8151fc13f7b2dc27f3adda": "/distribution/e43d97716f515bed/",
     "faralong/all": "/distribution/1130c0f958493c3a/",
     "arkshocer/sm64": "/distribution/346c640d692d1eed/",
-    "3kh0/3kh0-lite@d5cf6bb79a6427ada99e7f2e31425325f454565d": "/distribution/2ef4ce8fa4a30473/"
+    "3kh0/3kh0-lite@d5cf6bb79a6427ada99e7f2e31425325f454565d": "/distribution/2ef4ce8fa4a30473/",
+    "bubbls/youtube-playables@d81a7682885569a11f3258c4d1ca63d57328f7a4": "/distribution/576dad671914124d/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 476282312,
+      "bytes": 509247520,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -208,7 +209,8 @@
         "taskmaster773/google-class@cd06df26d3c4d9f73c8151fc13f7b2dc27f3adda",
         "faralong/all",
         "arkshocer/sm64",
-        "3kh0/3kh0-lite@d5cf6bb79a6427ada99e7f2e31425325f454565d"
+        "3kh0/3kh0-lite@d5cf6bb79a6427ada99e7f2e31425325f454565d",
+        "bubbls/youtube-playables@d81a7682885569a11f3258c4d1ca63d57328f7a4"
       ]
     }
   },
@@ -220,5 +222,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:10:13Z"
+  "updated": "2026-12-30T00:10:21Z"
 }
