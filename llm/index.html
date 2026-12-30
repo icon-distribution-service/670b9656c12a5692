@@ -1,0 +1,46 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline AI</title>
+<style>
+body{margin:0 auto;max-width:700px;height:100vh;display:flex;flex-direction:column;background:#111;color:#eee;font:15px/1.5 system-ui}
+#log{flex:1;overflow:auto;padding:12px;white-space:pre-wrap}
+#status{padding:4px 12px;color:#999}
+form{display:flex;gap:8px;padding:12px}
+input{flex:1;padding:10px;background:#1c1c1c;color:#eee;border:1px solid #333}
+button{padding:10px 16px}
+</style>
+<div id="status">Starting</div>
+<div id="log"></div>
+<form><input id="text" autocomplete="off" placeholder="Ask something"><button id="send" disabled>Send</button></form>
+<script type="module">
+import { createLLM } from './sg-llm.js';
+const $ = id => document.getElementById(id);
+const history = [];
+try {
+  const llm = await createLLM({
+    onStatus: s => { $('status').textContent = s.stage === 'ready' ? s.model : `${s.stage} ${Math.round(s.progress * 100)}%`; }
+  });
+  $('send').disabled = false;
+  document.querySelector('form').onsubmit = async event => {
+    event.preventDefault();
+    const content = $('text').value.trim();
+    if (!content || $('send').disabled) return;
+    $('text').value = '';
+    $('send').disabled = true;
+    history.push({ role: 'user', content });
+    const out = document.createElement('div');
+    $('log').append(`> ${content}\n`, out);
+    try {
+      const reply = await llm.chat(history.slice(-8), { onToken: (_, text) => { out.textContent = text; $('log').scrollTop = 1e9; } });
+      history.push({ role: 'assistant', content: reply });
+    } catch (error) {
+      history.pop();
+      out.textContent = error.message;
+    }
+    $('send').disabled = false;
+  };
+} catch (error) {
+  $('status').textContent = error.message;
+}
+</script>
