@@ -79,7 +79,8 @@
     "bubbls/ugs-assets@359c6694a88f2c5eddbb9257f3e1d49c668ce749": "/distribution/c7bcb44e8ab764cf/",
     "web-ports/doom-3": "/distribution/86922edc43f3501a/",
     "taskmaster773/google-class@27c6b09079ae1e75e5fe401aa75276c7a72005fc": "/distribution/fc0fddf744823f72/",
-    "howstheaqua/flashgames": "/distribution/67f6db212efc29c9/"
+    "howstheaqua/flashgames": "/distribution/67f6db212efc29c9/",
+    "binbashbanana/gstore": "/distribution/519fb57916bdcde8/"
   },
   "repos": {},
   "identity": {
@@ -90,5 +91,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:02:41Z"
+  "updated": "2026-12-30T00:02:46Z"
 }
