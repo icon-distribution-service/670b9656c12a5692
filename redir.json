@@ -243,7 +243,8 @@
     "genizy/web-port": "/distribution/1616add25d511d92/",
     "gn-math/assets@f10a05af96d9a4b0f1852310e50866825c083210": "/distribution/0ce6eaf4a39298e0/",
     "genizy/google-class@b3e0221c01a58ce03542b4b5733ac79dad7df73c": "/distribution/6359c886b5b7308f/",
-    "web-ports/iron-lung": "/distribution/ac12d5c4f81e6ec8/"
+    "web-ports/iron-lung": "/distribution/ac12d5c4f81e6ec8/",
+    "genizy/google-doodles@75c832980d460ea89077a28d8f7e90cde10a2f8a": "/distribution/34b383856c06fb46/"
   },
   "repos": {
     "1517363700": {
@@ -251,7 +252,7 @@
       "previous": [
         "4e651bab12530271"
       ],
-      "bytes": 2434288341,
+      "bytes": 2438526127,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -344,7 +345,8 @@
         "genizy/web-port",
         "gn-math/assets@f10a05af96d9a4b0f1852310e50866825c083210",
         "genizy/google-class@b3e0221c01a58ce03542b4b5733ac79dad7df73c",
-        "web-ports/iron-lung"
+        "web-ports/iron-lung",
+        "genizy/google-doodles@75c832980d460ea89077a28d8f7e90cde10a2f8a"
       ]
     }
   },
@@ -357,5 +359,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:48:31Z"
+  "updated": "2026-12-30T00:48:40Z"
 }
