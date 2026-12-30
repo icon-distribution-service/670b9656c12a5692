@@ -1903,5 +1903,11 @@
     [
       "ruffle.js"
     ]
+  ],
+  "martinmmcyt/osu": [
+    "65e500d1cb100306acbfeffb310c84294da933c4",
+    [
+      ""
+    ]
   ]
 }
