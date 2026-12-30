@@ -70,6 +70,11 @@
     "file": "html/16-fix2.html"
   },
   {
+    "id": 17,
+    "name": "Magic Tiles 3",
+    "file": "html/17-fix2.html"
+  },
+  {
     "id": 18,
     "name": "Stacky Dash",
     "file": "html/18-fix2.html"
@@ -163,6 +168,21 @@
     "id": 37,
     "name": "Gobble",
     "file": "html/37-fix3.html"
+  },
+  {
+    "id": 38,
+    "name": "Five Nights at Freddy's",
+    "file": "html/38-fix2.html"
+  },
+  {
+    "id": 39,
+    "name": "Five Nights at Freddy's 2",
+    "file": "html/39-fix2.html"
+  },
+  {
+    "id": 40,
+    "name": "Five Nights at Freddy's 3",
+    "file": "html/40-fix2.html"
   },
   {
     "id": 42,
@@ -735,6 +755,11 @@
     "file": "html/215-fix2.html"
   },
   {
+    "id": 217,
+    "name": "Hotline Miami",
+    "file": "html/217-fix2.html"
+  },
+  {
     "id": 219,
     "name": "Papa's Burgeria",
     "file": "html/219-fix2.html"
@@ -1240,6 +1265,11 @@
     "file": "html/357-fix.html"
   },
   {
+    "id": 358,
+    "name": "Dadish 3D",
+    "file": "html/358-fix.html"
+  },
+  {
     "id": 359,
     "name": "Daily Dadish",
     "file": "html/359-fix.html"
@@ -1258,6 +1288,11 @@
     "id": 362,
     "name": "Idle Breakout",
     "file": "html/362-fix.html"
+  },
+  {
+    "id": 363,
+    "name": "Idle Lumber Inc",
+    "file": "html/363-fix.html"
   },
   {
     "id": 364,
@@ -1313,6 +1348,11 @@
     "id": 374,
     "name": "Stickman Golf",
     "file": "html/374-fix2.html"
+  },
+  {
+    "id": 376,
+    "name": "Build a Big Army",
+    "file": "html/376-fix.html"
   },
   {
     "id": 377,
@@ -1435,6 +1475,11 @@
     "file": "html/400-fix3.html"
   },
   {
+    "id": 401,
+    "name": "Monster Box 3D",
+    "file": "html/401-fix.html"
+  },
+  {
     "id": 402,
     "name": "Office Fight",
     "file": "html/402-fix2.html"
@@ -1443,6 +1488,16 @@
     "id": 403,
     "name": "Robot Invasion",
     "file": "html/403-fix.html"
+  },
+  {
+    "id": 404,
+    "name": "Seat Jam 3D",
+    "file": "html/404-fix.html"
+  },
+  {
+    "id": 405,
+    "name": "Shooting Master",
+    "file": "html/405-fix.html"
   },
   {
     "id": 409,
@@ -1465,9 +1520,19 @@
     "file": "html/413-fix.html"
   },
   {
+    "id": 414,
+    "name": "Twerk Race 3D",
+    "file": "html/414-fix.html"
+  },
+  {
     "id": 415,
     "name": "Twisted Rope 3D",
     "file": "html/415-fix.html"
+  },
+  {
+    "id": 417,
+    "name": "War Regions",
+    "file": "html/417-fix.html"
   },
   {
     "id": 418,
@@ -1475,9 +1540,19 @@
     "file": "html/418-fix.html"
   },
   {
+    "id": 420,
+    "name": "Weapon Scale",
+    "file": "html/420-fix.html"
+  },
+  {
     "id": 423,
     "name": "WebFishing",
     "file": "html/423-fix2.html"
+  },
+  {
+    "id": 426,
+    "name": "Andy's Apple Farm",
+    "file": "html/426-fix2.html"
   },
   {
     "id": 429,
@@ -1725,6 +1800,11 @@
     "file": "html/500-fix.html"
   },
   {
+    "id": 501,
+    "name": "Kindergarten 3",
+    "file": "html/501-fix.html"
+  },
+  {
     "id": 502,
     "name": "Stick With It",
     "file": "html/502-fix2.html"
@@ -1860,6 +1940,11 @@
     "file": "html/540-fix.html"
   },
   {
+    "id": 541,
+    "name": "Friday Night Funkin': Pibby: Apocalypse",
+    "file": "html/541-fix.html"
+  },
+  {
     "id": 542,
     "name": "Karlson",
     "file": "html/542-fix2.html"
@@ -1938,6 +2023,11 @@
     "id": 558,
     "name": "Friday Night Funkin Vs. Cyber Sensation",
     "file": "html/558-fix.html"
+  },
+  {
+    "id": 559,
+    "name": "Friday Night Funkin vs Shaggy",
+    "file": "html/559-fix.html"
   },
   {
     "id": 561,
@@ -2235,6 +2325,11 @@
     "file": "html/645-fix2.html"
   },
   {
+    "id": 650,
+    "name": "Milk Inside a Bag of Milk Inside a Bag of Milk",
+    "file": "html/650-fix2.html"
+  },
+  {
     "id": 658,
     "name": "Midnight Shift",
     "file": "html/658-fix.html"
@@ -2275,6 +2370,11 @@
     "file": "html/666-fix2.html"
   },
   {
+    "id": 668,
+    "name": "Gorilla Tag",
+    "file": "html/668-fix3.html"
+  },
+  {
     "id": 669,
     "name": "Terraria",
     "file": "html/669-fix.html"
@@ -2298,6 +2398,16 @@
     "id": 690,
     "name": "Friday Night Funkin': AKAGE",
     "file": "html/690-fix.html"
+  },
+  {
+    "id": 692,
+    "name": "Kirby ~ Soft & Wet",
+    "file": "html/692-fix.html"
+  },
+  {
+    "id": 695,
+    "name": "Duck Life 8",
+    "file": "html/695-fix.html"
   },
   {
     "id": 697,
@@ -2335,6 +2445,16 @@
     "file": "html/707-fix2.html"
   },
   {
+    "id": 709,
+    "name": "Survivor.io",
+    "file": "html/709-fix2.html"
+  },
+  {
+    "id": 710,
+    "name": "Five Nights at Epstein's",
+    "file": "html/710-fix2.html"
+  },
+  {
     "id": 711,
     "name": "Antonblast",
     "file": "html/711-fix.html"
@@ -2360,6 +2480,11 @@
     "file": "html/718-fix.html"
   },
   {
+    "id": 719,
+    "name": "A Game About Feeding A Black Hole",
+    "file": "html/719-fix2.html"
+  },
+  {
     "id": 720,
     "name": "Roulette Hero",
     "file": "html/720-fix.html"
@@ -2373,6 +2498,11 @@
     "id": 722,
     "name": "Fused 240",
     "file": "html/722-fix2.html"
+  },
+  {
+    "id": 723,
+    "name": "Brotato",
+    "file": "html/723-fix.html"
   },
   {
     "id": 724,
@@ -2470,6 +2600,11 @@
     "file": "html/758-fix2.html"
   },
   {
+    "id": 761,
+    "name": "FISH",
+    "file": "html/761-fix.html"
+  },
+  {
     "id": 762,
     "name": "Cheese Rolling",
     "file": "html/762-fix.html"
@@ -2498,6 +2633,11 @@
     "id": 768,
     "name": "Stickman Kombat 2D",
     "file": "html/768-fix2.html"
+  },
+  {
+    "id": 770,
+    "name": "Sonic Robo Blast 2",
+    "file": "html/770-fix2.html"
   },
   {
     "id": 773,
@@ -2543,6 +2683,11 @@
     "id": 787,
     "name": "BeatBlock",
     "file": "html/787-fix.html"
+  },
+  {
+    "id": 790,
+    "name": "Helltaker",
+    "file": "html/790-fix.html"
   },
   {
     "id": 791,
@@ -2598,6 +2743,11 @@
     "id": 808,
     "name": "Spaceflight Simulator",
     "file": "html/808-fix.html"
+  },
+  {
+    "id": 814,
+    "name": "MiSide",
+    "file": "html/814.html"
   },
   {
     "id": 816,
@@ -2710,6 +2860,16 @@
     "file": "html/860.html"
   },
   {
+    "id": 861,
+    "name": "Friday Night Funkin': VS. Mario Ultra Rebooted",
+    "file": "html/861.html"
+  },
+  {
+    "id": 862,
+    "name": "Friday Night Funkin': VS. Henry Stickmin V4",
+    "file": "html/862.html"
+  },
+  {
     "id": 863,
     "name": "Friday Night Funkin': VS. Super Mario Bros. Funk Mix DX",
     "file": "html/863.html"
@@ -2725,9 +2885,19 @@
     "file": "html/874.html"
   },
   {
+    "id": 875,
+    "name": "ROAM0120.EXE",
+    "file": "html/875-f3.html"
+  },
+  {
     "id": 877,
     "name": "Pet The Cat",
     "file": "html/877.html"
+  },
+  {
+    "id": 880,
+    "name": "Castle Crashers",
+    "file": "html/880.html"
   },
   {
     "id": 883,
