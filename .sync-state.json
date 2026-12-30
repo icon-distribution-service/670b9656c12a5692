@@ -1909,5 +1909,12 @@
     [
       ""
     ]
+  ],
+  "bubbls/youtube-playables@776a2302939dee50e05256157f08cf86f7c79720": [
+    "776a2302939dee50e05256157f08cf86f7c79720",
+    [
+      "tall-man-run",
+      "ytgame.js"
+    ]
   ]
 }
