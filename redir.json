@@ -270,7 +270,8 @@
     "classroomusers/notlook": "/distribution/74878431ba3b1c8b/",
     "bubbls/cheesechomp@7adf6b379977b88fe2becd36070c546d462f1eec": "/distribution/26d7f4540321742e/",
     "paracks342/endroll": "/distribution/bb7bd23b027c90f4/",
-    "web-ports/fnac": "/distribution/f91f5f1d319614cd/"
+    "web-ports/fnac": "/distribution/f91f5f1d319614cd/",
+    "bubbls/youtube-playables@96562534604b2517a192e4fa3638b246adde7bc9": "/distribution/87ae7d3c4f28f027/"
   },
   "repos": {
     "1517363700": {
@@ -279,7 +280,7 @@
         "4e651bab12530271",
         "1e4f466f5e3265eb"
       ],
-      "bytes": 4892113778,
+      "bytes": 4913929954,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -399,7 +400,8 @@
         "classroomusers/notlook",
         "bubbls/cheesechomp@7adf6b379977b88fe2becd36070c546d462f1eec",
         "paracks342/endroll",
-        "web-ports/fnac"
+        "web-ports/fnac",
+        "bubbls/youtube-playables@96562534604b2517a192e4fa3638b246adde7bc9"
       ]
     }
   },
@@ -413,5 +415,5 @@
       "670b9656c12a5692"
     ]
   },
-  "updated": "2026-12-30T04:48:01Z"
+  "updated": "2026-12-30T04:48:22Z"
 }
