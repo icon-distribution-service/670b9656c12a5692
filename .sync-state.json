@@ -616,7 +616,8 @@
   "synic-dx/blackjack": [
     "9f0622d55fd117c3f013cc7f2b0568e41723768a",
     [
-      ""
+      "",
+      "blackJack.html"
     ]
   ],
   "bubblfan/bl": [
@@ -1040,6 +1041,7 @@
   "genizy/assets": [
     "4e2ced5ad916836e4d6bc31dab3b9c660b51d678",
     [
+      "blockpost",
       "madalin-stunt-cars-2",
       "madalin-stunt-cars-3",
       "papery-planes",
