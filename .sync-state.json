@@ -1329,5 +1329,13 @@
       "TemplateData/UnityProgress.js",
       "TemplateData/style.css"
     ]
+  ],
+  "ugbontop/ugs-soniccd": [
+    "7e9986cf80bee594e550fbf4c39a69b9b18d3154",
+    [
+      "image_2026-02-28_164525280.png",
+      "image_2026-02-28_165116299.png",
+      "js1/index.js"
+    ]
   ]
 }
