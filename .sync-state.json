@@ -1379,5 +1379,11 @@
       "stickslasher/TemplateData/favicon.ico",
       "stickslasher/TemplateData/style.css"
     ]
+  ],
+  "wnasmile/lamar@4e2ced5ad916836e4d6bc31dab3b9c660b51d678": [
+    "4e2ced5ad916836e4d6bc31dab3b9c660b51d678",
+    [
+      "stickman-golf"
+    ]
   ]
 }
