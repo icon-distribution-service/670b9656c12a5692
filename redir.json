@@ -188,7 +188,8 @@
     "bubblfan/vex@1340a1189f16869133a4a42f11554b5d0ccc064b": "/distribution/59814bab8138c36a/",
     "pegege-classroom/swwq": "/distribution/5ed38e23dd7b3da7/",
     "playlettee/wbwwb": "/distribution/fdd3fff0398cff15/",
-    "web-ports/yomi-hustle": "/distribution/1a77b058db030630/"
+    "web-ports/yomi-hustle": "/distribution/1a77b058db030630/",
+    "web-ports/20-minutes": "/distribution/733e2804209d76e1/"
   },
   "repos": {
     "1517363700": {
@@ -261,5 +262,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:12:12Z"
+  "updated": "2026-12-30T00:38:37Z"
 }

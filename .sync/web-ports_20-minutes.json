@@ -1,0 +1,19 @@
+{
+  "Build/20minutes.data.part1": "cb1394b575de2f5d9db1aa0250a9884c81d82370",
+  "Build/20minutes.data.part2": "945414566f6e03f7508f7002687f0a38dfbd6af8",
+  "Build/20minutes.framework.js": "e1963b1d8af0ae7295b9f197789eaef276488700",
+  "Build/20minutes.loader.js": "6f0b1851eb24a20de821d99dfbed21b14f6d2bee",
+  "Build/20minutes.wasm.part1": "fdb04cb931b50fb19202408f944c917f6b021784",
+  "Build/20minutes.wasm.part2": "e506059ef460fff28426a48170ad94fdd9902e52",
+  "TemplateData/favicon.ico": "dd6bf7e9cec4d87389fad00e34cd385321d748e1",
+  "TemplateData/fullscreen-button.png": "e7b6496fc9c99bf761524e2b962b6de8bfca90d7",
+  "TemplateData/progress-bar-empty-dark.png": "d01612f729991d6b606e9148c70014b2d5aa5a00",
+  "TemplateData/progress-bar-empty-light.png": "593a32907e093f9d802865cfbb1ea46a2946bc56",
+  "TemplateData/progress-bar-full-dark.png": "c432c8666d955307ec7c690ef3624e50093513fe",
+  "TemplateData/progress-bar-full-light.png": "e683131ab7c4fb84dd3c70b8b0869adf11da0536",
+  "TemplateData/style.css": "c757957a55072fdc8a2255cc022445cef02e262b",
+  "TemplateData/unity-logo-dark.png": "597665d0c1f04e3e41222718d05827e17253cd11",
+  "TemplateData/unity-logo-light.png": "ad281ab10e41d656484ea07a27b55c09b9ce233c",
+  "TemplateData/webgl-logo.png": "ed9efa2b6bd775d622c525704cbcd7a670ff542b",
+  "index.html": "a774a53fd5278d92cc270ab6c94f87b891f776c5"
+}
