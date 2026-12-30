@@ -2027,5 +2027,11 @@
       "assets",
       "assets/project.json"
     ]
+  ],
+  "bubbls/ugs-assets@b8b1d16cab9dacd3362af133b63e9c782de5cd1d": [
+    "b8b1d16cab9dacd3362af133b63e9c782de5cd1d",
+    [
+      "station saturn"
+    ]
   ]
 }
