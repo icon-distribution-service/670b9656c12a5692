@@ -158,5 +158,19 @@
   "temple-run-2/img/icons/icon-96x96.png": "7f65e5caf35d53c26885a25387b272564a76616a",
   "temple-run-2/img/og-icon.png": "44fae5c9d9f0d64e35cc3f893c2e1fe8fcba8a4b",
   "temple-run-2/img/temple-run-2-256.png": "05ea5fbe31234cb42658a0dc5c56bbe22424c118",
-  "temple-run-2/index.html": "a085c174a285e1f3a3d1c7fbd5be1bdf32925204"
+  "temple-run-2/index.html": "a085c174a285e1f3a3d1c7fbd5be1bdf32925204",
+  "bart-blast/index.apple-touch-icon.png": "4299b3e3990f00b1eb02396f2e585f6c6b973cb6",
+  "bart-blast/index.audio.position.worklet.js": "4e512c1e3c99c63cc69b0345b7bb250679e0d313",
+  "bart-blast/index.audio.worklet.js": "3b94cab85cb937fa27056d17648cdbb73e44bdbd",
+  "bart-blast/index.html": "748aa1c4827c4e7921067e2aaf6fb66cad8165ea",
+  "bart-blast/index.icon.png": "51cbc06440f7693866460121b2326149cc1c2d09",
+  "bart-blast/index.js": "38130ab1502c1d011c5b8e672a4530b5f768ef55",
+  "bart-blast/index.manifest.json": "024720e1f99d0a98c3edb6fe2e930a05a9893f61",
+  "bart-blast/index.pck.part1": "c715e6033bf1679a6e471b1ad0bbdb6d58dbffc4",
+  "bart-blast/index.pck.part2": "54a1e0cf9c1ec0fa0f8c0cc22abb78295749887b",
+  "bart-blast/index.pck.part3": "027ebc5c2138c2535c38fc5f9f970ff79e7b6f12",
+  "bart-blast/index.png": "982e735004cfc077175178ac868cc216efb360f8",
+  "bart-blast/index.service.worker.js": "9c5f8903522224be54e6f41cd484c37123f135f4",
+  "bart-blast/index.wasm.part1": "aaa8c77b29352e5fdad310e6be1bf8b2f8a13f9e",
+  "bart-blast/index.wasm.part2": "c960fc188dc09610cc39691a7fc463c9fdc7974a"
 }
