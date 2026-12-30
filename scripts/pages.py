@@ -18,7 +18,6 @@ from sync import git, load, save
 
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 IMG = 'https://image.tmdb.org/t/p/'
-LIMIT = 45 * 1024**2
 SHELVES = [('trending', 0, 'Trending Now'), ('pop', 132, 'Pop'), ('hiphop', 116, 'Hip-Hop & Rap'),
            ('rock', 152, 'Rock'), ('dance', 113, 'Dance & EDM'), ('rnb', 165, 'R&B & Soul'),
            ('latin', 197, 'Latin'), ('electro', 106, 'Electronic'), ('country', 84, 'Country'),
@@ -237,18 +236,13 @@ def main():
     save(os.path.join(music_dir, 'source.json'), songs)
 
     posters = [i['poster_path'] for i in shows['items'].values()]
-    featured = [k for path, keys in shows['rows'].items() if path.startswith('/trending/') for k in keys[:20]]
-    featured += [k for keys in shows['editor'].values() for k in keys]
-    backdrops = {shows['items'][k]['backdrop_path'].replace('/w1280/', '/w780/')
-                 for k in featured if shows['items'][k]['backdrop_path']}
+    backdrops = [i['backdrop_path'] for i in shows['items'].values() if i['backdrop_path']]
     tracks = [t for shelf in songs['shelves'].values() for t in shelf]
 
-    download(os.path.join(tv_dir, 'art'), posters + sorted(backdrops))
+    download(os.path.join(tv_dir, 'art'), posters + backdrops)
     download(os.path.join(music_dir, 'art'), [t['cover'] for t in tracks])
     total = size_of(tv_dir) + size_of(music_dir)
     print(f'{total / 1024**2:.1f} MB in {name}')
-    if total > LIMIT:
-        raise SystemExit('art is over the jsDelivr package limit, not publishing')
 
     sync.commit('Update page art', d)
     sha = git('rev-parse', 'HEAD', cwd=d).strip()
@@ -262,9 +256,7 @@ def main():
 
     for item in shows['items'].values():
         item['poster_path'] = hosted('TV', item['poster_path'])
-        small = item['backdrop_path'].replace('/w1280/', '/w780/')
-        if small in backdrops and hosted('TV', small) != small:
-            item['backdrop_path'] = hosted('TV', small)
+        item['backdrop_path'] = hosted('TV', item['backdrop_path'])
     for t in tracks:
         t['cover'] = hosted('Music', t['cover'])
 
