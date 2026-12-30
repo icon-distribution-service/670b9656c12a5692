@@ -1707,5 +1707,16 @@
     [
       "fused240/Fused 240.js"
     ]
+  ],
+  "genizy/ovo-3-dimension@ce4e2eb95b5cbefe2d88debb4cf75968eb5e9fd0": [
+    "ce4e2eb95b5cbefe2d88debb4cf75968eb5e9fd0",
+    [
+      "animate.css",
+      "appmanifest.json",
+      "hmmg_layoutTransition.css",
+      "icon-256.png",
+      "jquery.gritter.css",
+      "sw.js"
+    ]
   ]
 }
