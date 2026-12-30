@@ -790,5 +790,12 @@
       "riddletransfer.swf",
       "riddletransfer2.swf"
     ]
+  ],
+  "web-ports/dumb-ways-to-die": [
+    "0a96f33195c8a19a023342162da8302ef9735b18",
+    [
+      "",
+      "data/main.swf"
+    ]
   ]
 }
