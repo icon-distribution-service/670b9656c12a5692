@@ -194,7 +194,8 @@
     "genizy/cc3d-mobile": "/distribution/a1d9621225d2059d/",
     "bubblfan/quake3": "/distribution/dee4e61af8d62fb9/",
     "bubbls/ugs-assets@eb32298b67aacb3c73695ddfd68cb04803b3235e": "/distribution/cc6627ac89da82f2/",
-    "awaiblecomponent/575": "/distribution/33a99630f1cb7ca8/"
+    "awaiblecomponent/575": "/distribution/33a99630f1cb7ca8/",
+    "bubbls/ugs-file-encryption@0e0689468e03808c3125d32de2b00b5b1575f899": "/distribution/e0c57c8731c3af0f/"
   },
   "repos": {
     "1517363700": {
@@ -267,5 +268,5 @@
       "e7dfc581a0ce7845"
     ]
   },
-  "updated": "2026-12-30T00:39:29Z"
+  "updated": "2026-12-30T00:39:37Z"
 }
