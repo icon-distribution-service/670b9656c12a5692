@@ -113,7 +113,8 @@
     "oldflashgames/games4@630f33f2ea89cfa120d42a0b3d0bf0b1f9edde8f": "/distribution/55b1fffc84c23a99/",
     "stinkalistic/ugs": "/distribution/4bfd2f59870d16d7/",
     "xxfluffyasherxx/eaglercraft-1.12.2": "/distribution/22a6ef9678d364c6/",
-    "bubblfan/mcpeweb": "/distribution/440f8fd26215d93e/"
+    "bubblfan/mcpeweb": "/distribution/440f8fd26215d93e/",
+    "bubbls/youtube-playables@af7a20f1ed51753e07b394f8680eaa5699d1fc2c": "/distribution/eb5bb4832a67f3a7/"
   },
   "repos": {},
   "identity": {
@@ -124,5 +125,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:06:06Z"
+  "updated": "2026-12-30T00:06:11Z"
 }

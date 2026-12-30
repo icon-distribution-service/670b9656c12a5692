@@ -1014,5 +1014,11 @@
     [
       ""
     ]
+  ],
+  "bubbls/youtube-playables@af7a20f1ed51753e07b394f8680eaa5699d1fc2c": [
+    "af7a20f1ed51753e07b394f8680eaa5699d1fc2c",
+    [
+      "mob-control-html5"
+    ]
   ]
 }
