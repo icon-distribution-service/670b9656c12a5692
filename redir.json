@@ -137,14 +137,17 @@
     "bobby762535/papas-hot-doggeria": "/distribution/99509467b4acc782/",
     "alexopedia/papaspancakeria": "/distribution/e158d7837a316bb7/",
     "josselyng0519/papas_pastaria123": "/distribution/a56413060917cd8b/",
-    "chuckmunch/papas-scooperia": "/distribution/6470b67eb7e6d632/"
+    "chuckmunch/papas-scooperia": "/distribution/6470b67eb7e6d632/",
+    "bjm2345/papassushiria": "/distribution/e936f45b7363a964/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 0,
-      "sources": []
+      "bytes": 15628200,
+      "sources": [
+        "bjm2345/papassushiria"
+      ]
     }
   },
   "identity": {
@@ -155,5 +158,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:07:36Z"
+  "updated": "2026-12-30T00:07:47Z"
 }
