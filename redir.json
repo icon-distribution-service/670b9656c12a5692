@@ -51,7 +51,8 @@
     "bubbls/youtube-playables@86ba622d4f23e944352f50b6052fa16f22c5250d": "/distribution/89bb6cf1e3e50812/",
     "st39/sdk": "/distribution/0e05b0a2ad081cda/",
     "coppersalts/html5b": "/distribution/8f067191ebbd9eb0/",
-    "playlettee/5bshi": "/distribution/ae7e800d9106029d/"
+    "playlettee/5bshi": "/distribution/ae7e800d9106029d/",
+    "bubbls/ruffle@cffc5228787a33d303fc45db671a9dd7de905fd5": "/distribution/2e825073f10affbc/"
   },
   "repos": {},
   "identity": {
@@ -62,5 +63,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:00:03Z"
+  "updated": "2026-12-30T00:00:05Z"
 }
