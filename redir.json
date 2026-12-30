@@ -138,15 +138,17 @@
     "alexopedia/papaspancakeria": "/distribution/e158d7837a316bb7/",
     "josselyng0519/papas_pastaria123": "/distribution/a56413060917cd8b/",
     "chuckmunch/papas-scooperia": "/distribution/6470b67eb7e6d632/",
-    "bjm2345/papassushiria": "/distribution/e936f45b7363a964/"
+    "bjm2345/papassushiria": "/distribution/e936f45b7363a964/",
+    "ryguy1371/papastacomiahtml": "/distribution/a01082c8c23aa356/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 15628200,
+      "bytes": 21022611,
       "sources": [
-        "bjm2345/papassushiria"
+        "bjm2345/papassushiria",
+        "ryguy1371/papastacomiahtml"
       ]
     }
   },
@@ -158,5 +160,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:07:47Z"
+  "updated": "2026-12-30T00:07:52Z"
 }
