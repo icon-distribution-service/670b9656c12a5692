@@ -121,7 +121,8 @@
     "bubbls/ruffle@58d9d25357dc8597da2691dc003f35c4ca25ac65": "/distribution/1acf792ed7b38203/",
     "bodrumkat/hardes1": "/distribution/d0aec7906a270b8a/",
     "web-ports/talking-hippo": "/distribution/ba6cdf9345a8b77d/",
-    "waycrosspublicmedia/teardrop": "/distribution/4f658ce69c83eef8/"
+    "waycrosspublicmedia/teardrop": "/distribution/4f658ce69c83eef8/",
+    "landgreen/n-gon@020f734a760cee72f1f8c31d9df53b0ba4744a67": "/distribution/2f3c43dda7edf9d7/"
   },
   "repos": {},
   "identity": {
@@ -132,5 +133,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:06:34Z"
+  "updated": "2026-12-30T00:06:41Z"
 }
