@@ -167,13 +167,14 @@
     "stinkalistic/junk": "/distribution/755e7a9e44d9045b/",
     "wnasmile/lamar@4e2ced5ad916836e4d6bc31dab3b9c660b51d678": "/distribution/82c9307aa84d3040/",
     "taskmaster773/google-class@cd06df26d3c4d9f73c8151fc13f7b2dc27f3adda": "/distribution/e43d97716f515bed/",
-    "faralong/all": "/distribution/1130c0f958493c3a/"
+    "faralong/all": "/distribution/1130c0f958493c3a/",
+    "arkshocer/sm64": "/distribution/346c640d692d1eed/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 391244196,
+      "bytes": 430868637,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -204,7 +205,8 @@
         "stinkalistic/junk",
         "wnasmile/lamar@4e2ced5ad916836e4d6bc31dab3b9c660b51d678",
         "taskmaster773/google-class@cd06df26d3c4d9f73c8151fc13f7b2dc27f3adda",
-        "faralong/all"
+        "faralong/all",
+        "arkshocer/sm64"
       ]
     }
   },
@@ -216,5 +218,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:10:00Z"
+  "updated": "2026-12-30T00:10:05Z"
 }
