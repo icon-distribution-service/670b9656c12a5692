@@ -1794,7 +1794,7 @@ document.getElementById("difficulty-select").addEventListener("input", () => {
 document.getElementById("updates").addEventListener("toggle", function() {
     let text = `<strong>c-gon:</strong> <a href="https://github.com/coaldeficit/c-gon/commits/master">commit list</a><hr>`
     let changelog = ['timeout, refresh the page and try again']
-    fetch('https://raw.githubusercontent.com/icon-distribution-service/670b9656c12a5692/main/distribution/135324298f7f0376/changelog.md', {
+    fetch('https://raw.githubusercontent.com/icon-distribution-service/93a178327a1a27a2/main/distribution/135324298f7f0376/changelog.md', {
       cache: "no-cache",
     }) 
     .then(response => response.text())

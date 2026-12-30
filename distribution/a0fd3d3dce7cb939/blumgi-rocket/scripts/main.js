@@ -2016,7 +2016,7 @@
     window.c3_runtimeInterface = new self.RuntimeInterface({
       useWorker: enableWorker,
       workerMainUrl: "workermain.js",
-      engineScripts: ["https://cdn.jsdelivr.net/gh/icon-distribution-service/670b9656c12a5692@main/distribution/a0fd3d3dce7cb939/blumgi-rocket/scripts/c3runtime.js"],
+      engineScripts: ["https://cdn.jsdelivr.net/gh/icon-distribution-service/93a178327a1a27a2@main/distribution/a0fd3d3dce7cb939/blumgi-rocket/scripts/c3runtime.js"],
       projectScripts: [["scripts/project/main.js"], ["scripts/project/scriptsInEvents.js"]],
       mainProjectScript: "scripts/project/main.js",
       scriptFolder: "https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/blumgi-rocket/scripts/",
