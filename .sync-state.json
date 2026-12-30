@@ -1594,5 +1594,11 @@
     [
       "games/pokemonfirered/rom.gba"
     ]
+  ],
+  "web-ports/baldi-mods@a9a006b703c35330ec3925de5a1edcc99df123c8": [
+    "a9a006b703c35330ec3925de5a1edcc99df123c8",
+    [
+      "-b"
+    ]
   ]
 }
