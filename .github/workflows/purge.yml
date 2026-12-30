@@ -1,0 +1,32 @@
+name: Purge jsDelivr
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      since:
+        description: Purge everything changed since this commit SHA (blank = last commit)
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          filter: blob:none
+          sparse-checkout: |
+            /scripts/
+          sparse-checkout-cone-mode: false
+
+      - name: Purge changed files
+        env:
+          SINCE: ${{ inputs.since || github.event.before }}
+          PYTHONUNBUFFERED: '1'
+        run: python3 -I scripts/purge.py
