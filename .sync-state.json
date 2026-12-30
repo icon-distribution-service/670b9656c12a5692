@@ -1281,5 +1281,11 @@
     [
       ""
     ]
+  ],
+  "bubbls/ugs-assets@1523e1e73e0b1c006b7e17639135d68b79f6e4d8": [
+    "1523e1e73e0b1c006b7e17639135d68b79f6e4d8",
+    [
+      "retro bowl/html5game/RetroBowl.js"
+    ]
   ]
 }

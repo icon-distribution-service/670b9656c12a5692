@@ -150,13 +150,14 @@
     "superoreo539/unknown": "/distribution/95f23061cab46d46/",
     "greeniyt/y": "/distribution/1f3a2d9a540c2fcf/",
     "greeniyt/gug": "/distribution/56fcaa37242c0844/",
-    "senpaix1/ghdfhres": "/distribution/25324b832ac67b15/"
+    "senpaix1/ghdfhres": "/distribution/25324b832ac67b15/",
+    "bubbls/ugs-assets@1523e1e73e0b1c006b7e17639135d68b79f6e4d8": "/distribution/d6f5eb78ea79eddb/"
   },
   "repos": {
     "1517363700": {
       "name": "4e651bab12530271",
       "previous": [],
-      "bytes": 145255011,
+      "bytes": 154359762,
       "sources": [
         "bjm2345/papassushiria",
         "ryguy1371/papastacomiahtml",
@@ -170,7 +171,8 @@
         "superoreo539/unknown",
         "greeniyt/y",
         "greeniyt/gug",
-        "senpaix1/ghdfhres"
+        "senpaix1/ghdfhres",
+        "bubbls/ugs-assets@1523e1e73e0b1c006b7e17639135d68b79f6e4d8"
       ]
     }
   },
@@ -182,5 +184,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:08:38Z"
+  "updated": "2026-12-30T00:08:42Z"
 }
