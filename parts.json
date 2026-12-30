@@ -2406,6 +2406,12 @@
    "a786b3e18b080563098630fedb0d81f905ee790c",
    "1517693650"
   ],
+  "distribution/e49c9d641561f27b/games/smash-karts-main/smash-karts-main/Build/f944e4c35e7de77e9a40598d481f8cba.wasm": [
+   2,
+   35618848,
+   "fd4604a9d1e8a547960613f783057c1992896c9d",
+   "1517693650"
+  ],
   "distribution/e588d3e81ef09c34/game.unx.part1": [
    2,
    20866662,
@@ -2692,7 +2698,7 @@
    ]
   },
   "1517693650": {
-   "bytes": 683903913,
+   "bytes": 719522761,
    "name": "a54b5845e3cccc31",
    "previous": [
     "301cc67af6fe8f23"
