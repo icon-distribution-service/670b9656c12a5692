@@ -65,7 +65,8 @@
     "jackilyna/lightspark@a0ef15891c7ae753c5d5117af8c919d9af994b1c": "/distribution/cbaf81bca055640d/",
     "starrepo444/classroomplayv2@c28ef0cfdccbbfc61a42d9954f14af3115c7398a": "/distribution/55db532b0c7fe4e3/",
     "waycrosspublicmedia/whatver": "/distribution/b21d821c26c4495c/",
-    "new25said/new25said.github.io@0d8f7bc91a54202f225dc78152649433108637ef": "/distribution/c7ac7d611b62bd04/"
+    "new25said/new25said.github.io@0d8f7bc91a54202f225dc78152649433108637ef": "/distribution/c7ac7d611b62bd04/",
+    "bubbls/ugs-assets@6abd0105b36398d6479b3c064d3520d52ff0c96e": "/distribution/fba08b2e86a4c509/"
   },
   "repos": {},
   "identity": {
@@ -76,5 +77,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:02:00Z"
+  "updated": "2026-12-30T00:02:03Z"
 }

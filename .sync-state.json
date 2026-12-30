@@ -688,5 +688,11 @@
     [
       "games/cave story"
     ]
+  ],
+  "bubbls/ugs-assets@6abd0105b36398d6479b3c064d3520d52ff0c96e": [
+    "6abd0105b36398d6479b3c064d3520d52ff0c96e",
+    [
+      "celeste.js"
+    ]
   ]
 }
