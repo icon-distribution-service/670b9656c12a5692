@@ -14,7 +14,9 @@ import sync
 
 LIMIT = 20_000_000
 PART = 19_000_000
-BATCH = 10
+BATCH = 1
+CDN_MAX = 20 * 1024 * 1024
+DONE_PART = re.compile(r'\.part\d+$')
 FULL = int(os.environ.get('PARTS_REPO_BYTES', 5 * 1024**3))
 MANIFEST = 'parts.json'
 BLOCK = re.compile(r'<script id="split-parts">.*?</script>\n', re.S)
@@ -137,8 +139,16 @@ def place(org, state, size, save):
     return rid
 
 
+def explain(error):
+    try:
+        detail = error.read().decode(errors='replace')[:500]
+    except Exception:
+        detail = ''
+    return f'{error.code} {error.reason} {error.url} {detail}'.replace('\n', ' ')
+
+
 def split_repo(call, org, source, files, state, save):
-    pending, done = {}, {}
+    pending, done, failed = {}, {}, []
 
     def flush():
         for rid, entries in pending.items():
@@ -158,26 +168,33 @@ def split_repo(call, org, source, files, state, save):
         size = item.get('size', 0)
         if size <= LIMIT or path == MANIFEST or path.startswith('.'):
             continue
+        if DONE_PART.search(path) and size <= CDN_MAX:
+            continue
         known = state['files'].get(path)
         if known and known[2] == item['sha']:
             continue
-        count = -(-size // PART)
-        rid = known[3] if known else place(org, state, size, save)
-        target = f"{sync.ORG}/{state['repos'][rid]['name']}"
-        data = call(source, f"git/blobs/{item['sha']}", raw=True)
-        entries = pending.setdefault(rid, [])
-        for i in range(count):
-            chunk = base64.b64encode(data[i * PART:(i + 1) * PART]).decode()
-            sha = call(target, 'git/blobs', {'content': chunk, 'encoding': 'base64'})['sha']
-            entries.append(entry(f'{path}.part{i + 1}', sha))
-        for i in range(count + 1, known[0] + 1 if known else 0):
-            entries.append(entry(f'{path}.part{i}', None))
-        state['repos'][rid]['bytes'] += size
-        done[path] = [count, size, item['sha'], rid], bool(known)
-        print(f'{source}: {path} -> {count} parts in {target}')
-        if len(done) >= BATCH:
+        try:
+            count = -(-size // PART)
+            rid = known[3] if known else place(org, state, size, save)
+            target = f"{sync.ORG}/{state['repos'][rid]['name']}"
+            data = call(source, f"git/blobs/{item['sha']}", raw=True)
+            entries = pending.setdefault(rid, [])
+            for i in range(count):
+                chunk = base64.b64encode(data[i * PART:(i + 1) * PART]).decode()
+                sha = call(target, 'git/blobs', {'content': chunk, 'encoding': 'base64'})['sha']
+                entries.append(entry(f'{path}.part{i + 1}', sha))
+            for i in range(count + 1, known[0] + 1 if known else 0):
+                entries.append(entry(f'{path}.part{i}', None))
+            state['repos'][rid]['bytes'] += size
+            done[path] = [count, size, item['sha'], rid], bool(known)
+            print(f'{source}: {path} -> {count} parts in {target}')
             flush()
-    flush()
+        except urllib.error.HTTPError as error:
+            print(f'::warning::{source}: {path}: {explain(error)}')
+            failed.append(path)
+            pending.clear()
+            done.clear()
+    return failed
 
 
 def fit(text, state):
@@ -239,10 +256,11 @@ def run(call, org, repo):
         try:
             files = dict(walk(call, source, head(call, source)[2]))
             seen |= set(files)
-            split_repo(call, org, source, files, state, save)
+            if split_repo(call, org, source, files, state, save):
+                complete = False
         except urllib.error.HTTPError as error:
             complete = False
-            print(f'::warning::{source}: {error.code} {error.reason}')
+            print(f'::warning::{source}: {explain(error)}')
     if complete:
         stale = [k for k in state['files'] if k not in seen]
         for k in stale:
