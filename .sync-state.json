@@ -884,5 +884,11 @@
       "gobble",
       "poki-sdk.js"
     ]
+  ],
+  "bubblfan/google-doodles@40ec0a87ee9f32365afcf40edc257ae8afacde26": [
+    "40ec0a87ee9f32365afcf40edc257ae8afacde26",
+    [
+      "baseball"
+    ]
   ]
 }
