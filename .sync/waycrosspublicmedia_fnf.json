@@ -644,5 +644,6 @@
   "legacy/legacy.js": "c4ddf6d0ba4f0d6c1161f364ecff47976290ee08",
   "legacy/manifest/shared.json": "e3b6d169230d80dc49dbbeb25aaa44b061b56983",
   "legacy/manifest/songs.json": "e03397ad55cd6ea2076cd4a2af1de27ac8e5c7ef",
-  "legacy/manifest/videos.json": "3d25162d746c617f277a45012296bb911e6ab326"
+  "legacy/manifest/videos.json": "3d25162d746c617f277a45012296bb911e6ab326",
+  "mcm/assets/shared/stages/outside.json": "c22508cee98dcdc6a6002d65134c4cf6067479e8"
 }
