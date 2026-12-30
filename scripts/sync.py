@@ -538,7 +538,7 @@ def main(org=None, opener=clone):
         if key in home: return home[key], where[home[key]]
         if key in ids or key in FIXED or size['.'] < SOFT: return None, '.'
         for rid, d in where.items():
-            if size[d] < SOFT: return rid, d
+            if size[d] < SOFT and not repos[rid].get('pages'): return rid, d
         if not org: return None
         name = secrets.token_hex(8)
         rid = str(org.create(name)['id'])

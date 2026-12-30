@@ -1,0 +1,56 @@
+name: Sync page catalogs
+
+on:
+  schedule:
+    - cron: '37 7 * * 2'
+  push:
+    branches: [main]
+    paths:
+      - scripts/pages.py
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: asset-sync
+
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /scripts/
+            /redir.json
+            /pages/
+          sparse-checkout-cone-mode: false
+
+      - name: Fetch titles and art
+        env:
+          GH_TOKEN: ${{ secrets.GDATA_TOKEN }}
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+          PYTHONUNBUFFERED: '1'
+        run: |
+          test -n "$GH_TOKEN" || { echo "Add the GDATA_TOKEN secret first"; exit 1; }
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$AUTH"
+          git config --global http.https://github.com/${{ github.repository_owner }}/.extraheader "Authorization: Basic $AUTH"
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 -B scripts/pages.py
+
+      - name: Tell singularity to sync
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.SINGULARITY_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::Add the SINGULARITY_TOKEN secret to notify singularity"; exit 0; fi
+          gh workflow run sync-owner.yml --repo lotsacookie/singularity --ref main
