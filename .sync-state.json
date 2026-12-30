@@ -902,5 +902,11 @@
     [
       "build/stats.min.js"
     ]
+  ],
+  "jargdev/openwheels": [
+    "33d018440c27e8a7df5b19b71979a1ba19adea33",
+    [
+      ""
+    ]
   ]
 }
