@@ -129,7 +129,8 @@
     "kgurchiek/n-gon-portal-gun": "/distribution/612e618f28847e60/",
     "martinmmcyt/osu@65e500d1cb100306acbfeffb310c84294da933c4": "/distribution/7b5c002be1c28525/",
     "replku/ovo@2b17271c24535b96a49c4d1b9f64cd998aa2d060": "/distribution/0a412aba8103c9d8/",
-    "ov464534asa4rb/786132": "/distribution/3dcbde85f94835cb/"
+    "ov464534asa4rb/786132": "/distribution/3dcbde85f94835cb/",
+    "bubblfan/ovo-3-dimension@102179bf4242fd237c46c555ba154c2f325d351c": "/distribution/67a738fbfd498fcd/"
   },
   "repos": {},
   "identity": {
@@ -140,5 +141,5 @@
       "ca732eb8895f5e3a"
     ]
   },
-  "updated": "2026-12-30T00:07:08Z"
+  "updated": "2026-12-30T00:07:11Z"
 }
