@@ -2651,5 +2651,11 @@
     [
       "pokemon_gaia_v3.2.gba.zip"
     ]
+  ],
+  "rusocds/seraph@187f5fb3871d3b83d463a28923cafbe5f428ab9b": [
+    "187f5fb3871d3b83d463a28923cafbe5f428ab9b",
+    [
+      "games/pokemonunbound/pokemonunbound.zip"
+    ]
   ]
 }

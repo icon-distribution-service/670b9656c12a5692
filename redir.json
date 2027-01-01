@@ -329,7 +329,8 @@
     "bubbls/ugs-file-encryption@97cdd3f0a98a67d2dcff0f557ee9616f1c4c374a": "/distribution/c93aa27ff9ffff13/",
     "bubbls/ugs-file-encryption@fcdff83dbdf65ebbbeb3b7512e9b1cf46e55a47f": "/distribution/f69d67641ef08a8f/",
     "bubbls/ugs-file-encryption@13a9d8a407ade461b08ed56b0a683f22ae1aef96": "/distribution/f63efa1794396690/",
-    "bubbls/ugs-file-encryption@39c1caeaa0bcd2073f95588c0566b818207ef9a9": "/distribution/32143e6652801ab3/"
+    "bubbls/ugs-file-encryption@39c1caeaa0bcd2073f95588c0566b818207ef9a9": "/distribution/32143e6652801ab3/",
+    "rusocds/seraph@187f5fb3871d3b83d463a28923cafbe5f428ab9b": "/distribution/10d3fb3778c3028a/"
   },
   "repos": {
     "1517363700": {
@@ -534,7 +535,7 @@
       "previous": [
         "d9389c706287a57c"
       ],
-      "bytes": 2396826067,
+      "bytes": 2416336939,
       "sources": [
         "web-ports/in-stars-and-time@27e9333ba913797a32bd6c4c630e532aff97e967",
         "web-ports/raldi",
@@ -560,7 +561,8 @@
         "bubbls/ugs-file-encryption@97cdd3f0a98a67d2dcff0f557ee9616f1c4c374a",
         "bubbls/ugs-file-encryption@fcdff83dbdf65ebbbeb3b7512e9b1cf46e55a47f",
         "bubbls/ugs-file-encryption@13a9d8a407ade461b08ed56b0a683f22ae1aef96",
-        "bubbls/ugs-file-encryption@39c1caeaa0bcd2073f95588c0566b818207ef9a9"
+        "bubbls/ugs-file-encryption@39c1caeaa0bcd2073f95588c0566b818207ef9a9",
+        "rusocds/seraph@187f5fb3871d3b83d463a28923cafbe5f428ab9b"
       ]
     }
   },
@@ -577,5 +579,5 @@
       "a3b0aebf541fce4a"
     ]
   },
-  "updated": "2027-01-01T05:33:14Z"
+  "updated": "2027-01-01T05:33:21Z"
 }
