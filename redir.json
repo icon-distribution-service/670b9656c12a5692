@@ -301,7 +301,8 @@
     "web-ports/srb2": "/distribution/e17f28d9e4063512/",
     "bubblfan/survivor": "/distribution/dc20f10a8f0a3bbf/",
     "bubbls/ugs-assets@104c364f36401fd94165923f6b5a76c113e3540e": "/distribution/ba575345f6907347/",
-    "camzzz-vrgt/chain-chillas-web": "/distribution/fdd4faac141ed1f8/"
+    "camzzz-vrgt/chain-chillas-web": "/distribution/fdd4faac141ed1f8/",
+    "bubblfan/escape-road-3": "/distribution/e2a1af06a85b6d1e/"
   },
   "repos": {
     "1517363700": {
@@ -446,7 +447,7 @@
         "b5fc602740a06b99",
         "3900637c406a14a5"
       ],
-      "bytes": 4876401687,
+      "bytes": 5093617425,
       "sources": [
         "genizy/quake3",
         "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3",
@@ -473,7 +474,8 @@
         "web-ports/srb2",
         "bubblfan/survivor",
         "bubbls/ugs-assets@104c364f36401fd94165923f6b5a76c113e3540e",
-        "camzzz-vrgt/chain-chillas-web"
+        "camzzz-vrgt/chain-chillas-web",
+        "bubblfan/escape-road-3"
       ]
     },
     "1518610101": {
@@ -507,5 +509,5 @@
       "e706fc7db06c61e8"
     ]
   },
-  "updated": "2027-01-01T01:18:58Z"
+  "updated": "2027-01-01T01:19:43Z"
 }
