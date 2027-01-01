@@ -299,7 +299,8 @@
     "web-ports/roam0120@22de8d3b5659723c4c6986439ab13349e79320c3": "/distribution/3924894c440419ee/",
     "shayderrr/port": "/distribution/be26a3ac2675dae6/",
     "web-ports/srb2": "/distribution/e17f28d9e4063512/",
-    "bubblfan/survivor": "/distribution/dc20f10a8f0a3bbf/"
+    "bubblfan/survivor": "/distribution/dc20f10a8f0a3bbf/",
+    "bubbls/ugs-assets@104c364f36401fd94165923f6b5a76c113e3540e": "/distribution/ba575345f6907347/"
   },
   "repos": {
     "1517363700": {
@@ -444,7 +445,7 @@
         "b5fc602740a06b99",
         "3900637c406a14a5"
       ],
-      "bytes": 4407919397,
+      "bytes": 4620004836,
       "sources": [
         "genizy/quake3",
         "shayderrr/portsv4@f062252f3248db5a493ede8b57e68a29ae96dee3",
@@ -469,7 +470,8 @@
         "web-ports/roam0120@22de8d3b5659723c4c6986439ab13349e79320c3",
         "shayderrr/port",
         "web-ports/srb2",
-        "bubblfan/survivor"
+        "bubblfan/survivor",
+        "bubbls/ugs-assets@104c364f36401fd94165923f6b5a76c113e3540e"
       ]
     },
     "1518610101": {
@@ -503,5 +505,5 @@
       "e706fc7db06c61e8"
     ]
   },
-  "updated": "2026-12-30T05:43:50Z"
+  "updated": "2027-01-01T01:18:14Z"
 }

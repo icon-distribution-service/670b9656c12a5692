@@ -32,7 +32,8 @@
   "67-factory/web-ports": [
     "badpiggies",
     "breaklock",
-    "idkwhatthisis"
+    "idkwhatthisis",
+    "stupidbartbash"
   ],
   "7363272/espg@7aa7497bb64f4448ed3159d1fde86c7e82e6312d": [
     "games/pokemonfirered/rom.gba"
@@ -63,6 +64,7 @@
   "ap-math-class/exams": [
     "nes/64-in-1 ",
     "swf/10Bullets.swf",
+    "swf/Exit Path ",
     "swf/sm63game.swf"
   ],
   "arkshocer/sm64": [
@@ -170,6 +172,9 @@
     "stickman-and-guns",
     "super-star-car",
     "traffic-rider"
+  ],
+  "bubblfan/escape-road-3": [
+    ""
   ],
   "bubblfan/fancade": [
     "gobble",
@@ -317,7 +322,8 @@
     "shucks-v2",
     "smb-game-over",
     "sunday-rookie",
-    "tabi"
+    "tabi",
+    "undertale"
   ],
   "bubbls/fnf-mods@6b6680f79ab8c4e8349a920c2a240c5e7ee689ea": [
     "bside",
@@ -404,6 +410,9 @@
     "office.js",
     "regisice.js"
   ],
+  "bubbls/tanuki-sunset": [
+    ""
+  ],
   "bubbls/ugs-assets": [
     "10minutestilldawn",
     "BurritoBison-main",
@@ -453,8 +462,14 @@
     "ut-last-breath",
     "worst-time-sim"
   ],
+  "bubbls/ugs-assets@104c364f36401fd94165923f6b5a76c113e3540e": [
+    "baldi decomp"
+  ],
   "bubbls/ugs-assets@1523e1e73e0b1c006b7e17639135d68b79f6e4d8": [
     "retro bowl/html5game/RetroBowl.js"
+  ],
+  "bubbls/ugs-assets@354e3c6939a08e472482653567d566ba3a2aa527": [
+    "half life"
   ],
   "bubbls/ugs-assets@359c6694a88f2c5eddbb9257f3e1d49c668ce749": [
     "doodle jump"
@@ -671,6 +686,9 @@
   "bubbls/youtube-playables@f86d947cd3a8c7271fc251ae687bb8c9ffd2a170": [
     "turbo-stars"
   ],
+  "camzzz-vrgt/chain-chillas-web": [
+    "game"
+  ],
   "chuckmunch/papas-scooperia": [
     "papasscooperia_v102.swf"
   ],
@@ -701,6 +719,9 @@
   ],
   "faralong/test": [
     "hype"
+  ],
+  "fireplayz132/fnf_bob.s_onslaught": [
+    ""
   ],
   "fork-so-the-site-i-take-wont-be-deleted/bulbasaurchat.github.io": [
     "games/blumgi-rocket-main/blumgi-rocket-main",
@@ -913,6 +934,7 @@
     ""
   ],
   "genizy/web-port": [
+    "andys-apple-farm",
     "baldi-remaster",
     "bendy",
     "bergentruck",
@@ -936,10 +958,13 @@
   ],
   "giorgirick2-gif/game-webports-onawebsite": [
     "andys-apple-farm",
+    "baldi-plus",
     "baldi-remaster",
     "bendy",
     "bergentruck",
     "bloodmoney",
+    "deadseat",
+    "deltatraveler",
     "hotline-miami",
     "human-expenditure-program",
     "jelly-drift",
@@ -1109,6 +1134,7 @@
     "kapi",
     "lullaby",
     "miku",
+    "nonsence",
     "shaggy",
     "soft",
     "tricky"
@@ -1455,7 +1481,9 @@
   ],
   "waycrosspublicmedia/waycrosspublicmedia.github.io": [
     "17bucks",
-    "aethos"
+    "aethos",
+    "bop",
+    "lobotomy"
   ],
   "waycrosspublicmedia/whatver": [
     "catconnection",
@@ -1522,12 +1550,16 @@
     ""
   ],
   "web-ports/fnac": [
-    "1"
+    "1",
+    "2"
   ],
   "web-ports/fnae@c9c8b513a27155bf37c4ab3dee74e99b12b895ba": [
     ""
   ],
   "web-ports/gorilla-tag": [
+    ""
+  ],
+  "web-ports/in-stars-and-time@27e9333ba913797a32bd6c4c630e532aff97e967": [
     ""
   ],
   "web-ports/iron-lung": [
@@ -1558,7 +1590,13 @@
   "web-ports/pvz": [
     ""
   ],
+  "web-ports/raldi": [
+    ""
+  ],
   "web-ports/roam0120@22de8d3b5659723c4c6986439ab13349e79320c3": [
+    ""
+  ],
+  "web-ports/sally-face": [
     ""
   ],
   "web-ports/slendytubbies": [
@@ -1575,6 +1613,9 @@
     ""
   ],
   "web-ports/srb2": [
+    ""
+  ],
+  "web-ports/sugary-spire-pizzano": [
     ""
   ],
   "web-ports/talking-hippo": [
