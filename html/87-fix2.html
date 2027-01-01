@@ -281,7 +281,7 @@
                 addOptions(version_select, versions.versions, versions.default);
                 version_select.addEventListener("change", () => {
                     localStorage.setItem("version", version_select[version_select.selectedIndex].textContent);
-                    window.cdn = "https://cdn.jsdelivr.net/gh/icon-distribution-service/0986831c83f73e16@main/distribution/24d83d139d689022/";
+                    window.cdn = "https://cdn.jsdelivr.net/gh/icon-distribution-service/1f02d8cbbe290ecb@main/distribution/24d83d139d689022/";
                 });
             }
             input.addEventListener("change", async () => {
@@ -380,7 +380,7 @@
                 div.appendChild(sub)
                 document.body.appendChild(div)
 
-                const cdn = window.cdn || "https://cdn.jsdelivr.net/gh/icon-distribution-service/0986831c83f73e16@main/distribution/24d83d139d689022/"
+                const cdn = window.cdn || "https://cdn.jsdelivr.net/gh/icon-distribution-service/1f02d8cbbe290ecb@main/distribution/24d83d139d689022/"
 
                 window.EJS_player = "#game";
                 window.EJS_gameName = parts.shift();
@@ -451,7 +451,7 @@
                         option.textContent = version;
                     }
                     option.selected = true;
-                    window.cdn = "https://cdn.jsdelivr.net/gh/icon-distribution-service/0986831c83f73e16@main/distribution/24d83d139d689022/";
+                    window.cdn = "https://cdn.jsdelivr.net/gh/icon-distribution-service/1f02d8cbbe290ecb@main/distribution/24d83d139d689022/";
                     select.appendChild(option);
                 }
             }

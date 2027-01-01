@@ -11,7 +11,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/ac12d5c4f81e6ec8/Build/built.data.part1":[2,20866662,"783c1043ea5db640"],"distribution/ac12d5c4f81e6ec8/Build/built.wasm.part1":[2,20866662,"783c1043ea5db640"]},"icon-distribution-service");</script>
-  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/eaec083a7cf61c63@main/distribution/ac12d5c4f81e6ec8/">
+  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/2d2badfecf5b3249@main/distribution/ac12d5c4f81e6ec8/">
   <style>
     html,
     body {

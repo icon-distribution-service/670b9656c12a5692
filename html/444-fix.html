@@ -10,12 +10,12 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/7f76cb0e9c5ffd91/ages-of-conflict/Build/v1.04.2w.wasm.unityweb":[2,24223850,"783c1043ea5db640"]},"icon-distribution-service");</script>
-    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/7f76cb0e9c5ffd91/ages-of-conflict/">
+    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/7f76cb0e9c5ffd91/ages-of-conflict/">
     <link rel="shortcut icon" href="TemplateData/favicon.ico" />
     <link rel="stylesheet" href="TemplateData/style.css" />
   
   <script>window.fileMergerConfig = { files: [{ name: 'v1.04.2w.wasm.unityweb', parts: 2 }], basePath: 'Build/' };</script>
-    <script src="https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/a0fd3d3dce7cb939/merge.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/a0fd3d3dce7cb939/merge.js"></script>
 </head>
   <body>
     <div id="unity-container" class="unity-desktop">

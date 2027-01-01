@@ -10,9 +10,9 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/0e054b9cba2aff6c/helltakerweb/Build/webgl.data":[3,46094585,"3cadc327061a136a"],"distribution/0e054b9cba2aff6c/helltakerweb/Build/webgl.wasm":[3,50090155,"3cadc327061a136a"]},"icon-distribution-service");</script>
-  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/b74f6e1141ada329@main/distribution/0e054b9cba2aff6c/helltakerweb/">
-<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/icon-distribution-service/b74f6e1141ada329@main/distribution/0e054b9cba2aff6c/helltakerweb/TemplateData/favicon.ico">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/icon-distribution-service/b74f6e1141ada329@main/distribution/0e054b9cba2aff6c/helltakerweb/TemplateData/style.css">
+  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/f658ab2eec0c2d62@main/distribution/0e054b9cba2aff6c/helltakerweb/">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/icon-distribution-service/f658ab2eec0c2d62@main/distribution/0e054b9cba2aff6c/helltakerweb/TemplateData/favicon.ico">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/icon-distribution-service/f658ab2eec0c2d62@main/distribution/0e054b9cba2aff6c/helltakerweb/TemplateData/style.css">
 <script>
 var EMBEDDED_FILES = {};
 EMBEDDED_FILES["local/10_az.json"] = `• Azazel, the Curious Angel •\n• Helltaker •\nPancakes.\nHow long have I been here?\nA few weeks.\nIt feels like forever.\nThe things I've seen...\nThe things I've done...\nI could write a spectacular paper on this, but nobody would believe me. It's just too surreal.\nOh...\nAnd my research has barely scratched the surface. Want to join me in my studies today?\nYou study too much. Eat your pancakes.`;
@@ -110,7 +110,7 @@ const _origFetch = window.fetch;
 <div id="unity-warning"> </div>
 </div>
 <script>
-const base = "https://cdn.jsdelivr.net/gh/icon-distribution-service/b74f6e1141ada329@main/distribution/0e054b9cba2aff6c/helltakerweb/Build/";
+const base = "https://cdn.jsdelivr.net/gh/icon-distribution-service/f658ab2eec0c2d62@main/distribution/0e054b9cba2aff6c/helltakerweb/Build/";
 async function mergeChunks(name, parts) {
 const buffers = [];
 for (let i = 1; i <= parts; i++) {

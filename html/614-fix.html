@@ -10,7 +10,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/a0fd3d3dce7cb939/toy-rider/Build/b4633c2f590de062fe81d8827d7cde3a.wasm.part1":[2,20866662,"783c1043ea5db640"],"distribution/a0fd3d3dce7cb939/toy-rider/Build/b4633c2f590de062fe81d8827d7cde3a.wasm.part2":[2,20866662,"783c1043ea5db640"],"distribution/a0fd3d3dce7cb939/toy-rider/Build/d6196d9e7e24cad95dbebb16bd2abf9e.data.part1":[2,20866662,"783c1043ea5db640"]},"icon-distribution-service");</script>
-    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/a0fd3d3dce7cb939/toy-rider/">
+    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/a0fd3d3dce7cb939/toy-rider/">
   
 </head>
   <body style="margin:0;padding:0" class="noselect">

@@ -11,7 +11,7 @@ XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===fa
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/a26269ff62679122/game.iso.part1":[2,20866662,"783c1043ea5db640"]},"icon-distribution-service");</script>
 
-        <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/a26269ff62679122/">
+        <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/a26269ff62679122/">
 		<link href=manifest.webmanifest rel=manifest>
 		<link href=icon-192.png rel=icon type=image/png sizes=192x192>
 		<link href=icon-192.png rel=apple-touch-icon>

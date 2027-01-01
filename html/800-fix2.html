@@ -10,7 +10,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/3cad4da666d0a6c2/rocket-goal/Build/2e6b9ad94eed2790c664210defe740da.data.unityweb.part1":[2,20866662,"783c1043ea5db640"],"distribution/3cad4da666d0a6c2/rocket-goal/Build/f0058840c570f9f85a2e5851e27b0f70.wasm.unityweb.part1":[2,20866662,"783c1043ea5db640"]},"icon-distribution-service");</script>
-    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/eaec083a7cf61c63@main/distribution/3cad4da666d0a6c2/rocket-goal/">
+    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/2d2badfecf5b3249@main/distribution/3cad4da666d0a6c2/rocket-goal/">
         <script src="https://www.gstatic.com/firebasejs/10.2.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.2.0/firebase-analytics-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.2.0/firebase-auth-compat.js"></script>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
-    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/8a0a062383b7808d/arthurs-nightmare/">
+    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/8a0a062383b7808d/arthurs-nightmare/">
     <link rel="shortcut icon" href="TemplateData/favicon.ico"> 
     <link rel="stylesheet" href="TemplateData/style.css">
     <script>
@@ -12,7 +12,7 @@
    
     if (typeof url === 'string' && url.includes('StreamingAssets/')) {
       const filename = url.split('StreamingAssets/').pop();
-      url = 'https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/8a0a062383b7808d/arthurs-nightmare/StreamingAssets/' + filename;
+      url = 'https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/8a0a062383b7808d/arthurs-nightmare/StreamingAssets/' + filename;
       args[0] = url;
       console.log('[Fetch Intercepted] Redirecting to:', url);
     }
@@ -24,7 +24,7 @@
   XMLHttpRequest.prototype.open = function(method, url, ...rest) {
     if (typeof url === 'string' && url.includes('StreamingAssets/')) {
       const filename = url.split('StreamingAssets/').pop();
-      url = 'https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/8a0a062383b7808d/arthurs-nightmare/StreamingAssets/' + filename;
+      url = 'https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/8a0a062383b7808d/arthurs-nightmare/StreamingAssets/' + filename;
       console.log('[XHR Intercepted] Redirecting to:', url);
     }
     
@@ -40,7 +40,7 @@
       element.setAttribute = function(name, value) {
         if (name === 'src' && typeof value === 'string' && value.includes('StreamingAssets/')) {
           const filename = value.split('StreamingAssets/').pop();
-          value = 'https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/8a0a062383b7808d/arthurs-nightmare/StreamingAssets/' + filename;
+          value = 'https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/8a0a062383b7808d/arthurs-nightmare/StreamingAssets/' + filename;
           console.log('[Media Element Intercepted] Redirecting to:', value);
         }
         return originalSetAttribute.call(this, name, value);
@@ -50,7 +50,7 @@
         set: function(value) {
           if (typeof value === 'string' && value.includes('StreamingAssets/')) {
             const filename = value.split('StreamingAssets/').pop();
-            value = 'https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/8a0a062383b7808d/arthurs-nightmare/StreamingAssets/' + filename;
+            value = 'https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/8a0a062383b7808d/arthurs-nightmare/StreamingAssets/' + filename;
             console.log('[Media src Intercepted] Redirecting to:', value);
           }
           this.setAttribute('src', value);
@@ -94,7 +94,7 @@
         debug: true
       };
     </script>
-    <script src="https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/a0fd3d3dce7cb939/merge.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/a0fd3d3dce7cb939/merge.js"></script>
     <script src="Build/UnityLoader.js"></script>
     <script>
       setTimeout(function() {

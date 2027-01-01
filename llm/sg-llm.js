@@ -1,5 +1,5 @@
 const VIRTUAL = 'https://sg-llm.invalid/';
-const GAMES = 'icon-distribution-service/2a0589b973fcac2a';
+const GAMES = 'icon-distribution-service/8e3d2f74514ca307';
 const PARALLEL = 6;
 
 const raw = (repo, path) => `https://raw.githubusercontent.com/${repo}/main/${path}`;
