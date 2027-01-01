@@ -380,6 +380,11 @@
     "file": "html/84-fix.html"
   },
   {
+    "id": 87,
+    "name": "Emulator.JS",
+    "file": "html/87-fix2.html"
+  },
+  {
     "id": 91,
     "name": "Gunspin",
     "file": "html/91-fix2.html"
@@ -615,6 +620,11 @@
     "file": "html/159-fix2.html"
   },
   {
+    "id": 160,
+    "name": "Race Master 3D",
+    "file": "html/160-fix2.html"
+  },
+  {
     "id": 161,
     "name": "State.io",
     "file": "html/161-fix2.html"
@@ -688,6 +698,11 @@
     "id": 188,
     "name": "Scrap Metal 3",
     "file": "html/188-fix2.html"
+  },
+  {
+    "id": 190,
+    "name": "Five Nights at Freddy's: World",
+    "file": "html/190-fix2.html"
   },
   {
     "id": 196,
@@ -1880,6 +1895,11 @@
     "file": "html/522-fix2.html"
   },
   {
+    "id": 524,
+    "name": "Parappa The Rapper",
+    "file": "html/524-fix2.html"
+  },
+  {
     "id": 526,
     "name": "SpongeBob SquarePants: Land Ho!",
     "file": "html/526-fix.html"
@@ -2345,6 +2365,11 @@
     "file": "html/650-fix2.html"
   },
   {
+    "id": 654,
+    "name": "Final Fantasy VII",
+    "file": "html/654-fix3.html"
+  },
+  {
     "id": 658,
     "name": "Midnight Shift",
     "file": "html/658-fix.html"
@@ -2430,6 +2455,11 @@
     "file": "html/692-fix.html"
   },
   {
+    "id": 694,
+    "name": "Pokemon Firered",
+    "file": "html/694-fix2.html"
+  },
+  {
     "id": 695,
     "name": "Duck Life 8",
     "file": "html/695-fix.html"
@@ -2488,6 +2518,11 @@
     "id": 712,
     "name": "Jumbo Mario",
     "file": "html/712-fix2.html"
+  },
+  {
+    "id": 713,
+    "name": "Silent Hill",
+    "file": "html/713-fix2.html"
   },
   {
     "id": 715,
@@ -2553,6 +2588,11 @@
     "id": 731,
     "name": "Undertale: Last Breath",
     "file": "html/731-fix.html"
+  },
+  {
+    "id": 735,
+    "name": "Famidash",
+    "file": "html/735-fix2.html"
   },
   {
     "id": 738,
@@ -2775,6 +2815,16 @@
     "file": "html/808-fix.html"
   },
   {
+    "id": 811,
+    "name": "Need For Speed: Most Wanted",
+    "file": "html/811-f.html"
+  },
+  {
+    "id": 812,
+    "name": "Need For Speed: Underground 2",
+    "file": "html/812-f.html"
+  },
+  {
     "id": 814,
     "name": "MiSide",
     "file": "html/814.html"
@@ -2880,6 +2930,11 @@
     "file": "html/845-fix2.html"
   },
   {
+    "id": 853,
+    "name": "SCP: Containment Breach",
+    "file": "html/853.html"
+  },
+  {
     "id": 856,
     "name": "PikuNiku",
     "file": "html/856.html"
@@ -2920,6 +2975,11 @@
     "file": "html/870.html"
   },
   {
+    "id": 872,
+    "name": "The One Fish",
+    "file": "html/872.html"
+  },
+  {
     "id": 873,
     "name": "Chain-Chillas",
     "file": "html/873.html"
@@ -2953,6 +3013,56 @@
     "id": 883,
     "name": "10 Bullets",
     "file": "html/883.html"
+  },
+  {
+    "id": 897,
+    "name": "Pokemon Unbound",
+    "file": "html/897.html"
+  },
+  {
+    "id": 905,
+    "name": "Sonic Megamix",
+    "file": "html/905.html"
+  },
+  {
+    "id": 907,
+    "name": "Pokemon Gaia",
+    "file": "html/907.html"
+  },
+  {
+    "id": 910,
+    "name": "Famidash B-Sides",
+    "file": "html/910.html"
+  },
+  {
+    "id": 911,
+    "name": "Famidash C-Sides",
+    "file": "html/911.html"
+  },
+  {
+    "id": 912,
+    "name": "Super Mario All Stars NES",
+    "file": "html/912.html"
+  },
+  {
+    "id": 913,
+    "name": "Super Mario Bros 3mix",
+    "file": "html/913.html"
+  },
+  {
+    "id": 914,
+    "name": "Metroid",
+    "file": "html/914.html"
+  },
+  {
+    "id": 915,
+    "name": "Famidash D-Sides",
+    "file": "html/915.html"
+  },
+  {
+    "id": 916,
+    "name": "Sonic 3 Complete",
+    "file": "html/916.html"
   },
   {
     "id": 918,
