@@ -9,7 +9,7 @@ function join(f){var list=[];for(var i=1;i<=f.count;i++){var a="https://cdn.jsde
 window.fetch=function(input,init){var request=typeof Request!=="undefined"&&input instanceof Request,f=find(request?input.url:String(input));if(!f)return realFetch.apply(this,arguments);var method=((init&&init.method)||(request&&input.method)||"GET").toUpperCase();function wrap(body){var r=new Response(body,{status:200,headers:{"Content-Type":type(f),"Content-Length":String(f.size)}});Object.defineProperty(r,"url",{value:f.url.href});return r}return method==="HEAD"?Promise.resolve(wrap(null)):join(f).then(wrap)};
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
-})({"distribution/0596e2e09bd22d35/games/default/RPG_RT.exe":[2,25319936,"24a457415dff78ac"]},"icon-distribution-service");</script>
+})({"distribution/0596e2e09bd22d35/games/default/RPG_RT.exe":[2,25319936,"783c1043ea5db640"]},"icon-distribution-service");</script>
   <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/eaec083a7cf61c63@main/distribution/0596e2e09bd22d35/">
   <style>
     :root {
