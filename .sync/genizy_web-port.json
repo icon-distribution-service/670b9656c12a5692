@@ -1044,5 +1044,7 @@
   "yume-nikki/games/default/BattleCharSet/000000036.png": "450a1a962de13d7c93541eaca1d1ecd1eb8ff388",
   "yume-nikki/games/default/BattleCharSet/000000051.png": "cf5ed1035e7e435e43041e89b5ca88187bed1376",
   "yume-nikki/games/default/BattleCharSet/000000052.png": "f7df0c24d6d4820bac60b59b3d56a71b824cd664",
-  "yume-nikki/games/default/CharSet/0000000000000097.xyz": "72185fb59e74785cbc53b196a9041653151d6b32"
+  "yume-nikki/games/default/CharSet/0000000000000097.xyz": "72185fb59e74785cbc53b196a9041653151d6b32",
+  "yume-nikki/games/default/Panorama/000050.xyz": "53ec8726a233d37ea342e43d0d80d17fea5597b6",
+  "yume-nikki/games/default/Panorama/000051.xyz": "b0bc2bd61a0ca8b5bd1a0dddb4453166f4c1942b"
 }
