@@ -885,6 +885,11 @@
     "file": "html/261-fix.html"
   },
   {
+    "id": 262,
+    "name": "Half Life",
+    "file": "html/262-fix.html"
+  },
+  {
     "id": 263,
     "name": "Quake III Arena",
     "file": "html/263-fix3.html"
@@ -1063,6 +1068,11 @@
     "id": 303,
     "name": "Territorial.io",
     "file": "html/303-fix2.html"
+  },
+  {
+    "id": 305,
+    "name": "Tanuki Sunset",
+    "file": "html/305-fix2.html"
   },
   {
     "id": 306,
@@ -2215,6 +2225,11 @@
     "file": "html/614-fix.html"
   },
   {
+    "id": 618,
+    "name": "FNF vs Bob v2.0 (Bob\u2019s Onslaught)",
+    "file": "html/618-fix.html"
+  },
+  {
     "id": 619,
     "name": "Friday Night Funkin': Rev-Mixed",
     "file": "html/619-fix.html"
@@ -2370,6 +2385,11 @@
     "file": "html/666-fix2.html"
   },
   {
+    "id": 667,
+    "name": "In Stars and Time",
+    "file": "html/667-fix2.html"
+  },
+  {
     "id": 668,
     "name": "Gorilla Tag",
     "file": "html/668-fix3.html"
@@ -2378,6 +2398,11 @@
     "id": 669,
     "name": "Terraria",
     "file": "html/669-fix.html"
+  },
+  {
+    "id": 670,
+    "name": "Raldi's Crackhouse",
+    "file": "html/670-fix.html"
   },
   {
     "id": 671,
@@ -2695,6 +2720,11 @@
     "file": "html/791-fix2.html"
   },
   {
+    "id": 792,
+    "name": "Escape Road 3",
+    "file": "html/792-fix2.html"
+  },
+  {
     "id": 793,
     "name": "Lethal Ape",
     "file": "html/793-fix.html"
@@ -2748,6 +2778,11 @@
     "id": 814,
     "name": "MiSide",
     "file": "html/814.html"
+  },
+  {
+    "id": 815,
+    "name": "Baldi's Basics The Ultra Decompile",
+    "file": "html/815.html"
   },
   {
     "id": 816,
@@ -2880,6 +2915,16 @@
     "file": "html/865.html"
   },
   {
+    "id": 870,
+    "name": "Sally Face",
+    "file": "html/870.html"
+  },
+  {
+    "id": 873,
+    "name": "Chain-Chillas",
+    "file": "html/873.html"
+  },
+  {
     "id": 874,
     "name": "Wolfenstein 3D",
     "file": "html/874.html"
@@ -2888,6 +2933,11 @@
     "id": 875,
     "name": "ROAM0120.EXE",
     "file": "html/875-f3.html"
+  },
+  {
+    "id": 876,
+    "name": "Sugary Spire Exhibition Night: Pizzano's Awesome Night Mod",
+    "file": "html/876.html"
   },
   {
     "id": 877,
