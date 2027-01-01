@@ -308,7 +308,8 @@
     "web-ports/in-stars-and-time@27e9333ba913797a32bd6c4c630e532aff97e967": "/distribution/5cefac48c8ad9c1f/",
     "web-ports/raldi": "/distribution/ccd6f14fb70557d8/",
     "web-ports/sally-face": "/distribution/0e9ab0d33a0ab2dc/",
-    "web-ports/sugary-spire-pizzano": "/distribution/c0562874dabf3618/"
+    "web-ports/sugary-spire-pizzano": "/distribution/c0562874dabf3618/",
+    "bubbls/tanuki-sunset": "/distribution/5d66e504b2958a1b/"
   },
   "repos": {
     "1517363700": {
@@ -507,12 +508,13 @@
     "1520072081": {
       "name": "d9389c706287a57c",
       "previous": [],
-      "bytes": 987505098,
+      "bytes": 1224083014,
       "sources": [
         "web-ports/in-stars-and-time@27e9333ba913797a32bd6c4c630e532aff97e967",
         "web-ports/raldi",
         "web-ports/sally-face",
-        "web-ports/sugary-spire-pizzano"
+        "web-ports/sugary-spire-pizzano",
+        "bubbls/tanuki-sunset"
       ]
     }
   },
@@ -528,5 +530,5 @@
       "e706fc7db06c61e8"
     ]
   },
-  "updated": "2027-01-01T01:24:11Z"
+  "updated": "2027-01-01T01:25:03Z"
 }
