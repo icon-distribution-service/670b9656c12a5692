@@ -1,0 +1,45 @@
+name: Sync VM images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/vms.py
+      - .github/workflows/vms.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: asset-sync
+
+jobs:
+  vms:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /scripts/
+            /redir.json
+            /vms/
+          sparse-checkout-cone-mode: false
+
+      - name: Copy the VM images
+        env:
+          GH_TOKEN: ${{ secrets.GDATA_TOKEN }}
+          PYTHONUNBUFFERED: '1'
+        run: |
+          test -n "$GH_TOKEN" || { echo "Add the GDATA_TOKEN secret first"; exit 1; }
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$AUTH"
+          git config --global http.https://github.com/${{ github.repository_owner }}/.extraheader "Authorization: Basic $AUTH"
+          git config --global user.name  "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 -B scripts/vms.py
