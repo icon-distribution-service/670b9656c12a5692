@@ -9,7 +9,7 @@ function join(f){var list=[];for(var i=1;i<=f.count;i++){var a="https://cdn.jsde
 window.fetch=function(input,init){var request=typeof Request!=="undefined"&&input instanceof Request,f=find(request?input.url:String(input));if(!f)return realFetch.apply(this,arguments);var method=((init&&init.method)||(request&&input.method)||"GET").toUpperCase();function wrap(body){var r=new Response(body,{status:200,headers:{"Content-Type":type(f),"Content-Length":String(f.size)}});Object.defineProperty(r,"url",{value:f.url.href});return r}return method==="HEAD"?Promise.resolve(wrap(null)):join(f).then(wrap)};
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
-})({"distribution/ca43715ff1f35a36/bloodmoney/audio/bgm/MACHIAVELLIAN COMPLEX.wav":[2,23899320,"0fdc7e77c01c6241"]},"icon-distribution-service");</script>
+})({"distribution/ca43715ff1f35a36/bloodmoney/audio/bgm/MACHIAVELLIAN COMPLEX.wav":[2,23899320,"4734b61c652f83e1"]},"icon-distribution-service");</script>
         <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/8e3d2f74514ca307@main/distribution/ca43715ff1f35a36/bloodmoney/">
         <link rel="icon" href="icon/icon.png" type="image/png">
         <link rel="apple-touch-icon" href="icon/icon.png">
