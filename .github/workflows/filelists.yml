@@ -1,0 +1,43 @@
+name: Update file lists
+
+on:
+  workflow_run:
+    workflows: [Sync asset repos, Split large files]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - distribution/**
+      - scripts/filelists.py
+      - .github/workflows/filelists.yml
+  schedule:
+    - cron: '47 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: filelists
+
+jobs:
+  filelists:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /scripts/
+          sparse-checkout-cone-mode: false
+
+      - name: Rebuild file lists
+        env:
+          GH_TOKEN: ${{ secrets.GDATA_TOKEN }}
+          PYTHONUNBUFFERED: '1'
+        run: |
+          test -n "$GH_TOKEN" || { echo "Add the GDATA_TOKEN secret first"; exit 1; }
+          python3 -I scripts/filelists.py
