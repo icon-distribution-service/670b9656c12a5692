@@ -315,7 +315,11 @@
     "ant9012/emu-updated": "/distribution/2c880ebb61b7aab3/",
     "bubbls/ugss@0173df20e16f381b39d3fc1a852b8b16bdf46a00": "/distribution/eb81b7c8ea1d758e/",
     "axolotsmall/emujs": "/distribution/7e6033e3611e5e43/",
-    "bubblfan/emu": "/distribution/7900b4eb05d0f909/"
+    "bubblfan/emu": "/distribution/7900b4eb05d0f909/",
+    "bubbls/ugs-file-encryption@89e5ea50f529bf45f2975a5a4c91aadcbe41daa2": "/distribution/962958719a226996/",
+    "bubbls/pokemonhacker@089de9f10d9c9f69d82ff286246138bd0015f31c": "/distribution/1f81cb642c09de5f/",
+    "bubbls/ugss@1cae41a76b11b998223f997d7f0d98137f76cfa5": "/distribution/291508f5b3be3137/",
+    "ant9012/emu-updated@7bf5cbb0b94866568d2aaa1fd42ebb5acd517e0d": "/distribution/24d83d139d689022/"
   },
   "repos": {
     "1517363700": {
@@ -520,7 +524,7 @@
       "previous": [
         "d9389c706287a57c"
       ],
-      "bytes": 2097454168,
+      "bytes": 2373566288,
       "sources": [
         "web-ports/in-stars-and-time@27e9333ba913797a32bd6c4c630e532aff97e967",
         "web-ports/raldi",
@@ -532,7 +536,11 @@
         "ant9012/emu-updated",
         "bubbls/ugss@0173df20e16f381b39d3fc1a852b8b16bdf46a00",
         "axolotsmall/emujs",
-        "bubblfan/emu"
+        "bubblfan/emu",
+        "bubbls/ugs-file-encryption@89e5ea50f529bf45f2975a5a4c91aadcbe41daa2",
+        "bubbls/pokemonhacker@089de9f10d9c9f69d82ff286246138bd0015f31c",
+        "bubbls/ugss@1cae41a76b11b998223f997d7f0d98137f76cfa5",
+        "ant9012/emu-updated@7bf5cbb0b94866568d2aaa1fd42ebb5acd517e0d"
       ]
     }
   },
@@ -549,5 +557,5 @@
       "a3b0aebf541fce4a"
     ]
   },
-  "updated": "2027-01-01T05:32:23Z"
+  "updated": "2027-01-01T05:32:57Z"
 }

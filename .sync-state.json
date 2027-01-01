@@ -2566,5 +2566,30 @@
       "",
       "loader.js"
     ]
+  ],
+  "bubbls/ugs-file-encryption@89e5ea50f529bf45f2975a5a4c91aadcbe41daa2": [
+    "89e5ea50f529bf45f2975a5a4c91aadcbe41daa2",
+    [
+      "Castlevania - Aria of Sorrow "
+    ]
+  ],
+  "bubbls/pokemonhacker@089de9f10d9c9f69d82ff286246138bd0015f31c": [
+    "089de9f10d9c9f69d82ff286246138bd0015f31c",
+    [
+      "Castlevania - Circle of the Moon ",
+      "EarthBound "
+    ]
+  ],
+  "bubbls/ugss@1cae41a76b11b998223f997d7f0d98137f76cfa5": [
+    "1cae41a76b11b998223f997d7f0d98137f76cfa5",
+    [
+      "Cooking Mama 3 - Shop & Chop "
+    ]
+  ],
+  "ant9012/emu-updated@7bf5cbb0b94866568d2aaa1fd42ebb5acd517e0d": [
+    "7bf5cbb0b94866568d2aaa1fd42ebb5acd517e0d",
+    [
+      ""
+    ]
   ]
 }
