@@ -2544,5 +2544,20 @@
       "",
       "loader.js"
     ]
+  ],
+  "bubbls/ugss@0173df20e16f381b39d3fc1a852b8b16bdf46a00": [
+    "0173df20e16f381b39d3fc1a852b8b16bdf46a00",
+    [
+      "Pokemon - HeartGold Version "
+    ]
+  ],
+  "axolotsmall/emujs": [
+    "b899dd4c4940b0fb896bafbf422f94707470646b",
+    [
+      "Phoenix Wright - Ace Attorney - Justice for All ",
+      "Phoenix Wright - Ace Attorney - Trials and Tribulations ",
+      "nfsmostwanted.zip",
+      "nfsnderground2.zip"
+    ]
   ]
 }

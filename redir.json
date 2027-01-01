@@ -312,7 +312,9 @@
     "bubbls/tanuki-sunset": "/distribution/5d66e504b2958a1b/",
     "ap-math-class/emu": "/distribution/5fad758f198a7f24/",
     "bubbls/ugss@8349e3c96f716440db755c665675d84855c1e49d": "/distribution/3d8215ad2b91d04d/",
-    "ant9012/emu-updated": "/distribution/2c880ebb61b7aab3/"
+    "ant9012/emu-updated": "/distribution/2c880ebb61b7aab3/",
+    "bubbls/ugss@0173df20e16f381b39d3fc1a852b8b16bdf46a00": "/distribution/eb81b7c8ea1d758e/",
+    "axolotsmall/emujs": "/distribution/7e6033e3611e5e43/"
   },
   "repos": {
     "1517363700": {
@@ -517,7 +519,7 @@
       "previous": [
         "d9389c706287a57c"
       ],
-      "bytes": 1814468747,
+      "bytes": 1821342048,
       "sources": [
         "web-ports/in-stars-and-time@27e9333ba913797a32bd6c4c630e532aff97e967",
         "web-ports/raldi",
@@ -526,7 +528,9 @@
         "bubbls/tanuki-sunset",
         "ap-math-class/emu",
         "bubbls/ugss@8349e3c96f716440db755c665675d84855c1e49d",
-        "ant9012/emu-updated"
+        "ant9012/emu-updated",
+        "bubbls/ugss@0173df20e16f381b39d3fc1a852b8b16bdf46a00",
+        "axolotsmall/emujs"
       ]
     }
   },
@@ -543,5 +547,5 @@
       "a3b0aebf541fce4a"
     ]
   },
-  "updated": "2027-01-01T05:31:38Z"
+  "updated": "2027-01-01T05:32:12Z"
 }
