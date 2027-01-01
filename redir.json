@@ -310,7 +310,9 @@
     "web-ports/sally-face": "/distribution/0e9ab0d33a0ab2dc/",
     "web-ports/sugary-spire-pizzano": "/distribution/c0562874dabf3618/",
     "bubbls/tanuki-sunset": "/distribution/5d66e504b2958a1b/",
-    "ap-math-class/emu": "/distribution/5fad758f198a7f24/"
+    "ap-math-class/emu": "/distribution/5fad758f198a7f24/",
+    "bubbls/ugss@8349e3c96f716440db755c665675d84855c1e49d": "/distribution/3d8215ad2b91d04d/",
+    "ant9012/emu-updated": "/distribution/2c880ebb61b7aab3/"
   },
   "repos": {
     "1517363700": {
@@ -515,14 +517,16 @@
       "previous": [
         "d9389c706287a57c"
       ],
-      "bytes": 1505093084,
+      "bytes": 1814468747,
       "sources": [
         "web-ports/in-stars-and-time@27e9333ba913797a32bd6c4c630e532aff97e967",
         "web-ports/raldi",
         "web-ports/sally-face",
         "web-ports/sugary-spire-pizzano",
         "bubbls/tanuki-sunset",
-        "ap-math-class/emu"
+        "ap-math-class/emu",
+        "bubbls/ugss@8349e3c96f716440db755c665675d84855c1e49d",
+        "ant9012/emu-updated"
       ]
     }
   },
@@ -539,5 +543,5 @@
       "a3b0aebf541fce4a"
     ]
   },
-  "updated": "2027-01-01T05:31:02Z"
+  "updated": "2027-01-01T05:31:38Z"
 }

@@ -2531,5 +2531,18 @@
       "",
       "loader.js"
     ]
+  ],
+  "bubbls/ugss@8349e3c96f716440db755c665675d84855c1e49d": [
+    "8349e3c96f716440db755c665675d84855c1e49d",
+    [
+      "Kirby Super Star Ultra "
+    ]
+  ],
+  "ant9012/emu-updated": [
+    "885efdac2141e0ec69d08e63ba923a3fcc1f984e",
+    [
+      "",
+      "loader.js"
+    ]
   ]
 }
