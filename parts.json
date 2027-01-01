@@ -2717,6 +2717,12 @@
    29390307,
    "aa90cde015c191cfbad1ec08b1d7d52be62940a6",
    "1517693650"
+  ],
+  "models/Qwen3-0.6B-q4f16_1-MLC/params_shard_4.bin.gz": [
+   2,
+   28001346,
+   "1c625abc2653ab0912c503e1cabce8faf6862b58",
+   "1517693650"
   ]
  },
  "repos": {
@@ -2742,7 +2748,7 @@
    ]
   },
   "1517693650": {
-   "bytes": 964617302,
+   "bytes": 992618648,
    "name": "a54b5845e3cccc31",
    "previous": [
     "301cc67af6fe8f23",
