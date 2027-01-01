@@ -324,7 +324,12 @@
     "bubbls/ugss@acf87526e35a0c37ab4dd73c987b7a01713fa88b": "/distribution/492e88721b4ac520/",
     "playlettee/jojo": "/distribution/4699e89a52257052/",
     "abdess/retroarch_system@5f96368f6dbad5851cdb16a5041fefec4bdcd305": "/distribution/1dead50450a37de2/",
-    "aurpon70-gif/gunny": "/distribution/e0c162fa5f25a184/"
+    "aurpon70-gif/gunny": "/distribution/e0c162fa5f25a184/",
+    "bubbls/ugs-file-encryption@3dc79d9addc4c73eaa5850f556c15826028f7b10": "/distribution/b04d4c7dc0bf0a72/",
+    "bubbls/ugs-file-encryption@97cdd3f0a98a67d2dcff0f557ee9616f1c4c374a": "/distribution/c93aa27ff9ffff13/",
+    "bubbls/ugs-file-encryption@fcdff83dbdf65ebbbeb3b7512e9b1cf46e55a47f": "/distribution/f69d67641ef08a8f/",
+    "bubbls/ugs-file-encryption@13a9d8a407ade461b08ed56b0a683f22ae1aef96": "/distribution/f63efa1794396690/",
+    "bubbls/ugs-file-encryption@39c1caeaa0bcd2073f95588c0566b818207ef9a9": "/distribution/32143e6652801ab3/"
   },
   "repos": {
     "1517363700": {
@@ -529,7 +534,7 @@
       "previous": [
         "d9389c706287a57c"
       ],
-      "bytes": 2379590541,
+      "bytes": 2396826067,
       "sources": [
         "web-ports/in-stars-and-time@27e9333ba913797a32bd6c4c630e532aff97e967",
         "web-ports/raldi",
@@ -550,7 +555,12 @@
         "bubbls/ugss@acf87526e35a0c37ab4dd73c987b7a01713fa88b",
         "playlettee/jojo",
         "abdess/retroarch_system@5f96368f6dbad5851cdb16a5041fefec4bdcd305",
-        "aurpon70-gif/gunny"
+        "aurpon70-gif/gunny",
+        "bubbls/ugs-file-encryption@3dc79d9addc4c73eaa5850f556c15826028f7b10",
+        "bubbls/ugs-file-encryption@97cdd3f0a98a67d2dcff0f557ee9616f1c4c374a",
+        "bubbls/ugs-file-encryption@fcdff83dbdf65ebbbeb3b7512e9b1cf46e55a47f",
+        "bubbls/ugs-file-encryption@13a9d8a407ade461b08ed56b0a683f22ae1aef96",
+        "bubbls/ugs-file-encryption@39c1caeaa0bcd2073f95588c0566b818207ef9a9"
       ]
     }
   },
@@ -567,5 +577,5 @@
       "a3b0aebf541fce4a"
     ]
   },
-  "updated": "2027-01-01T05:33:07Z"
+  "updated": "2027-01-01T05:33:14Z"
 }
