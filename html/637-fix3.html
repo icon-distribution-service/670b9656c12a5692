@@ -17,7 +17,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/8f067191ebbd9eb0/data/the fiber 16x loop.wav":[2,26452708,"24a457415dff78ac"]},"icon-distribution-service");</script>
-	<base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/a3b0aebf541fce4a@main/distribution/8f067191ebbd9eb0/">
+	<base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/8f067191ebbd9eb0/">
 	<link rel="stylesheet" href="style.css" type="text/css"/>
 	<script type="text/javascript" src="5b.js"></script>
 </head>

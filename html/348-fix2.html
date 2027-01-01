@@ -10,7 +10,7 @@ XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===fa
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/fb9c11a7ae4d09e7/game-recovery/they-are-coming.wasm":[3,38111960,"24a457415dff78ac"]},"icon-distribution-service");</script>
 
-  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/a3b0aebf541fce4a@main/distribution/a0fd3d3dce7cb939/they-are-coming/">
+  <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/a0fd3d3dce7cb939/they-are-coming/">
 <link rel="stylesheet" href="style.css">
 
 <style>
@@ -86,7 +86,7 @@ XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=argumen
         return URL.createObjectURL(blob);
     }
 
-Promise.all([fetch("https://cdn.jsdelivr.net/gh/icon-distribution-service/a3b0aebf541fce4a@main/distribution/fb9c11a7ae4d09e7/game-recovery/they-are-coming.wasm").then(r=>r.blob()).then(blob=>URL.createObjectURL(blob)),fetch(config.dataUrl).then(r=>r.blob()).then(blob=>URL.createObjectURL(blob))]).then(([blobUrl,dataUrl]) => {
+Promise.all([fetch("https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/fb9c11a7ae4d09e7/game-recovery/they-are-coming.wasm").then(r=>r.blob()).then(blob=>URL.createObjectURL(blob)),fetch(config.dataUrl).then(r=>r.blob()).then(blob=>URL.createObjectURL(blob))]).then(([blobUrl,dataUrl]) => {
  config.dataUrl=dataUrl;
     config.codeUrl = blobUrl;
 

@@ -307,7 +307,7 @@ var UnityLoader = UnityLoader || {
         resolveBuildUrl: function (e) {
   if (e.indexOf('StreamingAssets/') !== -1) {
     var filename = e.split('StreamingAssets/')[1];
-    return 'https://cdn.jsdelivr.net/gh/icon-distribution-service/a3b0aebf541fce4a@main/distribution/8a0a062383b7808d/arthurs-nightmare/StreamingAssets/' + filename;
+    return 'https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/8a0a062383b7808d/arthurs-nightmare/StreamingAssets/' + filename;
   }
   
   if (e.match(/(http|https|ftp|file):\/\//)) {

@@ -2439,7 +2439,7 @@
     window["c3_runtimeInterface"] = new self.RuntimeInterface({
       useWorker: enableWorker,
       workerMainUrl: "workermain.js",
-      engineScripts: ["https://cdn.jsdelivr.net/gh/icon-distribution-service/a3b0aebf541fce4a@main/distribution/a0fd3d3dce7cb939/stickman-fighto/scripts/c3runtime.js"],
+      engineScripts: ["https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/a0fd3d3dce7cb939/stickman-fighto/scripts/c3runtime.js"],
       projectScripts: [["scripts/project/scriptsInEvents.js"]],
       mainProjectScript: "",
       scriptFolder: "scripts/",

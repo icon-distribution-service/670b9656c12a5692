@@ -10,7 +10,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/48bc0c0b91f09bd4/space-waves/Build/9adf8a1aafea4c2333e26d66a8b36d56.wasm.part1":[2,20866662,"24a457415dff78ac"],"distribution/48bc0c0b91f09bd4/space-waves/Build/9adf8a1aafea4c2333e26d66a8b36d56.wasm.part2":[2,20866662,"24a457415dff78ac"]},"icon-distribution-service");</script>
-    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/a3b0aebf541fce4a@main/distribution/48bc0c0b91f09bd4/space-waves/">
+    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/48bc0c0b91f09bd4/space-waves/">
   </head>
   <body style="margin:0;padding:0" class="noselect">
     <div id="loading-text" style="color: black; font-size: 48px; font-family: cursive; text-align: center; margin-top: 20px;">LOADING...</div>

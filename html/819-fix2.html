@@ -10,7 +10,7 @@ XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===fa
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/733e2804209d76e1/Build/20minutes.data.part1":[2,20866662,"24a457415dff78ac"],"distribution/733e2804209d76e1/Build/20minutes.wasm.part1":[2,20866662,"24a457415dff78ac"]},"icon-distribution-service");</script>
 
-    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/a3b0aebf541fce4a@main/distribution/733e2804209d76e1/">
+    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/2a0589b973fcac2a@main/distribution/733e2804209d76e1/">
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
     <style>
