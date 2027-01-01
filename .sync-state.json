@@ -2524,5 +2524,12 @@
     [
       ""
     ]
+  ],
+  "ap-math-class/emu": [
+    "c9b2578607be4177ecf02a109fb5ee6d148e78a9",
+    [
+      "",
+      "loader.js"
+    ]
   ]
 }

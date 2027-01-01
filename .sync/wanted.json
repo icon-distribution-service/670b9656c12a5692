@@ -46,7 +46,11 @@
     "games/bitlife/Build/BitLife.json",
     "games/bitlife/Build/UnityLoader.js",
     "games/bitlife/TemplateData/UnityProgress.js",
+    "games/mariokart64/mariokart64.zip",
     "storage/js/cloak.js"
+  ],
+  "abdess/retroarch_system@5f96368f6dbad5851cdb16a5041fefec4bdcd305": [
+    "Sony - PlayStation/scph5501.bin"
   ],
   "akevbo/lumassets@39dcf72cfd3d38396758105fcd0a41ac651a0bc1": [
     "backrooms/Build/UnityLoader.js",
@@ -61,8 +65,29 @@
   "angrybirds-s4uk/angrybirdschrome-source-html5": [
     ""
   ],
+  "ant9012/emu-updated": [
+    "",
+    "loader.js"
+  ],
+  "ant9012/emu-updated@7bf5cbb0b94866568d2aaa1fd42ebb5acd517e0d": [
+    ""
+  ],
+  "ap-math-class/emu": [
+    "",
+    "loader.js"
+  ],
   "ap-math-class/exams": [
+    "gb/Crest_v1.0.F.zip",
+    "gb/Pokemon Crystal Clear v2.6.0.zip",
+    "gb/pokeprism0.95.0254.7z",
+    "mame/savestates/nbajamte.state",
+    "n64/B3313 Unabandoned A2.7z",
+    "nds/dawnofsorrow.7z",
+    "nds/savestates/NSMBDS.state",
+    "nes/115-in-1",
     "nes/64-in-1 ",
+    "sfc/Patched_100 Rooms of Enemies - 10th Anniversary Edition.zip",
+    "sfc/savestates/smw ",
     "swf/10Bullets.swf",
     "swf/Exit Path ",
     "swf/sm63game.swf"
@@ -82,10 +107,19 @@
   "asianmemeboi/aaa-fun-world@ab575a02be519d81b04e1141d0de42da4eba0997": [
     "achievement-unlocked-2.swf"
   ],
+  "aurpon70-gif/gunny": [
+    "nbajamte.zip"
+  ],
   "awaiblecomponent/575": [
     "Build",
     "logo.png",
     "style.css"
+  ],
+  "axolotsmall/emujs": [
+    "Phoenix Wright - Ace Attorney - Justice for All ",
+    "Phoenix Wright - Ace Attorney - Trials and Tribulations ",
+    "nfsmostwanted.zip",
+    "nfsnderground2.zip"
   ],
   "aydeniguess/collegegrounds@5ecd84f45d20a5f5f2f5e708d8c8da132be8751c": [
     "games/Line_Rider_2.swf"
@@ -108,7 +142,8 @@
   "blazerida/fnaf": [
     "1",
     "2",
-    "3"
+    "3",
+    "w"
   ],
   "bobby762535/papas-hot-doggeria": [
     "papashotdoggeria.swf"
@@ -172,6 +207,10 @@
     "stickman-and-guns",
     "super-star-car",
     "traffic-rider"
+  ],
+  "bubblfan/emu": [
+    "",
+    "loader.js"
   ],
   "bubblfan/escape-road-3": [
     ""
@@ -316,6 +355,7 @@
     "carol-v2",
     "drop-and-roll",
     "fleetway",
+    "hypno-v2",
     "imposter-bside",
     "rev-mixed",
     "rewritev22",
@@ -323,7 +363,8 @@
     "smb-game-over",
     "sunday-rookie",
     "tabi",
-    "undertale"
+    "undertale",
+    "wednesday-infedility"
   ],
   "bubbls/fnf-mods@6b6680f79ab8c4e8349a920c2a240c5e7ee689ea": [
     "bside",
@@ -337,6 +378,10 @@
   ],
   "bubbls/gunspin": [
     ""
+  ],
+  "bubbls/pokemonhacker@089de9f10d9c9f69d82ff286246138bd0015f31c": [
+    "Castlevania - Circle of the Moon ",
+    "EarthBound "
   ],
   "bubbls/ports": [
     "UvuvwevwevweOnyetenvewveUgwemubwemOssas",
@@ -414,6 +459,7 @@
     ""
   ],
   "bubbls/ugs-assets": [
+    "1-date-danger",
     "10minutestilldawn",
     "BurritoBison-main",
     "FNAW-main",
@@ -438,6 +484,7 @@
     "goblin-goop",
     "goblin-goop/StreamingAssets",
     "hungry lamu",
+    "laingame",
     "last-breath-epstein",
     "merge.js",
     "moto2",
@@ -531,10 +578,17 @@
     "596354_roulette.swf",
     "Bloons_Tower_Defense_3.swf",
     "MaD2.swf",
+    "Pac-Man World ",
     "bloons-tower-defense-1.swf"
   ],
   "bubbls/ugs-file-encryption@0e0689468e03808c3125d32de2b00b5b1575f899": [
     "An_Ordinary_Sonic_ROM_Hack_Cinossu_SHC2013.bin"
+  ],
+  "bubbls/ugs-file-encryption@106d0dde1810516eb4cc4327bb896f9728bcbbca": [
+    "Sonic_1_Megamix_v3.0.zip"
+  ],
+  "bubbls/ugs-file-encryption@13a9d8a407ade461b08ed56b0a683f22ae1aef96": [
+    "Pokemon - Crystal Version "
   ],
   "bubbls/ugs-file-encryption@2ac4fd0d582862a91904e93acb916c53b8df1653": [
     "Learn to Fly 2 "
@@ -542,8 +596,14 @@
   "bubbls/ugs-file-encryption@35728ab339fe19751152ee79e06fe3b419bd8b59": [
     "Tetris "
   ],
+  "bubbls/ugs-file-encryption@39c1caeaa0bcd2073f95588c0566b818207ef9a9": [
+    "pokemon_gaia_v3.2.gba.zip"
+  ],
   "bubbls/ugs-file-encryption@3b438e41f9fd6346f864a59b9fcd45733ae326a4": [
     "this-is-the-only-lev-5351.swf"
+  ],
+  "bubbls/ugs-file-encryption@3dc79d9addc4c73eaa5850f556c15826028f7b10": [
+    "New Super Mario Bros. "
   ],
   "bubbls/ugs-file-encryption@4646aee334062e3f502dc8769ebd35f15cb451b3": [
     "Kirby - Squeak Squad "
@@ -551,9 +611,18 @@
   "bubbls/ugs-file-encryption@5b0d188b716d05bd4264c4096ad358d5add6388e": [
     "abandoned "
   ],
+  "bubbls/ugs-file-encryption@5e878653172bfb698c2ec188fac2f3bb62809c03": [
+    "Sonic3C_130810.zip"
+  ],
   "bubbls/ugs-file-encryption@754a57837e92bb4552e8247c6a401bd4ce8e4ee7": [
     "587840_awesomeTanks.swf",
     "599993_dingo.swf"
+  ],
+  "bubbls/ugs-file-encryption@89e5ea50f529bf45f2975a5a4c91aadcbe41daa2": [
+    "Castlevania - Aria of Sorrow "
+  ],
+  "bubbls/ugs-file-encryption@97cdd3f0a98a67d2dcff0f557ee9616f1c4c374a": [
+    "Phoenix Wright - Ace Attorney - Justice for All "
   ],
   "bubbls/ugs-file-encryption@c39521ba7e7523bc039606d7befe445d2929c916": [
     "Tetris "
@@ -564,13 +633,37 @@
   "bubbls/ugs-file-encryption@d2b60944e20a5c48dec16d3944902433a54bf16e": [
     "310349_pico_2006.swf"
   ],
+  "bubbls/ugs-file-encryption@ecba59cfe8a80084ba36c5baef464ecacff9daf2": [
+    "Super Mario Bros. 2.zip"
+  ],
   "bubbls/ugs-file-encryption@f1bb03077f21f17329d380dd6b5630509328c399": [
     "Cooking Mama ",
     "Cooking Mama 2 - Dinner with Friends "
   ],
+  "bubbls/ugs-file-encryption@fcdff83dbdf65ebbbeb3b7512e9b1cf46e55a47f": [
+    "Phoenix Wright - Ace Attorney - Trials and Tribulations "
+  ],
   "bubbls/ugss": [
     "idkgodzila",
     "people-playground"
+  ],
+  "bubbls/ugss@0173df20e16f381b39d3fc1a852b8b16bdf46a00": [
+    "Pokemon - HeartGold Version "
+  ],
+  "bubbls/ugss@1cae41a76b11b998223f997d7f0d98137f76cfa5": [
+    "Cooking Mama 3 - Shop & Chop "
+  ],
+  "bubbls/ugss@65f7f71c95dad2ccaf223847fd45fee953e00326": [
+    "mariomon/Pokemon - Emerald Version "
+  ],
+  "bubbls/ugss@8349e3c96f716440db755c665675d84855c1e49d": [
+    "Kirby Super Star Ultra "
+  ],
+  "bubbls/ugss@8be6bff43ec227a82b1f0231b044d378efc4fb7e": [
+    "FIFA 10 "
+  ],
+  "bubbls/ugss@acf87526e35a0c37ab4dd73c987b7a01713fa88b": [
+    "FIFA Soccer 11 "
   ],
   "bubbls/youtube-playables": [
     "3d-bolt-master",
@@ -677,6 +770,9 @@
   "bubbls/youtube-playables@deb1b2add97f0d2eccb9d8c6a2fc540e54cd4a9e": [
     "stacky-dash"
   ],
+  "bubbls/youtube-playables@ec4484a07a5d576d25b4bc577df6801b2e8ffb84": [
+    "race-master-3d"
+  ],
   "bubbls/youtube-playables@ed57fd6dbc91143221b05fdf61be73bacc375843": [
     "hill-climb-racing-lite"
   ],
@@ -687,6 +783,9 @@
     "turbo-stars"
   ],
   "camzzz-vrgt/chain-chillas-web": [
+    "game"
+  ],
+  "camzzz-vrgt/the-one-fish-web": [
     "game"
   ],
   "chuckmunch/papas-scooperia": [
@@ -782,6 +881,7 @@
     "311",
     "315",
     "317",
+    "318",
     "330",
     "346",
     "347",
@@ -971,12 +1071,14 @@
     "karlson",
     "kindergarten/1",
     "kindergarten/2",
+    "pizza-tower",
     "raft",
     "slender",
     "sonic.exe",
     "tattletail",
     "the-man-in-the-window",
     "ultrakill",
+    "undertale-yellow",
     "web-fishing",
     "yandere-simulator",
     "yume-nikki"
@@ -1098,6 +1200,9 @@
   "larpinguser/pikuniku": [
     ""
   ],
+  "larpinguser/q8j": [
+    ""
+  ],
   "lee2sman/everyday@d45d601d2c4d60adf809a0b677c00b7d12aba7e9": [
     "96/TemplateData/UnityProgress.js"
   ],
@@ -1122,6 +1227,9 @@
   ],
   "martinmmcyt/osu@65e500d1cb100306acbfeffb310c84294da933c4": [
     ""
+  ],
+  "meineas/peeppwa@15925083bbfa0297bdbd1aae2907caf13ec542e9": [
+    "games/supermarioworld/smw.smc"
   ],
   "mistirk/google@eebffdf79a14f6e01e153d5cd4bed23c432874fb": [
     "version/time-s3",
@@ -1232,6 +1340,9 @@
   "playlettee/5bshi": [
     "mawilite"
   ],
+  "playlettee/jojo": [
+    "JoJos"
+  ],
   "playlettee/wbwwb": [
     ""
   ],
@@ -1249,6 +1360,9 @@
   ],
   "replku/ovo@2b17271c24535b96a49c4d1b9f64cd998aa2d060": [
     ""
+  ],
+  "rusocds/seraph@187f5fb3871d3b83d463a28923cafbe5f428ab9b": [
+    "games/pokemonunbound/pokemonunbound.zip"
   ],
   "ryguy1371/papastacomiahtml": [
     "papastacomia.swf"
@@ -1340,7 +1454,9 @@
     "MISC/endoparasitic2",
     "MISC/wolfenstein",
     "ROMs/DOS",
-    "SWFs/463241_MeatBoyEasier.swf"
+    "SWFs/463241_MeatBoyEasier.swf",
+    "UNITY/saul/StreamingAssets",
+    "UNITY/treeshateyou"
   ],
   "superoreo539/unknown": [
     "games/redball1/redball1.swf"
