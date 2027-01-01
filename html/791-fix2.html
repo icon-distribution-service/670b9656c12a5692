@@ -10,7 +10,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/73ada015d0eb499c/Build/daddyreeyuki.data.part1":[2,20866662,"1a2e85d3441dd494"],"distribution/73ada015d0eb499c/Build/daddyreeyuki.data.part2":[2,20866662,"1a2e85d3441dd494"],"distribution/73ada015d0eb499c/Build/daddyreeyuki.data.part3":[2,20866662,"1a2e85d3441dd494"],"distribution/73ada015d0eb499c/Build/daddyreeyuki.data.part4":[2,20866662,"1a2e85d3441dd494"],"distribution/73ada015d0eb499c/Build/daddyreeyuki.wasm.part1":[2,20866662,"1a2e85d3441dd494"],"distribution/73ada015d0eb499c/Build/daddyreeyuki.wasm.part2":[2,20866662,"1a2e85d3441dd494"]},"icon-distribution-service");</script>
-    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/73ada015d0eb499c/">
+    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/73ada015d0eb499c/">
 <style>
   html, body {
     margin: 0;

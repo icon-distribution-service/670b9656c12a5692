@@ -11,7 +11,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/fa66bfa60714b736/Build/253cc6f68dece82b7c6005da0838880d.wasm.br.part1":[2,20866662,"24a457415dff78ac"],"distribution/fa66bfa60714b736/Build/253cc6f68dece82b7c6005da0838880d.wasm.br.part2":[2,20866662,"24a457415dff78ac"],"distribution/fa66bfa60714b736/Build/6d41885525432ff3b29106e00c136a2e.data.br.part1":[2,20866662,"24a457415dff78ac"],"distribution/fa66bfa60714b736/Build/6d41885525432ff3b29106e00c136a2e.data.br.part2":[2,20866662,"24a457415dff78ac"]},"icon-distribution-service");</script>
-    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/d3d91d961669deed@main/distribution/fa66bfa60714b736/">
+    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/8cb88c97fbdec553@main/distribution/fa66bfa60714b736/">
   <style>
     html,
     body {

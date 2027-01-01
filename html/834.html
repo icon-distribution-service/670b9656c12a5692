@@ -16,7 +16,7 @@ XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===fa
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/755e7a9e44d9045b/iwbtg/resources.zip.part1":[2,20971520,"1a2e85d3441dd494"],"distribution/755e7a9e44d9045b/iwbtg/resources.zip.part2":[2,20971520,"1a2e85d3441dd494"],"distribution/755e7a9e44d9045b/iwbtg/resources.zip.part3":[2,20971520,"1a2e85d3441dd494"],"distribution/755e7a9e44d9045b/iwbtg/resources.zip.part4":[2,20971520,"1a2e85d3441dd494"],"distribution/755e7a9e44d9045b/iwbtg/resources.zip.part5":[2,20971520,"1a2e85d3441dd494"]},"icon-distribution-service");</script>
 
-	<base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/d3d91d961669deed@main/distribution/755e7a9e44d9045b/iwbtg/">
+	<base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/8cb88c97fbdec553@main/distribution/755e7a9e44d9045b/iwbtg/">
     <link rel="stylesheet" type="text/css" href="style.css"/>
 </head>
 

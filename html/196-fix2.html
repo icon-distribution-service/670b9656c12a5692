@@ -11,7 +11,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/ca43715ff1f35a36/ultrakill/Build/ultrakill.data.unityweb.part1":[2,20866662,"24a457415dff78ac"],"distribution/ca43715ff1f35a36/ultrakill/Build/ultrakill.data.unityweb.part2":[2,20866662,"24a457415dff78ac"],"distribution/ca43715ff1f35a36/ultrakill/Build/ultrakill.data.unityweb.part3":[2,20866662,"24a457415dff78ac"],"distribution/ca43715ff1f35a36/ultrakill/Build/ultrakill.wasm.unityweb.part1":[2,20866662,"24a457415dff78ac"]},"icon-distribution-service");</script>
-    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/e706fc7db06c61e8@main/distribution/ca43715ff1f35a36/ultrakill/">
+    <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/a3b0aebf541fce4a@main/distribution/ca43715ff1f35a36/ultrakill/">
     <style>
         html,
         body {

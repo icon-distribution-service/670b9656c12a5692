@@ -233,7 +233,7 @@
 	  stopfps += 1
 	  // if pressed ONLY once
 	  if (stopfps === 1) {
-	    window.location.href = "javascript:(function(){var script=document.createElement('script');script.onload=function(){var stats=new Stats();document.body.appendChild(stats.dom);requestAnimationFrame(function loop(){stats.update();requestAnimationFrame(loop)});};script.src='https://cdn.jsdelivr.net/gh/icon-distribution-service/e706fc7db06c61e8@main/distribution/9596c494d05a1dbd/build/stats.min.js';document.head.appendChild(script);})()"
+	    window.location.href = "javascript:(function(){var script=document.createElement('script');script.onload=function(){var stats=new Stats();document.body.appendChild(stats.dom);requestAnimationFrame(function loop(){stats.update();requestAnimationFrame(loop)});};script.src='https://cdn.jsdelivr.net/gh/icon-distribution-service/a3b0aebf541fce4a@main/distribution/9596c494d05a1dbd/build/stats.min.js';document.head.appendChild(script);})()"
         }
 		// so it can't go crazy high, but can't be activated again
 		if (stopfps >= 5) {

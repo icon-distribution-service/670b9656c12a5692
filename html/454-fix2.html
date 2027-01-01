@@ -10,7 +10,7 @@ window.fetch=function(input,init){var request=typeof Request!=="undefined"&&inpu
 XMLHttpRequest.prototype.open=function(method,url,async){this.__split=async===false||String(method).toUpperCase()!=="GET"?null:find(url);return open.apply(this,arguments)};
 XMLHttpRequest.prototype.send=function(){var xhr=this,f=xhr.__split,args=arguments;if(!f)return send.apply(xhr,args);join(f).then(function(blob){open.call(xhr,"GET",URL.createObjectURL(blob),true);send.call(xhr)},function(){send.apply(xhr,args)})};
 })({"distribution/ca43715ff1f35a36/bloodmoney/audio/bgm/MACHIAVELLIAN COMPLEX.wav":[2,23899320,"a54b5845e3cccc31"]},"icon-distribution-service");</script>
-        <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/e706fc7db06c61e8@main/distribution/ca43715ff1f35a36/bloodmoney/">
+        <base href="https://cdn.jsdelivr.net/gh/icon-distribution-service/a3b0aebf541fce4a@main/distribution/ca43715ff1f35a36/bloodmoney/">
         <link rel="icon" href="icon/icon.png" type="image/png">
         <link rel="apple-touch-icon" href="icon/icon.png">
         <link rel="stylesheet" type="text/css" href="fonts/gamefont.css">

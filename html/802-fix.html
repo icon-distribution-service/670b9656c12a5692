@@ -76,19 +76,19 @@ return originalOpen.apply(this, arguments);
 };
 
 const unxParts = [
-"https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/game.unx.part1",
-"https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/game.unx.part2",
-"https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/game.unx.part3",
-"https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/game.unx.part4",
-"https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/game.unx.part5",
-"https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/game.unx.part6",
-"https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/game.unx.part7",
-"https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/game.unx.part8"
+"https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/game.unx.part1",
+"https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/game.unx.part2",
+"https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/game.unx.part3",
+"https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/game.unx.part4",
+"https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/game.unx.part5",
+"https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/game.unx.part6",
+"https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/game.unx.part7",
+"https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/game.unx.part8"
 ];
 
 const dataParts = [
-"https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/runner.data.part1",
-"https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/runner.data.part2"
+"https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/runner.data.part1",
+"https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/runner.data.part2"
 ];
 
 async function fetchAndMerge(urls) {
@@ -97,7 +97,7 @@ return new Blob(results);
 }
 
 function manifestFiles() {
-return [mergedDataBlob, "https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/runner.js", "https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/runner.wasm", "https://cdn.jsdelivr.net/gh/shayderrr/port@main/audio-worklet.js", "https://cdn.jsdelivr.net/gh/shayderrr/port@main/creep.mp4", mergedUnxBlob].join(";");
+return [mergedDataBlob, "https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/runner.js", "https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/runner.wasm", "https://cdn.jsdelivr.net/gh/shayderrr/port@main/audio-worklet.js", "https://cdn.jsdelivr.net/gh/shayderrr/port@main/creep.mp4", mergedUnxBlob].join(";");
 }
 function manifestFilesMD5() { return ["", "", "", "", "", ""]; }
 
@@ -112,7 +112,7 @@ canvasElement.classList.add("active");
 },
 printErr: function(text) { console.error(text); },
 locateFile: function(path, prefix) {
-if (path.endsWith(".wasm")) return "https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/runner.wasm";
+if (path.endsWith(".wasm")) return "https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/runner.wasm";
 if (path.endsWith(".audio-worklet.js")) return "https://cdn.jsdelivr.net/gh/shayderrr/port@main/audio-worklet.js";
 return prefix + path;
 }
@@ -130,7 +130,7 @@ mergedUnxBlob = URL.createObjectURL(unxBlob);
 mergedDataBlob = URL.createObjectURL(dataBlob);
 
 const script = document.createElement("script");
-script.src = "https://cdn.jsdelivr.net/gh/icon-distribution-service/3900637c406a14a5@main/distribution/be26a3ac2675dae6/runner.js";
+script.src = "https://cdn.jsdelivr.net/gh/icon-distribution-service/74ea3513b0a3627a@main/distribution/be26a3ac2675dae6/runner.js";
 document.body.appendChild(script);
 } catch (e) {
 document.getElementById("status").innerHTML = "Error";
