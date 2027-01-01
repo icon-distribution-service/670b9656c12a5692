@@ -2753,6 +2753,12 @@
    29190541,
    "767d988005dfc59d38fbdba54528ac21ee351f13",
    "1517693650"
+  ],
+  "models/SmolLM2-360M-Instruct-q4f16_1-MLC/params_shard_1.bin.gz": [
+   2,
+   29080219,
+   "ba1b1a2d569e1506ed4480cde1a39bdd83bdd3e7",
+   "1517693650"
   ]
  },
  "repos": {
@@ -2778,7 +2784,7 @@
    ]
   },
   "1517693650": {
-   "bytes": 1133633633,
+   "bytes": 1162713852,
    "name": "a54b5845e3cccc31",
    "previous": [
     "301cc67af6fe8f23",
