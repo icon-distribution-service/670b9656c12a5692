@@ -13,15 +13,9 @@ from sync import git, load, save
 CHUNK = 2 * 1024**2
 BATCH = 500 * 1024**2
 MIN_BYTES = 50 * 1024**2
-DEBIAN = 'https://cdimage.debian.org/cdimage/archive/9.8.0-live/i386/iso-hybrid/'
-MX = 'https://sourceforge.net/projects/mx-linux/files/Old/MX-18.2/'
 IMAGES = [
     {'id': 'reactos', 'name': 'ReactOS', 'memory_mb': 512, 'catalog': ['ReactOS-0.4.11'],
      'url': 'https://sourceforge.net/projects/reactos/files/ReactOS/0.4.15/ReactOS-0.4.15-x86-live.zip/download'},
-    {'id': 'mx-18.2', 'name': 'MX Linux 18.2', 'memory_mb': 1024, 'catalog': ['MX-18.2_386'],
-     'url': MX + 'MX-18.2_386.iso/download', 'sums': MX + 'MX-18.2_386.iso.sha256/download'},
-    {'id': 'debian-9.8', 'name': 'Debian 9.8', 'memory_mb': 1024, 'catalog': ['debian-9.8.0-i386-DVD-1'],
-     'url': DEBIAN + 'debian-live-9.8.0-i386-lxde.iso', 'sums': DEBIAN + 'SHA256SUMS'},
 ]
 
 
@@ -124,6 +118,13 @@ def main():
 
     def commit(msg):
         sync.commit(msg, d)
+
+    stale = {p.split('/')[1] for p in git('ls-files', 'images', cwd=d).split()} - set(manifest['images'])
+    for folder in sorted(stale):
+        git('rm', '-r', '-q', '--cached', '--sparse', f'images/{folder}', cwd=d)
+    if stale:
+        git('commit', '-qm', 'Remove unfinished images', cwd=d)
+        sync.push(d)
 
     for image in IMAGES:
         if image['id'] in manifest['images']:
