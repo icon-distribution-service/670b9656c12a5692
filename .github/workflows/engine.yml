@@ -1,0 +1,95 @@
+name: Build x86_64 engine
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/engine.py
+      - .github/workflows/engine.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  QEMU_COMMIT: 0ef7b4e2814b231705d8371dd7997f5b72e70baf
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Get QEMU Wasm
+        run: |
+          git init -q qemu
+          git -C qemu fetch -q --depth 1 https://github.com/ktock/qemu-wasm "$QEMU_COMMIT"
+          git -C qemu checkout -q FETCH_HEAD
+
+      - name: Build the engine
+        run: |
+          docker build -t buildqemu - < qemu/Dockerfile
+          docker run --rm -d --name build -v "$PWD/qemu:/qemu:ro" buildqemu
+          FLAGS="-O3 -Wno-error=unused-command-line-argument -matomics -mbulk-memory -DNDEBUG -DG_DISABLE_ASSERT -D_GNU_SOURCE -sASYNCIFY=1 -pthread -sPROXY_TO_PTHREAD=1 -sFORCE_FILESYSTEM -sALLOW_TABLE_GROWTH -sTOTAL_MEMORY=2300MB -sWASM_BIGINT -sMALLOC=mimalloc --js-library=/build/node_modules/xterm-pty/emscripten-pty.js -sEXPORT_ES6=1 -sASYNCIFY_IMPORTS=ffi_call_js"
+          docker exec build emconfigure /qemu/configure --static --target-list=x86_64-softmmu --cpu=wasm32 --cross-prefix= \
+            --without-default-features --enable-system --with-coroutine=fiber --enable-virtfs \
+            --extra-cflags="$FLAGS" --extra-cxxflags="$FLAGS" \
+            --extra-ldflags="-sEXPORTED_RUNTIME_METHODS=getTempRet0,setTempRet0,addFunction,removeFunction,TTY,FS"
+          docker exec build emmake make -j "$(nproc)" qemu-system-x86_64
+
+      - name: Build the test Linux
+        run: docker build --output=type=local,dest="$PWD/pack" qemu/examples/x86_64/image
+
+      - name: Package
+        run: |
+          cp qemu/pc-bios/{bios-256k.bin,vgabios-stdvga.bin,kvmvapic.bin,linuxboot_dma.bin} pack/
+          docker cp pack build:/pack
+          docker exec build /bin/sh -c "/emsdk/upstream/emscripten/tools/file_packager.py qemu-system-x86_64.data --preload /pack > load.js"
+          mkdir out
+          docker cp build:/build/qemu-system-x86_64 out/out.js
+          for f in qemu-system-x86_64.wasm qemu-system-x86_64.worker.js qemu-system-x86_64.data load.js; do
+            docker cp "build:/build/$f" out/
+          done
+          cp qemu/COPYING out/
+          printf 'QEMU Wasm: https://github.com/ktock/qemu-wasm/tree/%s\nLinux 6.1: https://github.com/torvalds/linux/tree/v6.1\nBusyBox 1.36.1: https://busybox.net/downloads/\nBuild steps: x86_64 engine workflow of the controlling repo\n' "$QEMU_COMMIT" > out/SOURCE.txt
+          cp qemu/examples/x86_64/image/{Dockerfile,linux_x86_config,rcS} out/ && mv out/Dockerfile out/linux.Dockerfile
+          ls -l out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: engine
+          path: out/
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    concurrency:
+      group: asset-sync
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /scripts/
+            /redir.json
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine
+          path: ${{ runner.temp }}/engine
+
+      - name: Copy the engine into the VM repo
+        env:
+          GH_TOKEN: ${{ secrets.GDATA_TOKEN }}
+          PYTHONUNBUFFERED: '1'
+        run: |
+          test -n "$GH_TOKEN" || { echo "Add the GDATA_TOKEN secret first"; exit 1; }
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$AUTH"
+          git config --global http.https://github.com/${{ github.repository_owner }}/.extraheader "Authorization: Basic $AUTH"
+          git config --global user.name  "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 -B scripts/engine.py "$RUNNER_TEMP/engine"
